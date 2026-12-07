@@ -145,7 +145,9 @@ export function EarningsCalculator({ lang, summary, onOpenCopyModal }: EarningsC
               </div>
             </div>
           </div>
-          <div className="mt-3 pt-3 border-t border-white/10 text-xs text-slate-400">{mode.desc}</div>
+          <div className="mt-3 pt-3 border-t border-white/10 text-xs text-slate-400">
+            {mode.desc.replace('{rate}', (monthlyRate * 100).toFixed(1))}
+          </div>
         </div>
       </div>
 

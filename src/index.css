@@ -57,6 +57,19 @@
   animation: dash-flow 1.8s linear infinite;
 }
 
+@keyframes cursor-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.animate-cursor-blink {
+  animation: cursor-blink 1.05s steps(1, end) infinite;
+}
+
 /* Custom Range Slider */
 input[type="range"].quant-slider {
   -webkit-appearance: none;

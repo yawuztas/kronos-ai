@@ -6,6 +6,7 @@ export interface Dictionary {
     home: string;
     performance: string;
     technology: string;
+    news: string;
     invest: string;
     cta: string;
   };
@@ -13,23 +14,26 @@ export interface Dictionary {
     pill: string;
     headlineTop: string;
     headlineAccent: string;
+    codeLine: string;
     subline: string;
     ctaPrimary: string;
     ctaSecondary: string;
+    patienceNote: string;
+    newsInvite: {
+      badge: string;
+      title: string;
+      desc: string;
+      cta: string;
+    };
     networkTitle: string;
     networkSub: string;
-    portalPerfTag: string;
-    portalPerfTitle: string;
-    portalPerfDesc: string;
-    portalPerfBtn: string;
-    portalTechTag: string;
-    portalTechTitle: string;
-    portalTechDesc: string;
-    portalTechBtn: string;
-    hookTitle: string;
-    hookSub: string;
-    hookBtnCalc: string;
-    perYear: string;
+    coreSubLabel: string;
+    trustStrip: {
+      liveLabel: string;
+      agentsLabel: string;
+      rdLabel: string;
+      custodyLabel: string;
+    };
   };
   pageHeaders: {
     perfTitle: string;
@@ -40,6 +44,7 @@ export interface Dictionary {
     investSub: string;
     nextToPerf: string;
     nextToTech: string;
+    nextToNews: string;
     nextToInvest: string;
     backToHome: string;
   };
@@ -91,27 +96,51 @@ export interface Dictionary {
     winRate: string;
     hoverHint: string;
     startPoint: string;
+    liveTransition: string;
+    sourceBacktest: string;
+    sourceLive: string;
+    liveStandby: string;
+    liveActiveTag: string;
+    syncedLabel: string;
+    patienceTitle: string;
+    patienceBody: string;
   };
-  liveChart: {
+  benchmark: {
     eyebrow: string;
     title: string;
     subtitle: string;
     liveConnected: string;
     liveReference: string;
-    highlightedWins: string;
-    entry: string;
-    exit: string;
-    duration: string;
-    entryBadge: string;
-    tpBadge: string;
+    btcCardLabel: string;
+    kronosCardLabel: string;
+    alphaCardLabel: string;
+    alphaCardSub: string;
+    selectedDate: string;
+    btcPrice: string;
+    btcReturn: string;
+    kronosReturn: string;
+    alphaSpread: string;
+    hoverHint: string;
+    legendKronos: string;
+    legendBtc: string;
+    baseCapitalNote: string;
   };
   agents: {
     eyebrow: string;
     title: string;
     subtitle: string;
     orchestratorLabel: string;
+    orchestratorTitle: string;
     orchestratorDesc: string;
     syncedBadge: string;
+    sealedBadge: string;
+    busLabel: string;
+    auditLive: string;
+    governanceSteps: Array<{
+      step: string;
+      label: string;
+      detail: string;
+    }>;
     list: Array<{
       code: string;
       role: string;
@@ -171,6 +200,41 @@ export interface Dictionary {
     tagline: string;
     disclaimer: string;
   };
+  newsPage: {
+    eyebrow: string;
+    title: string;
+    subtitle: string;
+    freeBadge: string;
+    aiBadge: string;
+    rssBadge: string;
+    updatedLabel: string;
+    btc24hLabel: string;
+    sentimentLabel: string;
+    cadenceLabel: string;
+    cadenceValue: string;
+    executiveTitle: string;
+    macroWatchLabel: string;
+    takeawaysTitle: string;
+    headlinesTitle: string;
+    readSource: string;
+    sentimentLabels: {
+      BULLISH: string;
+      NEUTRAL: string;
+      CAUTIOUS: string;
+      STRESS: string;
+    };
+    impactLabels: {
+      BULLISH: string;
+      BEARISH: string;
+      NEUTRAL: string;
+    };
+    promoTitle: string;
+    promoDesc: string;
+    promoPerfBtn: string;
+    promoCopyBtn: string;
+    disclaimer: string;
+    loadingText: string;
+  };
 }
 
 export const TRANSLATIONS: Record<Lang, Dictionary> = {
@@ -180,43 +244,48 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       home: 'Home',
       performance: 'Performance',
       technology: 'Technology',
+      news: 'Daily Brief',
       invest: 'Invest & Q&A',
       cta: 'Start Copy Trading',
     },
     home: {
-      pill: 'ACTIVE SINCE FEB 14, 2026 · 5 AUTONOMOUS AI AGENTS',
+      pill: 'LIVE ON BINANCE FUTURES · 5 AUTONOMOUS AI AGENTS',
       headlineTop: 'Maximum Efficiency. Minimum Risk.',
       headlineAccent: 'Engineered Autonomous Alpha.',
+      codeLine: '// agents[5].sync() · emotion = 0.00 · risk_shield = ARMED',
       subline:
-        'Five synchronized AI agents. Six months of reset-on-change engineering validation. Realized returns in both trending and sideways markets.',
+        'While human traders panic, hesitate, and chase noise, five autonomous AI agents read the market in cold silence — hunting trends, harvesting range liquidity, and locking profits around the clock.',
       ctaPrimary: 'Start Copy Trading',
       ctaSecondary: 'Explore Live Performance',
+      patienceNote:
+        'Discipline Note: Not an instant scalping bot. KRONOS AI can stay patiently in cash for days or weeks between high-conviction setups — allow at least 1 month (30+ days) to evaluate true performance.',
+      newsInvite: {
+        badge: 'FREE · DAILY AI BRIEF',
+        title: 'Free Daily Bitcoin News Analysis & AI Market Commentary',
+        desc: 'Read our MACRO_PULSE agent’s daily curated BTC briefings and market outlook — 100% free.',
+        cta: 'Read Free Brief',
+      },
       networkTitle: '5-AGENT NEURAL CORE',
       networkSub: 'LIVE SYNCHRONIZED EXECUTION',
-      portalPerfTag: 'VERIFIED CLOSED-TRADE RECORD',
-      portalPerfTitle: '82 Closed Trades. +345.98% Realized.',
-      portalPerfDesc:
-        'Inspect every single closed trade since Feb 14, 2026 alongside real-time Binance prices and winning execution maps.',
-      portalPerfBtn: 'Open Performance & Live Chart',
-      portalTechTag: 'PROPRIETARY BLACK-BOX ARCHITECTURE',
-      portalTechTitle: 'Five Agents. Zero Emotional Bias.',
-      portalTechDesc:
-        'Macro trend, liquidity grid, crash shield, wallet sizing, and global news sentiment — stress-tested via Vibe-Trading & Kronos.',
-      portalTechBtn: 'Explore 5-Agent AI & R&D',
-      hookTitle: 'What Does Compounding Discipline Look Like?',
-      hookSub: 'Simulate 3-month, 6-month, or 1-year growth based on realized pace — and get the 30-second setup guide.',
-      hookBtnCalc: 'Open Earnings Calculator & Q&A',
-      perYear: '1-Year Est.',
+      coreSubLabel: 'LIVE CORE',
+      trustStrip: {
+        liveLabel: 'Live on Binance Futures',
+        agentsLabel: '5 Autonomous AI Agents',
+        rdLabel: '6+ Months Verified R&D',
+        custodyLabel: '100% Non-Custodial',
+      },
     },
     pageHeaders: {
       perfTitle: 'Live Performance & Real-Time Market Map',
       perfSub: 'Realized closed-trade equity curve since Feb 14, 2026 paired with live Binance prices and winning AI entries.',
-      techTitle: '5-Agent AI Architecture & Engineering Rigor',
-      techSub: 'How five specialized autonomous agents and 6+ months of reset-on-change validation deliver maximum efficiency with controlled risk.',
+      techTitle: 'Sealed Multi-Agent Architecture & Meta-Orchestration',
+      techSub:
+        'How the central KRONOS AI meta-agent governs five independent intelligence units through continuous cross-auditing, strict veto discipline, and zero-emotion execution.',
       investTitle: 'Earnings Estimator, Copy Setup & Investor Q&A',
       investSub: 'Project your portfolio growth, review recommended non-custodial copy settings, or ask the engineering desk directly.',
       nextToPerf: 'Next: Live Performance & Charts',
       nextToTech: 'Next: 5-Agent AI & R&D Process',
+      nextToNews: 'Next: Free Daily Bitcoin Brief',
       nextToInvest: 'Next: Earnings Calculator & Q&A',
       backToHome: 'Back to Overview',
     },
@@ -246,25 +315,25 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       leadCardSync: 'Read-Only Feed Sync',
     },
     engineering: {
-      eyebrow: 'ENGINEERING & R&D DISCIPLINE',
-      title: 'Six Months of Relentless Dry-Run Cycles. Zero Shortcuts.',
+      eyebrow: 'R&D, TRAINING & VALIDATION PROTOCOL',
+      title: 'Extended Training, Relentless Trials & Zero-Tolerance Verification.',
       subtitle:
-        'True quantitative engineering follows one law: maximum efficiency, minimum cost. Every time a new safeguard, neural filter, or agent behavior was introduced, the entire validation clock was reset to zero and re-proven under real-time market turbulence.',
+        'Institutional quantitative engineering follows one rule: sustainable efficiency, measured risk, and zero assumptions. KRONOS AI matured over nearly a full year of continuous R&D, parallel candidate training, and prolonged live-market dry runs. Every time a new defensive safeguard or neural layer was added, the validation clock was reset to zero and re-proven under real market flow to eliminate curve-fitting.',
       milestones: [
         {
-          metric: '6+ Months',
-          label: 'Reset-on-Change Dry-Run Protocol',
-          desc: 'Every strategy upgrade restarted live forward-testing from scratch — ensuring zero look-ahead bias and verified stability before deployment.',
+          metric: '~1 Year',
+          label: 'Extended Multi-Cycle Training & Trials',
+          desc: 'Dozens of candidate architectures were stress-tested across shifting market cycles, volatility shocks, and quiet regimes; only the proven core survived into production.',
         },
         {
-          metric: 'Vibe + Kronos',
-          label: 'Dual-Engine Simulation & Interpretation',
-          desc: 'Stress-tested inside custom Vibe-Trading execution loops and interpreted via the Kronos analytical core to calibrate every edge case and safety layer.',
+          metric: 'Zero Overfit',
+          label: 'Reset-on-Change Validation Discipline',
+          desc: 'Every upgrade to the core architecture or safety shields restarted forward observation from scratch — re-proving stability strictly on unseen live data.',
         },
         {
-          metric: '5 AI Agents',
-          label: 'Modern Multi-Agent Software Stack',
-          desc: 'Engineered on contemporary distributed software architectures where specialized autonomous agents audit regime, liquidity, capital, risk, and news in parallel.',
+          metric: '100% Autonomous',
+          label: 'Meta-Agent Supervision & 24/7 Control',
+          desc: 'A closed-loop multi-agent ecosystem completely insulated from human hesitation, fatigue, and emotional impulse under constant central supervision.',
         },
       ],
     },
@@ -283,65 +352,102 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       winRate: 'Period Win Rate',
       hoverHint: 'Hover along the curve to inspect every closed trade',
       startPoint: 'Launch · Feb 14, 2026',
+      liveTransition: 'LIVE LAUNCH · DEC 4',
+      sourceBacktest: 'DRY RUN',
+      sourceLive: 'LIVE · BINANCE',
+      liveStandby: 'Live Monitoring · Awaiting Next Signal',
+      liveActiveTag: 'LIVE',
+      syncedLabel: 'Synced',
+      patienceTitle: 'PATIENCE & HORIZON DISCIPLINE · NOT AN INSTANT SCALPING BOT',
+      patienceBody:
+        'KRONOS AI never forces random hourly trades. During noisy or high-risk markets it deliberately sits in cash for extended periods to protect capital — keep copy trading active for at least 1 month (30+ days) to capture its full compounding edge.',
     },
-    liveChart: {
-      eyebrow: 'LIVE MARKET FEED & EXECUTION MAP',
-      title: 'Real-Time Prices & Winning AI Entries',
+    benchmark: {
+      eyebrow: 'LIVE MARKET BENCHMARK · KRONOS AI vs. BITCOIN',
+      title: 'Market-Agnostic Alpha. Win While the Crowd Loses.',
       subtitle:
-        'Live Binance market pricing paired with highlighted winning KRONOS AI Long & Short executions across our core liquidity universe.',
-      liveConnected: 'LIVE MARKET FEED CONNECTED',
-      liveReference: 'MARKET PRICE REFERENCE',
-      highlightedWins: 'Highlighted Winning Setups',
-      entry: 'Entry',
-      exit: 'Take Profit',
-      duration: 'Duration',
-      entryBadge: 'ENTRY',
-      tpBadge: 'TP',
+        'Bull, bear, or sideways — compare realized KRONOS AI equity against live Binance BTC/USDT from the exact same 0% baseline since Feb 14, 2026.',
+      liveConnected: 'LIVE BINANCE 1D FEED',
+      liveReference: 'REFERENCE FEED',
+      btcCardLabel: 'BTC/USDT (Buy & Hold)',
+      kronosCardLabel: 'KRONOS AI (Dual-Regime)',
+      alphaCardLabel: 'AI Alpha Spread',
+      alphaCardSub: 'Net outperformance vs. BTC since Feb 14, 2026',
+      selectedDate: 'Selected Date',
+      btcPrice: 'BTC/USDT Price',
+      btcReturn: 'BTC Return',
+      kronosReturn: 'KRONOS AI Return',
+      alphaSpread: 'Alpha Spread',
+      hoverHint: 'Hover along the chart to inspect any day’s live BTC price vs. KRONOS AI return',
+      legendKronos: 'KRONOS AI',
+      legendBtc: 'BTC/USDT',
+      baseCapitalNote: '$1,000 Base',
     },
     agents: {
-      eyebrow: 'PROPRIETARY MULTI-AGENT SWARM',
-      title: 'Indicators Alone Are Blind. Five Specialized AI Agents Act as One.',
+      eyebrow: 'SEALED MULTI-AGENT ARCHITECTURE',
+      title: 'No Single Signal Acts Alone. Five Units Under One Supreme Core.',
       subtitle:
-        'Instead of a single fragile script, KRONOS AI deploys a coordinated multi-agent ecosystem. A central regime classifier reads market structure while five independent agents govern trends, liquidity, wallet sizing, safety, and global news.',
-      orchestratorLabel: 'CENTRAL REGIME ORCHESTRATOR · PROPRIETARY BLACK-BOX',
+        'Unlike transparent scripts or single-indicator bots, KRONOS AI operates as an isolated institutional ecosystem. Five specialized agents analyze distinct dimensions in parallel while remaining strictly subordinate to central executive governance.',
+      orchestratorLabel: 'KRONOS AI · SUPREME META-AGENT ORCHESTRATOR',
+      orchestratorTitle: 'Central Command, Cross-Audit & Execution Authority',
       orchestratorDesc:
-        'Continuously classifies market state (Macro Trend vs. Volatility Compression vs. Systemic Stress) and synchronizes all 5 autonomous agents in real time.',
-      syncedBadge: '5 AGENTS · SYNCED',
+        'No subordinate module can enter or exit capital unilaterally. Every autonomous unit streams continuous telemetry into the sealed KRONOS AI core, where conflicting impulses are suppressed, risk thresholds are verified, and action is authorized only upon multi-layer consensus.',
+      syncedBadge: '5 UNITS · SUPERVISED',
+      sealedBadge: 'PROPRIETARY BLACK-BOX',
+      busLabel: 'ENCRYPTED COMMAND BUS',
+      auditLive: 'SUPERVISING',
+      governanceSteps: [
+        {
+          step: '01 · OBSERVATION',
+          label: 'Multi-Dimensional Signal Synthesis',
+          detail: 'Parallel units evaluate market structure, liquidity depth, and external context without exposing internal logic.',
+        },
+        {
+          step: '02 · CROSS-AUDIT',
+          label: 'Independent Veto & Consensus',
+          detail: 'Autonomous defensive layers cross-examine every candidate setup and freeze execution on structural stress.',
+        },
+        {
+          step: '03 · EXECUTION',
+          label: 'Zero-Emotion Autonomous Protocol',
+          detail: 'Only fully cleared setups reach Binance Futures with dynamically budgeted risk and continuous oversight.',
+        },
+      ],
       list: [
         {
-          code: 'AGENT 01 · MACRO_SENTINEL',
-          role: 'Trend & Breakout Division',
-          title: 'Macro Regime Agent',
-          desc: 'Monitors high-timeframe structural shifts and major directional breakouts. Enforces strict Anti-Whipsaw discipline so exhausted waves never trigger destructive re-entries.',
-          highlight: 'Structural Breakout · Dynamic Trailing Compression',
+          code: 'NODE 01 · ALPHA_CORE',
+          role: 'Directional Intelligence Layer',
+          title: 'Autonomous Signal Synthesis',
+          desc: 'Filters market noise through proprietary multi-stage models to isolate high-asymmetry directional opportunities. Remains silent in low-conviction environments and never deploys without central core clearance.',
+          highlight: 'Proprietary Core · Continuous Calibration',
         },
         {
-          code: 'AGENT 02 · LIQUIDITY_HUNTER',
-          role: 'Mean-Reversion Division',
-          title: 'Micro Grid & Liquidity Agent',
-          desc: 'Activates during sideways compression regimes to capture institutional liquidity sweeps across high-beta pairs with staged partial profit taking.',
-          highlight: 'Range Compression · Two-Stage Profit Lock',
+          code: 'NODE 02 · EQUILIBRIUM_AI',
+          role: 'Adaptive Regime Layer',
+          title: 'Dynamic Regime Adaptation',
+          desc: 'Monitors real-time structural transitions across expansion, compression, and turbulence — silently reshaping KRONOS AI’s execution cadence without exposing internal logic.',
+          highlight: 'Autonomous Phase Shift · Signal Isolation',
         },
         {
-          code: 'AGENT 03 · AEGIS_SHIELD',
-          role: 'Defensive Safety Division',
-          title: 'Systemic Risk & Crash Agent',
-          desc: 'Operates independently with supreme veto power. Detects hidden Bitcoin bleed, flash-crash velocity, and adverse volatility regimes — blocking risky entries or liquidating exposure immediately.',
-          highlight: '3-Layer Circuit Breaker · Supreme Veto Authority',
+          code: 'NODE 03 · AEGIS_VETO',
+          role: 'Independent Protection Protocol',
+          title: 'Supreme Veto & Shield Agent',
+          desc: 'Operates completely independent of profit-seeking modules. Holds sovereign authority to block new entries or neutralize exposure the instant systemic anomalies or tail risks emerge.',
+          highlight: 'Independent Veto Power · Zero-Compromise Shield',
         },
         {
-          code: 'AGENT 04 · TREASURY_AI',
-          role: 'Wallet & Sizing Division',
-          title: 'Capital & Leverage Allocation Agent',
-          desc: 'Manages the wallet like an institutional risk desk. Evaluates the composite AI confidence score to dynamically size entry capital, exit tranches, and isolated leverage per setup.',
-          highlight: 'Confidence-Scaled Leverage · Dynamic Slot Control',
+          code: 'NODE 04 · CAPITAL_GOVERNOR',
+          role: 'Institutional Capital Governance',
+          title: 'Autonomous Capital Governance',
+          desc: 'Evaluates portfolio heat through an institutional risk-desk lens, calibrating exposure and protection boundaries dynamically from the central core’s live confidence matrix.',
+          highlight: 'Dynamic Risk Budget · Institutional Discipline',
         },
         {
-          code: 'AGENT 05 · SENTIMENT_RADAR',
-          role: 'News & Macro Catalyst Division',
-          title: 'Global News & Sentiment Agent',
-          desc: 'Continuously ingests breaking crypto headlines, macroeconomic releases, and sudden narrative shifts — feeding real-time impact signals to bias direction or tighten defense ahead of news shocks.',
-          highlight: 'Real-Time Catalyst Parsing · Pre-Impact Bias Shift',
+          code: 'NODE 05 · MACRO_PULSE',
+          role: 'Global Context Layer',
+          title: 'Global Context & Catalyst Agent',
+          desc: 'Looks beyond raw price charts by continuously parsing global macro developments and external catalysts, delivering proactive defensive intelligence directly to the KRONOS AI core.',
+          highlight: '24/7 Global Telemetry · Proactive Defense',
         },
       ],
     },
@@ -362,13 +468,13 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
         {
           id: 'base',
           name: 'Standard (1.0x)',
-          desc: 'Full realized pace (~18.1%/mo compounded)',
+          desc: 'Full realized pace (~{rate}%/mo compounded)',
           factor: 1.0,
         },
         {
           id: 'conservative',
           name: 'Conservative (0.65x)',
-          desc: 'Reduced volatility sizing (~11.8%/mo compounded)',
+          desc: 'Reduced volatility sizing (~{rate}%/mo compounded)',
           factor: 0.65,
         },
       ],
@@ -399,22 +505,22 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
         {
           label: 'Copy Mode (Critical)',
           value: 'Fixed Ratio',
-          note: 'Preserves exact proportional sizing across Macro and Grid slots. Avoid Fixed Amount.',
+          note: 'Preserves exact proportional allocation across all autonomous modules. Avoid Fixed Amount.',
         },
         {
           label: 'Recommended Capital',
           value: '$500+ ($1,000 Optimal)',
-          note: 'Ensures Binance minimum order sizes execute smoothly during 50% partial take-profits.',
+          note: 'Ensures Binance minimum order thresholds execute smoothly across staged autonomous exits.',
         },
         {
           label: 'Optional Stop-Loss Cap',
           value: '20% – 25%',
-          note: 'Sits safely above the 10.08% historical Max DD so normal pullbacks don’t interrupt compounding.',
+          note: 'Sits comfortably above historical realized drawdowns so routine volatility does not interrupt compounding.',
         },
         {
           label: 'Margin & Leverage',
           value: 'Isolated · Auto-Mirror',
-          note: 'Let Treasury AI scale leverage dynamically (3.5x–6.0x) rather than overriding manually.',
+          note: 'Keep automatic mirroring enabled so CAPITAL_GOVERNOR calibrates risk dynamically without manual overrides.',
         },
       ],
       stepsHeading: 'Quick Setup Checklist (30 Seconds)',
@@ -467,7 +573,45 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
     footer: {
       tagline: 'Engineered 5-Agent Hybrid Quantitative Intelligence · Maximum Efficiency, Minimum Risk',
       disclaimer:
-        'Risk Disclosure: Cryptocurrency futures trading involves substantial risk of loss. Realized historical performance since Feb 14, 2026 does not guarantee future results. Trade only with capital you can afford to risk.',
+        'Risk Disclosure: Cryptocurrency futures trading involves substantial risk of loss. KRONOS AI operates live and autonomously on Binance Futures; historical and live execution records do not guarantee future results. Trade only with capital you can afford to risk.',
+    },
+    newsPage: {
+      eyebrow: 'NODE 05 · MACRO_PULSE INTELLIGENCE',
+      title: 'Daily Bitcoin & Macro News Brief',
+      subtitle:
+        'Free daily market commentary and curated Bitcoin intelligence compiled automatically by our MACRO_PULSE news agent across top crypto wires.',
+      freeBadge: '100% FREE DAILY BRIEF',
+      aiBadge: 'GEMINI AI SYNTHESIS',
+      rssBadge: 'LIVE RSS WIRE',
+      updatedLabel: 'Last Sync',
+      btc24hLabel: 'BTC/USDT 24h Pulse',
+      sentimentLabel: 'Market Tone Score',
+      cadenceLabel: 'Publication Schedule & Sources',
+      cadenceValue: 'CoinDesk · Cointelegraph · Decrypt',
+      executiveTitle: 'Executive Market Commentary',
+      macroWatchLabel: 'MACRO_PULSE 24h Watch',
+      takeawaysTitle: 'Key Curated Takeaways',
+      headlinesTitle: 'Latest Bitcoin & Macro Dispatches',
+      readSource: 'Read Source',
+      sentimentLabels: {
+        BULLISH: 'CONSTRUCTIVE',
+        NEUTRAL: 'BALANCED',
+        CAUTIOUS: 'CAUTIOUS',
+        STRESS: 'HIGH STRESS',
+      },
+      impactLabels: {
+        BULLISH: 'BULLISH',
+        BEARISH: 'RISK-OFF',
+        NEUTRAL: 'NEUTRAL',
+      },
+      promoTitle: 'Automated Intelligence Backed by Autonomous Execution',
+      promoDesc:
+        'MACRO_PULSE monitors global market narratives around the clock as part of our 5-agent KRONOS AI architecture. Inspect our live realized equity curve anytime.',
+      promoPerfBtn: 'Explore Live Performance',
+      promoCopyBtn: 'Start Copy Trading',
+      disclaimer:
+        'Informational Market Brief: Curated from public news wires and automated AI synthesis for educational context only — not personalized financial or investment advice.',
+      loadingText: 'Synchronizing latest Bitcoin intelligence...',
     },
   },
 
@@ -477,43 +621,48 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       home: 'Ana Sayfa',
       performance: 'Performans',
       technology: 'Teknoloji',
+      news: 'Günlük Bülten',
       invest: 'Kazanç & SSS',
       cta: 'Start Copy Trading',
     },
     home: {
-      pill: '14 ŞUBAT 2026’DAN BERİ AKTİF · 5 OTONOM AI AJANI',
+      pill: 'BİNANCE FUTURES’TA CANLI · 5 OTONOM AI AJANI',
       headlineTop: 'Maksimum Verim. Minimum Risk.',
       headlineAccent: 'Mühendislik Odaklı Otonom AI.',
+      codeLine: '// ajanlar[5].senkron() · duygu = 0.00 · risk_kalkanı = AKTİF',
       subline:
-        'Beş senkronize yapay zeka ajanı. 6+ aylık sıfırdan doğrulamalı Ar-Ge disiplini. Hem trendde hem yatay piyasada gerçekleşen getiri.',
+        'İnsanlar panikleyip tereddüt ederken, beş otonom yapay zeka ajanı piyasayı soğukkanlılıkla okur — trendde avlanır, yatayda likidite toplar, siz uyurken kârı kilitler.',
       ctaPrimary: 'Start Copy Trading',
       ctaSecondary: 'Canlı Performansı İncele',
+      patienceNote:
+        'Disiplin Notu: Anlık al-sat (scalping) botu değildir. Uzun süre işlemsiz nakitte bekleyip yalnızca yüksek olasılıklı kurulumlara girer — gerçek performans için en az 1 ay (30+ gün) devam edilmelidir.',
+      newsInvite: {
+        badge: 'ÜCRETSİZ · GÜNLÜK AI BÜLTEN',
+        title: 'Her Gün Ücretsiz Bitcoin Haber Analizi & AI Piyasa Yorumları',
+        desc: 'MACRO_PULSE ajanımızın global kaynaklardan derlediği günlük BTC haber özetlerine ve piyasa yorumlarına ücretsiz göz atın.',
+        cta: 'Ücretsiz Yorumları Oku',
+      },
       networkTitle: '5 AJANLI SİNİRSEL ÇEKİRDEK',
       networkSub: 'CANLI SENKRONİZE YÜRÜTME',
-      portalPerfTag: 'DOĞRULANMIŞ KAPANMIŞ İŞLEM KAYDI',
-      portalPerfTitle: '82 Kapanmış İşlem. +%345.98 Getiri.',
-      portalPerfDesc:
-        '14 Şubat 2026’dan bugüne her bir kapanmış işlemi, canlı Binance fiyatlarını ve grafikteki kazanç noktalarını inceleyin.',
-      portalPerfBtn: 'Performans ve Canlı Grafiği Aç',
-      portalTechTag: 'TESCİLLİ KARA KUTU MİMARİSİ',
-      portalTechTitle: 'Beş Uzman Ajan. Sıfır Duygu.',
-      portalTechDesc:
-        'Makro trend, likidite grid, kriz kalkanı, cüzdan yönetimi ve global haber analizi — Vibe-Trading ve Kronos ile test edildi.',
-      portalTechBtn: '5 Ajanlı AI ve Ar-Ge Sürecini Gör',
-      hookTitle: 'Bileşik Disiplin Sermayenizi Nereye Taşır?',
-      hookSub: 'Gerçekleşen performansa göre 3 ay, 6 ay ve 1 yıllık kazancınızı hesaplayın ve 30 saniyelik kurulum rehberine ulaşın.',
-      hookBtnCalc: 'Kazanç Hesaplayıcı ve SSS’yi Aç',
-      perYear: '1 Yıllık Tahmini',
+      coreSubLabel: 'CANLI ÇEKİRDEK',
+      trustStrip: {
+        liveLabel: 'Binance Futures’ta Canlı',
+        agentsLabel: '5 Otonom AI Ajanı',
+        rdLabel: '6+ Ay Ar-Ge Doğrulaması',
+        custodyLabel: 'Sıfır Emanet (Non-Custodial)',
+      },
     },
     pageHeaders: {
       perfTitle: 'Canlı Performans & Piyasa İşlem Haritası',
       perfSub: '14 Şubat 2026’dan bu yana kapanmış işlemlerin gerçek kasa eğrisi, anlık Binance kurları ve AI kazanç noktaları.',
-      techTitle: '5 Ajanlı AI Mimarisi & Mühendislik Süreci',
-      techSub: 'Beş uzman otonom ajanın ve 6+ aylık sıfırdan doğrulamalı Ar-Ge disiplininin maksimum verimi nasıl ürettiğini keşfedin.',
+      techTitle: 'Kapalı Kutu Çoklu-Ajan Mimarisi & Üst Yönetişim',
+      techSub:
+        'Merkezi KRONOS AI üst çekirdeğinin beş bağımsız yapay zeka birimini mutlak denetim, çapraz doğrulama ve sıfır duygu protokolüyle nasıl orkestre ettiğini keşfedin.',
       investTitle: 'Kazanç Hesaplayıcı, Kopyalama Rehberi & SSS',
       investSub: 'Aylık ve yıllık getiri projeksiyonunuzu hesaplayın, önerilen ayarları görün veya mühendislik ekibine doğrudan soru sorun.',
       nextToPerf: 'Sıradaki: Canlı Performans & Grafikler',
       nextToTech: 'Sıradaki: 5 Ajanlı AI & Ar-Ge Süreci',
+      nextToNews: 'Sıradaki: Ücretsiz Günlük Bülten',
       nextToInvest: 'Sıradaki: Kazanç Hesaplayıcı & SSS',
       backToHome: 'Ana Sayfaya Dön',
     },
@@ -543,25 +692,25 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       leadCardSync: 'Salt-Okunur Canlı Senkron',
     },
     engineering: {
-      eyebrow: 'MÜHENDİSLİK & AR-GE DİSİPLİNİ',
-      title: '6 Aylık Kesintisiz Dry-Run Döngüsü. Sıfır Tesadüf.',
+      eyebrow: 'AR-GE, EĞİTİM & DOĞRULAMA PROTOKOLÜ',
+      title: 'Uzun Soluklu Eğitim, Kesintisiz Deneme ve Sıfır Toleranslı Doğrulama.',
       subtitle:
-        'Gerçek mühendislik tek bir kurala dayanır: maksimum verim, minimum maliyet. Stratejiye yeni bir özellik, güvenlik kalkanı veya ajan katmanı eklendiği her an test süreci sıfırdan başlatılarak canlı piyasa koşullarında yeniden doğrulandı.',
+        'Kurumsal kantitatif mühendislik tek bir ilkeye dayanır: sürdürülebilir verim, ölçülü risk ve sıfır varsayım. KRONOS AI; yaklaşık 1 yıla yayılan kapsamlı Ar-Ge, paralel model eğitimleri ve uzun soluklu canlı piyasa simülasyonlarından (dry-run) geçirilerek olgunlaştırıldı. Mimariye eklenen her yeni koruma katmanı, geçmiş veri ezberini önlemek amacıyla doğrulama sürecini sıfırdan başlatma disipliniyle gerçek piyasa akışında yeniden kanıtlandı.',
       milestones: [
         {
-          metric: '6+ Ay',
-          label: 'Her Güncellemede Sıfırlanan Dry-Run',
-          desc: 'Strateji değiştiğinde veya yeni güvenlik adımı eklendiğinde tüm gözlem süreci sıfırdan başlatıldı; geçmişi ezberlemeyen kararlı yapı kuruldu.',
+          metric: '~1 Yıl',
+          label: 'Kapsamlı Eğitim & Deneme Süreci',
+          desc: 'Farklı piyasa döngüleri, ani volatilite şokları ve uzun durgunluk dönemleri boyunca çok sayıda aday model elendi; yalnızca istikrarını kanıtlayan çekirdek yapı canlıya taşındı.',
         },
         {
-          metric: 'Vibe + Kronos',
-          label: 'Çift Motorlu Simülasyon & Yorumlama',
-          desc: 'Özel Vibe-Trading motoruyla uç senaryolarda test edildi, Kronos analitik zekasıyla yorumlanarak her güvenlik adımı ince hesaplandı.',
+          metric: 'Sıfır Ezber',
+          label: 'Katı Yeniden Doğrulama Disiplini',
+          desc: 'Çekirdek mimariye veya güvenlik katmanlarına yapılan her iyileştirmede ileriye dönük gözlem süreci sıfırdan başlatılarak canlı piyasa koşullarında tekrar doğrulandı.',
         },
         {
-          metric: '5 AI Ajanı',
-          label: 'Güncel Yazılım & Özel Ajan Mimarisi',
-          desc: 'Modern yazılım sistemleri üzerinde rejim, likidite, cüzdan yönetimi, kriz güvenliği ve global haber akışını paralel yöneten özel ajan ağı.',
+          metric: '%100 Otonom',
+          label: 'Üst Ajan Gözetimi & Kesintisiz İcra',
+          desc: 'İnsan duygularından ve anlık refleks hatalarından tamamen arındırılmış, 7/24 merkezi denetim altında çalışan kapalı devre çoklu-ajan ekosistemi.',
         },
       ],
     },
@@ -580,65 +729,102 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       winRate: 'Dönem Win Rate',
       hoverHint: 'Her kapanmış işlemi görmek için grafik üzerinde gezinin',
       startPoint: 'Başlangıç · 14 Şub 2026',
+      liveTransition: 'CANLI GEÇİŞ · 4 ARA',
+      sourceBacktest: 'DRY RUN',
+      sourceLive: 'CANLI · BİNANCE',
+      liveStandby: 'Canlı İzleme · Yeni Sinyal Bekleniyor',
+      liveActiveTag: 'CANLI',
+      syncedLabel: 'Son Senkron',
+      patienceTitle: 'SABIR & SÜRE DİSİPLİNİ · ANLIK AL-SAT BOTU DEĞİLDİR',
+      patienceBody:
+        'KRONOS AI her saat rastgele işlem açan bir scalping botu değildir; gürültülü veya riskli piyasalarda günlerce hatta haftalarca işlemsiz (nakitte) bekleyerek sermayeyi korur. Gerçek performansı görmek için en az 1 ay (30+ gün) kesintisiz devam edilmelidir.',
     },
-    liveChart: {
-      eyebrow: 'CANLI PİYASA FİYATLARI & İŞLEM HARİTASI',
-      title: 'Anlık Kurlar ve AI Kazanç Noktaları',
+    benchmark: {
+      eyebrow: 'CANLI PİYASA KIYASLAMASI · KRONOS AI vs. BITCOIN',
+      title: 'Piyasadan Bağımsız Getiri. Herkes Kaybederken Kazanın.',
       subtitle:
-        'Ana likidite paritelerinde canlı piyasa fiyatları ve KRONOS AI’ın grafik üzerinde yakaladığı öne çıkan kârlı Long & Short işlemleri.',
-      liveConnected: 'CANLI PİYASA VERİSİ BAĞLI',
-      liveReference: 'PİYASA FİYAT REFERANSI',
-      highlightedWins: 'Öne Çıkan Kazanç İşlemi',
-      entry: 'Giriş',
-      exit: 'Kâr Al',
-      duration: 'Süre',
-      entryBadge: 'GİRİŞ',
-      tpBadge: 'TP',
+        'Yükselişte de, düşüşte de, yatay piyasada da — 14 Şubat 2026’dan bugüne gerçek Binance BTC/USDT fiyatı ile KRONOS AI performansının aynı %0 başlangıç ekseninde canlı kıyaslaması.',
+      liveConnected: 'CANLI BİNANCE 1G VERİSİ',
+      liveReference: 'REFERANS VERİ',
+      btcCardLabel: 'BTC/USDT (Al & Tut)',
+      kronosCardLabel: 'KRONOS AI (Çift Yönlü)',
+      alphaCardLabel: 'AI Alpha Farkı',
+      alphaCardSub: '14 Şub 2026’dan beri BTC’ye göre net üstünlük',
+      selectedDate: 'Seçili Tarih',
+      btcPrice: 'BTC/USDT Fiyat',
+      btcReturn: 'BTC Getirisi',
+      kronosReturn: 'KRONOS AI Getirisi',
+      alphaSpread: 'Alpha Farkı',
+      hoverHint: 'Herhangi bir gündeki BTC fiyatı ve KRONOS AI farkını görmek için gezinin',
+      legendKronos: 'KRONOS AI',
+      legendBtc: 'BTC/USDT',
+      baseCapitalNote: '$1,000 Baz',
     },
     agents: {
-      eyebrow: 'TESCİLLİ ÇOKLU-AJAN MİMARİSİ',
-      title: 'İndikatörler Tek Başına Kördür. 5 Uzman AI Ajanı Birlikte Çalışır.',
+      eyebrow: 'KAPALI KUTU ÇOKLU-AJAN MİMARİSİ',
+      title: 'Hiçbir Sinyal Tek Başına Hareket Etmez. Beş Birim Tek Bir Üst Akla Bağlıdır.',
       subtitle:
-        'Tek bir kırılgan script yerine, merkezi rejim tespit sistemiyle senkronize çalışan 5 bağımsız yapay zeka ajanı: trend takibi, yatay grid, kriz güvenliği, cüzdan/kaldıraç yönetimi ve global haber analizi.',
-      orchestratorLabel: 'MERKEZİ REJİM ORKESTRATÖRÜ · KAPALI KUTU ZEKASI',
+        'Klasik açık indikatör botlarının aksine KRONOS AI izole ve çok katmanlı bir otonom ekosistem olarak çalışır. Beş bağımsız yapay zeka birimi birbirinden ayrı boyutları okurken, nihai karar ve yürütme yetkisi yalnızca merkezi üst çekirdeğe aittir.',
+      orchestratorLabel: 'KRONOS AI · ÜST AJAN & MERKEZİ ORKESTRATÖR',
+      orchestratorTitle: 'Merkezi Komuta, Çapraz Denetim ve İcra Otoritesi',
       orchestratorDesc:
-        'Piyasa rejimini (Makro Trend / Yatay Sıkışma / Sistemik Stres) anlık tespit eder ve 5 uzman otonom ajanı eşzamanlı koordine eder.',
-      syncedBadge: '5 AJAN · SENKRONİZE',
+        'Alt birimlerin hiçbiri tek başına pozisyon açamaz veya sermayeyi riske atamaz. Tüm uzman ajanlar sürekli telemetri akışını mühürlü KRONOS AI üst çekirdeğine raporlar; birimler birbiriyle çapraz doğrulamadan geçirilir, çelişen sinyaller elenir ve yalnızca tam konsensüs sağlandığında işlem yetkisi verilir.',
+      syncedBadge: '5 BİRİM · DENETİMLİ',
+      sealedBadge: 'KAPALI KUTU PROTOKOL',
+      busLabel: 'ŞİFRELİ KOMUTA HATTI',
+      auditLive: 'DENETLENİYOR',
+      governanceSteps: [
+        {
+          step: '01 · SÜREKLİ GÖZLEM',
+          label: 'Çok Boyutlu Sinyal Sentezi',
+          detail: 'Paralel birimler piyasa yapısını, likidite dengesini ve dış bağlamı iç mantığı açığa çıkarmadan sürekli tarar.',
+        },
+        {
+          step: '02 · ÇAPRAZ DENETİM',
+          label: 'Bağımsız Veto & Mutabakat',
+          detail: 'Kâr odaklı olmayan bağımsız kalkan katmanları her adımı sorgular; risk gördüğü anda süreci mühürler.',
+        },
+        {
+          step: '03 · KONTROLLÜ İCRA',
+          label: 'Sıfır Duygu Protokolü',
+          detail: 'Yalnızca tüm katmanlardan onay alan yüksek kaliteli kurulumlar dinamik risk bütçesiyle icra edilir.',
+        },
+      ],
       list: [
         {
-          code: 'AJAN 01 · MACRO_SENTINEL',
-          role: 'Makro Trend Birimi',
-          title: 'Makro Trend Takip Ajanı',
-          desc: 'Büyük zaman dilimlerindeki yapısal yön kırılımlarını yakalar. Özel Anti-Whipsaw disiplini sayesinde yorgun dalgalarda testereye girmez.',
-          highlight: 'Yapısal Kırılım · Dinamik Daralan Takip Stopu',
+          code: 'NODE 01 · ALPHA_CORE',
+          role: 'Yön İstihbaratı Katmanı',
+          title: 'Otonom Sinyal Sentez Birimi',
+          desc: 'Piyasa gürültüsünü çok katmanlı tescilli modellerle filtreleyerek yalnızca yüksek asimetri sunan anları ayrıştırır. Zayıf dönemlerde sessiz kalır; üst çekirdek onayı olmadan asla aksiyon almaz.',
+          highlight: 'Kapalı Kutu Model · Sürekli Kalibrasyon',
         },
         {
-          code: 'AJAN 02 · LIQUIDITY_HUNTER',
-          role: 'Yatay Piyasa Birimi',
-          title: 'Grid & Likidite Avcısı Ajanı',
-          desc: 'Yatay sıkışma dönemlerinde devreye girerek altcoinlerdeki kurumsal likidite süpürmelerini yakalar ve kademeli kâr realizasyonu uygular.',
-          highlight: 'Yatay Sıkışma · İki Kademeli Kâr Kilidi',
+          code: 'NODE 02 · EQUILIBRIUM_AI',
+          role: 'Dinamik Rejim Katmanı',
+          title: 'Dinamik Rejim Adaptasyon Birimi',
+          desc: 'Piyasanın karakter değiştirdiği geçiş evrelerini anlık olarak saptar; iç mekaniği dışarı açmadan KRONOS AI’ın çalışma temposunu ve tepki hassasiyetini sessizce yeniden ayarlar.',
+          highlight: 'Otonom Faz Geçişi · Sinyal İzolasyonu',
         },
         {
-          code: 'AJAN 03 · AEGIS_SHIELD',
-          role: 'Güvenlik & Kriz Birimi',
-          title: 'Sistemik Risk & Güvenlik Ajanı',
-          desc: 'Üst veto yetkisiyle bağımsız çalışır. Ters bir piyasa akışı, gizli BTC kanaması veya ani şok tespit ettiğinde yeni girişleri kilitler veya açık işlemleri güvenle kapatır.',
-          highlight: '3 Katmanlı Devre Kesici · Üst Veto Yetkisi',
+          code: 'NODE 03 · AEGIS_VETO',
+          role: 'Bağımsız Koruma Protokolü',
+          title: 'Üst Veto & Kalkan Ajanı',
+          desc: 'Getiri arayan modüllerden tamamen bağımsız çalışır. Piyasada olağandışı baskı, ani stres veya yapısal bozulma sezdiği anda yeni girişleri kilitleme ve korumaya geçme yetkisine sahiptir.',
+          highlight: 'Bağımsız Veto Yetkisi · Sıfır Taviz Protokolü',
         },
         {
-          code: 'AJAN 04 · TREASURY_AI',
-          role: 'Cüzdan & Kaldıraç Birimi',
-          title: 'Sermaye & Kaldıraç Yönetim Ajanı',
-          desc: 'Cüzdanı kurumsal risk masası gibi yönetir. Botun anlık güven skoruna göre giriş/çıkış miktarını, slot dağılımını ve izole kaldıraç oranını otonom ayarlar.',
-          highlight: 'Güven Skorlu Kaldıraç · Dinamik Cüzdan Kontrolü',
+          code: 'NODE 04 · CAPITAL_GOVERNOR',
+          role: 'Kurumsal Sermaye Yönetişimi',
+          title: 'Otonom Risk & Tahsis Ajanı',
+          desc: 'Cüzdanı kurumsal bir risk masası titizliğiyle yönetir. Merkez çekirdekten gelen gerçek zamanlı güven matrisine göre sermaye dağılımını ve koruma sınırlarını otonom biçimde ölçekler.',
+          highlight: 'Dinamik Risk Bütçesi · Kurumsal Disiplin',
         },
         {
-          code: 'AJAN 05 · SENTIMENT_RADAR',
-          role: 'Haber & Katalizör Birimi',
-          title: 'Global Haber & Duygu Analiz Ajanı',
-          desc: 'Güncel kripto ve makroekonomi haber akışlarını anlık tarar. Kritik gelişmelerin piyasa etkisini puanlayarak botun yön eğilimini ve savunma sertliğini proaktif yönlendirir.',
-          highlight: 'Anlık Haber Etkisi · Proaktif Yön & Risk Ayarı',
+          code: 'NODE 05 · MACRO_PULSE',
+          role: 'Küresel Bağlam Katmanı',
+          title: 'Küresel Bağlam & Katalizör Ajanı',
+          desc: 'Yalnızca fiyat mumlarıyla sınırlı kalmaz; küresel gelişmeleri ve dış katalizör akışını 7/24 tarayarak olası şoklar fiyata tam yansımadan önce KRONOS AI üst çekirdeğine proaktif savunma verisi üretir.',
+          highlight: '7/24 Küresel Tarama · Proaktif Savunma',
         },
       ],
     },
@@ -659,13 +845,13 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
         {
           id: 'base',
           name: 'Standart (1.0x)',
-          desc: 'Gerçekleşen standart tempo (~aylık %18.1 bileşik)',
+          desc: 'Gerçekleşen standart tempo (~aylık %{rate} bileşik)',
           factor: 1.0,
         },
         {
           id: 'conservative',
           name: 'Muhafazakâr (0.65x)',
-          desc: 'Daha düşük dalgalanma (~aylık %11.8 bileşik)',
+          desc: 'Daha düşük dalgalanma (~aylık %{rate} bileşik)',
           factor: 0.65,
         },
       ],
@@ -696,22 +882,22 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
         {
           label: 'Kopyalama Modu (Önemli)',
           value: 'Fixed Ratio (Sabit Oran)',
-          note: 'Makro ve Grid slotlarındaki oranları birebir korur. Fixed Amount önerilmez.',
+          note: 'Tüm otonom modüllerdeki oransal tahsisi birebir korur. Fixed Amount önerilmez.',
         },
         {
           label: 'Önerilen Minimum Bakiye',
           value: '$500+ ($1,000 İdeal)',
-          note: '%50 kısmi kâr alımında Binance minimum emir alt limitine takılmamak için idealdir.',
+          note: 'Kademeli otonom çıkışlarda Binance minimum emir alt limitlerine takılmadan akıcı yürütme sağlar.',
         },
         {
           label: 'Opsiyonel Zarar-Kes Limiti',
           value: '%20 – %25',
-          note: 'Tarihsel %10.08 Max DD’nin üzerinde bırakılmalı ki normal geri çekilmelerde erken çıkılmasın.',
+          note: 'Gerçekleşen tarihsel geri çekilmelerin üzerinde bırakılmalı ki olağan piyasa dalgalanmaları bileşik büyümeyi erken kesmesin.',
         },
         {
           label: 'Marjin & Kaldıraç',
           value: 'İzole · Otomatik Yansıt',
-          note: 'Kaldıracı elle sabitlemeyin; Ajan 04 (Treasury AI) sinyale göre 3.5x–6.0x otomatik ayarlasın.',
+          note: 'Kaldıracı elle sabitlemeyin; CAPITAL_GOVERNOR biriminin risk bütçesini otonom ölçeklemesine izin verin.',
         },
       ],
       stepsHeading: '30 Saniyelik Kurulum Kontrol Listesi',
@@ -764,7 +950,45 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
     footer: {
       tagline: '5 Ajanlı Hibrit Quant Zekası · Maksimum Verim, Minimum Risk',
       disclaimer:
-        'Risk Bildirimi: Kripto vadeli işlemler yüksek risk içerir. 14 Şubat 2026’dan bu yana gerçekleşen geçmiş işlem performansı gelecekteki sonuçların garantisi değildir. Yalnızca riskini yönetebileceğiniz sermaye ile işlem yapınız.',
+        'Risk Bildirimi: Kripto vadeli işlemler yüksek risk içerir. KRONOS AI Binance Futures üzerinde canlı ve otonom olarak çalışmaktadır; geçmiş ve canlı performans kayıtları gelecekteki sonuçların garantisi değildir. Yalnızca riskini yönetebileceğiniz sermaye ile işlem yapınız.',
+    },
+    newsPage: {
+      eyebrow: 'NODE 05 · MACRO_PULSE İSTİHBARAT',
+      title: 'Günlük Bitcoin & Makro Haber Analizi',
+      subtitle:
+        'MACRO_PULSE haber ajanımızın küresel kaynaklardan her gün otomatik tarayıp özetlediği ücretsiz Bitcoin bülteni ve piyasa yorumları.',
+      freeBadge: '%100 ÜCRETSİZ GÜNLÜK BÜLTEN',
+      aiBadge: 'GEMİNİ AI ANALİZİ',
+      rssBadge: 'CANLI RSS AKIŞI',
+      updatedLabel: 'Son Güncelleme',
+      btc24hLabel: 'BTC/USDT 24s Nabız',
+      sentimentLabel: 'Piyasa Tonu Skoru',
+      cadenceLabel: 'Yayın Takvimi & Kaynaklar',
+      cadenceValue: 'CoinDesk · Cointelegraph · Decrypt',
+      executiveTitle: 'Günün Piyasa Yorumu',
+      macroWatchLabel: 'MACRO_PULSE 24s Odağı',
+      takeawaysTitle: 'Öne Çıkan Başlıklar & Etki Analizi',
+      headlinesTitle: 'Son Bitcoin & Makro Haber Akışı',
+      readSource: 'Kaynağa Git',
+      sentimentLabels: {
+        BULLISH: 'POZİTİF TON',
+        NEUTRAL: 'DENGELİ',
+        CAUTIOUS: 'TEMKİNLİ',
+        STRESS: 'YÜKSEK STRES',
+      },
+      impactLabels: {
+        BULLISH: 'POZİTİF',
+        BEARISH: 'RİSKLİ',
+        NEUTRAL: 'NÖTR',
+      },
+      promoTitle: 'Haber İstihbaratının Arkasındaki Otonom Sistem',
+      promoDesc:
+        'MACRO_PULSE, 5 ajanlı KRONOS AI mimarimizin bir parçası olarak küresel haber akışını 7/24 izler. Canlı gerçekleşen performans eğrimizi dilediğiniz an inceleyebilirsiniz.',
+      promoPerfBtn: 'Canlı Performansı İncele',
+      promoCopyBtn: 'Start Copy Trading',
+      disclaimer:
+        'Bilgilendirme Notu: Bu bülten halka açık haber kaynaklarından otomatik olarak derlenir; yalnızca bilgilendirme amaçlıdır, yatırım tavsiyesi niteliği taşımaz.',
+      loadingText: 'Güncel Bitcoin haber bülteni yükleniyor...',
     },
   },
 
@@ -774,43 +998,48 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       home: '首页',
       performance: '实盘表现',
       technology: '核心技术',
+      news: '每日简报',
       invest: '收益与问答',
       cta: '开始跟单',
     },
     home: {
-      pill: '自 2026年2月14日 运行 · 5 大自主 AI 智能体',
+      pill: '币安合约实盘运行 · 5 大自主 AI 智能体',
       headlineTop: '极致效率。极低回撤。',
       headlineAccent: '工程级自主 AI 量化。',
+      codeLine: '// agents[5].sync() · emotion = 0.00 · risk_shield = ARMED',
       subline:
-        '五大专业 AI 智能体实时协同，历经 6 个月以上严格归零模拟验证，在单边趋势与横盘震荡中双轨捕捉真实收益。',
+        '当人类交易者在恐慌与犹豫中追涨杀跌，五大自主 AI 智能体正冷静洞察盘面 —— 趋势中猎杀突破，震荡中收割流动性，全天候自动锁利。',
       ctaPrimary: '开始跟单',
       ctaSecondary: '查看实盘表现',
+      patienceNote:
+        '运行纪律：非高频刷单机器人。在无序行情中会耐心空仓等待数天甚至数周，仅在高胜率结构出现时出击 —— 建议至少持续跟单 1 个月（30 天以上）以评估真实表现。',
+      newsInvite: {
+        badge: '免费 · 每日 AI 简报',
+        title: '每日免费比特币新闻解析与 AI 市场点评',
+        desc: '免费阅读 MACRO_PULSE 智能体每日精选的比特币要闻、资金情绪解读与宏观展望。',
+        cta: '免费阅读简报',
+      },
       networkTitle: '五智能体神经量化内核',
       networkSub: '全天候实时协同执行',
-      portalPerfTag: '真实平仓历史曲线',
-      portalPerfTitle: '82 笔平仓。+345.98% 实盘累计收益。',
-      portalPerfDesc:
-        '逐笔查阅自 2026年2月14日 以来的全部已平仓记录，同步查看币安实时报价与精选多空盈利入场图谱。',
-      portalPerfBtn: '进入实盘曲线与实时行情',
-      portalTechTag: '专有黑盒多智能体架构',
-      portalTechTitle: '五大智能体。零情绪干扰。',
-      portalTechDesc:
-        '宏观趋势、震荡网格、防崩盘护盾、资金杠杆管理与全球新闻雷达 —— 经 Vibe-Trading 与 Kronos 双引擎验证。',
-      portalTechBtn: '探索五智能体与研发流程',
-      hookTitle: '复利纪律能为您的资金带来什么？',
-      hookSub: '按历史实盘节奏测算 3 个月、6 个月及 1 年预期收益，并获取 30 秒币安跟单参数指南。',
-      hookBtnCalc: '打开收益测算与常见问题',
-      perYear: '1 年预估净值',
+      coreSubLabel: '实时内核',
+      trustStrip: {
+        liveLabel: '币安合约实盘运行中',
+        agentsLabel: '5 大自主 AI 智能体',
+        rdLabel: '6+ 个月研发验证',
+        custodyLabel: '100% 非托管安全',
+      },
     },
     pageHeaders: {
       perfTitle: '实盘收益曲线与实时盈利图谱',
       perfSub: '自 2026年2月14日 起的全部已平仓净值轨迹，叠加币安实时行情与 AI 精选开仓点位。',
-      techTitle: '五智能体 AI 架构与工程研发纪律',
-      techSub: '深入解析五大自主智能体协作机制，以及历经 6 个月以上归零重置验证的量化工程流程。',
+      techTitle: '封闭式多智能体黑盒架构与中枢治理',
+      techSub:
+        '探索核心 KRONOS AI 超级编排引擎如何以严苛的交叉审计、独立否决权与零情绪纪律协同调度五大自主智能单元。',
       investTitle: '收益测算、30 秒跟单指南与投资者问答',
       investSub: '测算您的月均与年度预期回报，查看推荐的非托管跟单参数，或直接向工程团队咨询。',
       nextToPerf: '下一页：实盘曲线与实时行情',
       nextToTech: '下一页：五智能体 AI 与研发流程',
+      nextToNews: '下一页：每日比特币简报',
       nextToInvest: '下一页：收益测算与常见问题',
       backToHome: '返回首页概览',
     },
@@ -840,25 +1069,25 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       leadCardSync: '只读数据自动同步',
     },
     engineering: {
-      eyebrow: '工程纪律与研发验证',
-      title: '历时 6 个月以上严格模拟验证，绝不走捷径。',
+      eyebrow: '研发、训练与验证协议',
+      title: '长周期深度学习、持续演练与零容忍实盘验证。',
       subtitle:
-        '真正的量化工程遵循唯一准则：最高效率、最低成本。每当新增风控护盾、策略参数或智能体模块，我们都将前向测试计时器彻底归零，在真实行情波动中重新验证稳定性。',
+        '机构级量化工程遵循单一铁律：可持续效率、可控风险与零主观臆断。KRONOS AI 历经近一年的系统性研发、多代候选模型平行筛选以及长期真实行情模拟演练（Dry-Run）打磨成型。每当新增一道风控护盾或核心模块，前向验证计时器均彻底归零，在实时波动中重新证明其稳健性。',
       milestones: [
         {
-          metric: '6+ 个月',
-          label: '每次迭代归零的模拟验证协议',
-          desc: '每次策略升级均从零重启实盘前向验证，杜绝过度拟合与未来函数，确保跨周期稳健运行。',
+          metric: '约 1 年',
+          label: '跨周期长程训练与严苛筛选',
+          desc: '在剧烈牛熊交替、极端插针与漫长盘整周期中淘汰大量候选方案，唯有全周期表现稳定的核心架构获准进入实盘。',
         },
         {
-          metric: 'Vibe + Kronos',
-          label: '双引擎极端压力测试与深度解析',
-          desc: '依托自研 Vibe-Trading 仿真回路与 Kronos 解析核心，对每一道风控阈值进行精细化工程校准。',
+          metric: '零过拟合',
+          label: '迭代归零再验证纪律',
+          desc: '核心架构或防御层每次微调均从零重启前向观察周期，仅凭未见过的实时市场流验证长期一致性。',
         },
         {
-          metric: '5 大 AI 智能体',
-          label: '现代分布式多智能体软件架构',
-          desc: '摒弃脆弱的单一脚本，由五个独立自主智能体并行处理行情状态、流动性、资金分配、风控与全球资讯。',
+          metric: '100% 自主',
+          label: '中枢统筹与全天候纪律执行',
+          desc: '彻底隔离人类情绪波动、犹豫与疲劳，由封闭式多智能体生态在中央内核监督下 7/24 纪律化运行。',
         },
       ],
     },
@@ -877,65 +1106,102 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
       winRate: '区间胜率',
       hoverHint: '移动鼠标浏览每一笔已平仓交易记录',
       startPoint: '启动日 · 2026年2月14日',
+      liveTransition: '实盘切换 · 12月4日',
+      sourceBacktest: '模拟实盘',
+      sourceLive: '币安实盘',
+      liveStandby: '实盘监测中 · 等待下一次信号',
+      liveActiveTag: '实盘',
+      syncedLabel: '最近同步',
+      patienceTitle: '耐心与周期纪律 · 非高频刷单机器人',
+      patienceBody:
+        'KRONOS AI 绝不会为了交易而强行开单。在震荡杂波或高风险阶段，系统会主动保持空仓以守护本金 —— 建议至少连续跟单 1 个月（30 天以上），以完整体验复利曲线。',
     },
-    liveChart: {
-      eyebrow: '实时行情与 AI 盈利入场图谱',
-      title: '币安实时报价与 AI 精选盈利点位',
+    benchmark: {
+      eyebrow: '实时行情对比 · KRONOS AI vs. 比特币',
+      title: '穿越牛熊的独立 Alpha · 市场起伏中稳健获利',
       subtitle:
-        '接入币安实时市场行情，在四大核心流动性合约上直观展示 KRONOS AI 的精选多空盈利开仓与止盈点位。',
-      liveConnected: '实时行情已连接',
-      liveReference: '市场基准报价',
-      highlightedWins: '笔精选盈利交易',
-      entry: '入场价',
-      exit: '止盈价',
-      duration: '持仓时长',
-      entryBadge: '开仓',
-      tpBadge: '止盈',
+        '无论上涨、下跌还是横盘，当大多数人被波动消耗时，实时对比 KRONOS AI 净值与币安 BTC/USDT 自 2026年2月14日 起在同一 0% 起点上的表现。',
+      liveConnected: '币安 1D 实时行情已连接',
+      liveReference: '参考行情数据',
+      btcCardLabel: 'BTC/USDT (买入持有)',
+      kronosCardLabel: 'KRONOS AI (双模量化)',
+      alphaCardLabel: 'AI 超额 Alpha',
+      alphaCardSub: '自 2026年2月14日 以来相对 BTC 的超额收益',
+      selectedDate: '所选日期',
+      btcPrice: 'BTC/USDT 价格',
+      btcReturn: 'BTC 涨跌幅',
+      kronosReturn: 'KRONOS AI 收益',
+      alphaSpread: 'Alpha 差值',
+      hoverHint: '移动鼠标查看每日 BTC 实时价格与 KRONOS AI 收益对比',
+      legendKronos: 'KRONOS AI',
+      legendBtc: 'BTC/USDT',
+      baseCapitalNote: '基于 $1,000',
     },
     agents: {
-      eyebrow: '专有多智能体协同矩阵',
-      title: '单一指标盲人摸象，五大专业 AI 智能体协同作战。',
+      eyebrow: '封闭式多智能体黑盒架构',
+      title: '单一信号无权独断，五大智能单元受控于同一超级中枢。',
       subtitle:
-        '中央状态编排器实时识别市场阶段，五位独立分工的 AI 智能体同步接管趋势追踪、震荡网格、极端防崩盘风控、仓位杠杆调度以及全球新闻舆情研判。',
-      orchestratorLabel: '中央状态编排引擎 · 专有黑盒内核',
+        '不同于开源脚本或单指标机器人的脆弱逻辑，KRONOS AI 以高度隔离的机构级生态运行：五大专业智能单元分别感知不同市场维度，而一切执行与风控决策均由中央黑盒中枢统一裁决。',
+      orchestratorLabel: 'KRONOS AI · 超级中枢编排智能体',
+      orchestratorTitle: '中央指挥、交叉审计与最终执行权威',
       orchestratorDesc:
-        '全天候识别市场结构（宏观趋势 / 波动率压缩 / 系统性风险），毫秒级协同调度五大自主智能体。',
-      syncedBadge: '5 智能体 · 实时同步',
+        '没有任何下属模块可以单方面开仓或动用资金。五大自主单元全天候向封闭的 KRONOS AI 中枢实时汇报遥测状态，由中枢进行交叉校验、过滤冲突信号并完成多层风控审计，仅在多维共识达成时授予执行权限。',
+      syncedBadge: '5 单元 · 中枢受控',
+      sealedBadge: '专有黑盒协议',
+      busLabel: '加密神经指令总线',
+      auditLive: '实时监管中',
+      governanceSteps: [
+        {
+          step: '01 · 全维感知',
+          label: '多维信号实时融合',
+          detail: '各并行单元在不暴露内部专有逻辑的前提下，持续扫描市场结构、流动性深度与外部宏观语境。',
+        },
+        {
+          step: '02 · 交叉审计',
+          label: '独立否决与共识校验',
+          detail: '不以追逐收益为目标的独立防御层对每次潜在动作进行质询，一旦察觉系统性压力立即冻结流程。',
+        },
+        {
+          step: '03 · 精准执行',
+          label: '零情绪自主执行协议',
+          detail: '唯独通过全部安全与置信校验的高质量信号，才会配比动态风险预算并进入执行阶段。',
+        },
+      ],
       list: [
         {
-          code: '智能体 01 · MACRO_SENTINEL',
-          role: '宏观趋势部门',
-          title: '宏观趋势追踪智能体',
-          desc: '捕捉大周期结构性趋势突破，内置专有防震荡（Anti-Whipsaw）锁定协议，杜绝在衰竭浪中反复来回磨损本金。',
-          highlight: '结构突破 · 动态收紧追踪止盈',
+          code: 'NODE 01 · ALPHA_CORE',
+          role: '方向情报感知层',
+          title: '自主信号合成单元',
+          desc: '依托多层专有模型过滤市场杂波，只提炼高非对称性机会窗口。在低置信环境中主动保持静默，未经中枢核准绝不擅自触发。',
+          highlight: '专有内核 · 持续自适应校准',
         },
         {
-          code: '智能体 02 · LIQUIDITY_HUNTER',
-          role: '震荡流动性部门',
-          title: '微网格与流动性捕手',
-          desc: '在横盘波动率压缩期间激活，精准捕捉主流山寨币的机构扫损流动性，执行分阶段落袋锁盈机制。',
-          highlight: '区间压缩 · 两段式止盈锁利',
+          code: 'NODE 02 · EQUILIBRIUM_AI',
+          role: '状态自适应层',
+          title: '动态状态自适应单元',
+          desc: '实时捕捉市场在扩张、收敛与紊乱之间的结构切换，在不暴露任何底层机制的情况下静默重塑 KRONOS AI 的响应节奏。',
+          highlight: '自主相位切换 · 信号隔离',
         },
         {
-          code: '智能体 03 · AEGIS_SHIELD',
-          role: '安全风控部门',
-          title: '系统性风险与防暴跌护盾',
-          desc: '拥有最高独立否决权。全天候监测比特币隐性失血与闪崩动能，一旦察觉异常风险立即锁死开仓或紧急平仓避险。',
-          highlight: '三层熔断护盾 · 最高否决权限',
+          code: 'NODE 03 · AEGIS_VETO',
+          role: '独立安全防护协议',
+          title: '独立否决与防御护盾',
+          desc: '完全独立于收益模块运作，握有最高否决权。一旦监测到异常系统压力或突发风险，立即锁死新仓权限并启动全面防御。',
+          highlight: '独立否决权限 · 零妥协防护',
         },
         {
-          code: '智能体 04 · TREASURY_AI',
-          role: '资金与杠杆部门',
-          title: '钱包仓位与动态杠杆智能体',
-          desc: '像机构风控台一样管理账户资金。依据实时 AI 置信分与当前敞口，自动调节单笔仓位比例与逐仓杠杆倍数。',
-          highlight: '置信分动态杠杆 · 智能资金槽位',
+          code: 'NODE 04 · CAPITAL_GOVERNOR',
+          role: '机构级资金治理层',
+          title: '自主资金与风险治理单元',
+          desc: '以机构风控台标准管理全局敞口，依据中央中枢实时输出的置信矩阵动态标定资金分配与安全边界。',
+          highlight: '动态风险预算 · 机构级风控纪律',
         },
         {
-          code: '智能体 05 · SENTIMENT_RADAR',
-          role: '全球资讯催化部门',
-          title: '实时新闻与情绪研判智能体',
-          desc: '持续扫描全球加密突发新闻与宏观经济数据，量化消息面冲击权重，在剧烈波动传导至盘面前前瞻性调整方向与防御姿态。',
-          highlight: '实时资讯解析 · 前瞻性防御校准',
+          code: 'NODE 05 · MACRO_PULSE',
+          role: '全球语境感知层',
+          title: '全球宏观与语境感知单元',
+          desc: '突破单一 K 线视角，7/24 解析全球宏观事件与外部催化因素，在冲击传导至盘面前为 KRONOS AI 中枢提供前瞻性防御情报。',
+          highlight: '全天候全球感知 · 前瞻性防御',
         },
       ],
     },
@@ -956,13 +1222,13 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
         {
           id: 'base',
           name: '标准跟单 (1.0x)',
-          desc: '完全同步策略节奏（月均复利约 18.1%）',
+          desc: '完全同步策略节奏（月均复利约 {rate}%）',
           factor: 1.0,
         },
         {
           id: 'conservative',
           name: '稳健跟单 (0.65x)',
-          desc: '更低波动敞口（月均复利约 11.8%）',
+          desc: '更低波动敞口（月均复利约 {rate}%）',
           factor: 0.65,
         },
       ],
@@ -993,22 +1259,22 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
         {
           label: '跟单模式（核心）',
           value: '定比跟单 (Fixed Ratio)',
-          note: '精准保持宏观与网格仓位比例，不建议使用定额跟单。',
+          note: '精准保持各自主模块间的比例分配，不建议使用定额跟单。',
         },
         {
           label: '建议最低本金',
           value: '$500+ ($1,000 最佳)',
-          note: '确保 50% 分批止盈与多仓位并行时不会触发交易所最小下单额限制。',
+          note: '确保在分阶段自主平仓与多仓位并行时顺利满足交易所最小下单额。',
         },
         {
           label: '可选总止损线',
           value: '20% – 25%',
-          note: '高于历史 10.08% 最大回撤，避免正常 3 天级回调误触止损打断复利。',
+          note: '留足高于历史实际回撤的缓冲空间，避免常规波动提前打断复利节奏。',
         },
         {
           label: '保证金与杠杆',
           value: '逐仓 · 跟随带单员',
-          note: '无需手动覆盖杠杆，由智能体 04 (Treasury AI) 根据置信分自动在 3.5x–6.0x 调节。',
+          note: '无需手动覆盖杠杆，由 CAPITAL_GOVERNOR 单元依据中枢置信矩阵自动动态校准。',
         },
       ],
       stepsHeading: '30 秒快速跟单步骤',
@@ -1061,7 +1327,45 @@ export const TRANSLATIONS: Record<Lang, Dictionary> = {
     footer: {
       tagline: '五智能体混合量化引擎 · 极致效率，极低风险',
       disclaimer:
-        '风险提示：加密货币合约交易存在较高本金损失风险。自 2026年2月14日 以来已实现的过往交易表现不代表未来收益保证，请仅使用您可承受风险的资金参与。',
+        '风险提示：加密货币合约交易存在较高本金损失风险。KRONOS AI 目前已在币安合约实盘自主运行；历史与实盘表现记录均不代表未来收益保证，请仅使用您可承受风险的资金参与。',
+    },
+    newsPage: {
+      eyebrow: 'NODE 05 · MACRO_PULSE 全球情报',
+      title: '每日比特币与宏观要闻简报',
+      subtitle:
+        '由我们的 MACRO_PULSE 新闻智能体每日自动汇总全球主流加密媒体并生成的免费比特币情报与市场点评。',
+      freeBadge: '100% 免费每日简报',
+      aiBadge: 'GEMINI AI 深度综合',
+      rssBadge: '实时 RSS 资讯流',
+      updatedLabel: '最近更新',
+      btc24hLabel: 'BTC/USDT 24h 行情脉搏',
+      sentimentLabel: '市场情绪评分',
+      cadenceLabel: '更新周期与信息源',
+      cadenceValue: 'CoinDesk · Cointelegraph · Decrypt',
+      executiveTitle: '今日核心市场点评',
+      macroWatchLabel: 'MACRO_PULSE 24h 关注焦点',
+      takeawaysTitle: '精选要闻与影响评估',
+      headlinesTitle: '最新比特币与宏观快讯',
+      readSource: '阅读原文',
+      sentimentLabels: {
+        BULLISH: '偏多积极',
+        NEUTRAL: '中性均衡',
+        CAUTIOUS: '谨慎观望',
+        STRESS: '高压警戒',
+      },
+      impactLabels: {
+        BULLISH: '利多',
+        BEARISH: '偏空/风险',
+        NEUTRAL: '中性',
+      },
+      promoTitle: '新闻感知与自主量化执行的无缝联动',
+      promoDesc:
+        'MACRO_PULSE 作为 KRONOS AI 五智能体架构的一部分全天候监测市场风向。欢迎随时查看我们的实盘净值走势。',
+      promoPerfBtn: '查看实盘表现',
+      promoCopyBtn: '开始跟单',
+      disclaimer:
+        '免责声明：本简报由公开新闻源与自动系统综合整理，仅供市场参考与信息研究之用，不构成任何投资或交易建议。',
+      loadingText: '正在同步最新比特币简报...',
     },
   },
 };

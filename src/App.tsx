@@ -4,20 +4,18 @@ import {
   ArrowRight,
   Bot,
   Brain,
+  Clock,
   Cpu,
   Globe,
-  Layers,
-  Newspaper,
-  Shield,
-  TrendingUp,
-  Wallet,
   Wrench,
 } from 'lucide-react';
 import { useClosedTrades } from './hooks/useClosedTrades';
 import { TRANSLATIONS, type Lang } from './i18n';
 import { HomePage, type PageId } from './components/HomePage';
 import { ClosedTradesChart } from './components/ClosedTradesChart';
-import { LiveTradeChart } from './components/LiveTradeChart';
+import { BtcBenchmarkChart } from './components/BtcBenchmarkChart';
+import { TechnologyArchitecture } from './components/TechnologyArchitecture';
+import { NewsBriefPage } from './components/NewsBriefPage';
 import { EarningsCalculator } from './components/EarningsCalculator';
 import { QuestionDesk } from './components/QuestionDesk';
 import { CopyGuideModal } from './components/CopyGuideModal';
@@ -26,6 +24,7 @@ function parseHashToPage(hash: string): PageId {
   const clean = hash.replace(/^#\/?/, '').split('?')[0].toLowerCase();
   if (clean === 'performance') return 'performance';
   if (clean === 'technology') return 'technology';
+  if (clean === 'news' || clean === 'brief') return 'news';
   if (clean === 'invest' || clean === 'faq' || clean === 'calculator') return 'invest';
   return 'home';
 }
@@ -64,36 +63,8 @@ export default function App() {
     { id: 'home', label: t.nav.home },
     { id: 'performance', label: t.nav.performance },
     { id: 'technology', label: t.nav.technology },
+    { id: 'news', label: t.nav.news },
     { id: 'invest', label: t.nav.invest },
-  ];
-
-  const agentIcons = [TrendingUp, Layers, Shield, Wallet, Newspaper];
-  const agentStyles = [
-    {
-      iconBox: 'bg-cyan-500/15 border-cyan-500/30 text-cyan-300',
-      badge: 'text-cyan-300 border-cyan-500/25 bg-cyan-500/10',
-      border: 'border-white/10 hover:border-cyan-500/35',
-    },
-    {
-      iconBox: 'bg-emerald-500/15 border-emerald-500/30 text-emerald-300',
-      badge: 'text-emerald-300 border-emerald-500/25 bg-emerald-500/10',
-      border: 'border-emerald-500/25 hover:border-emerald-500/45',
-    },
-    {
-      iconBox: 'bg-rose-500/15 border-rose-500/30 text-rose-300',
-      badge: 'text-rose-300 border-rose-500/25 bg-rose-500/10',
-      border: 'border-white/10 hover:border-rose-500/35',
-    },
-    {
-      iconBox: 'bg-amber-500/15 border-amber-500/30 text-amber-300',
-      badge: 'text-amber-300 border-amber-500/25 bg-amber-500/10',
-      border: 'border-white/10 hover:border-amber-500/35',
-    },
-    {
-      iconBox: 'bg-violet-500/15 border-violet-500/30 text-violet-300',
-      badge: 'text-violet-300 border-violet-500/25 bg-violet-500/10',
-      border: 'border-white/10 hover:border-violet-500/35',
-    },
   ];
 
   return (
@@ -170,14 +141,6 @@ export default function App() {
                 </button>
               ))}
             </div>
-
-            <button
-              type="button"
-              onClick={() => setCopyModalOpen(true)}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold px-3.5 sm:px-4 py-2 text-xs sm:text-sm transition-colors cursor-pointer"
-            >
-              {t.nav.cta}
-            </button>
           </div>
         </div>
 
@@ -208,8 +171,6 @@ export default function App() {
         {page === 'home' && (
           <HomePage
             lang={lang}
-            trades={trades}
-            summary={summary}
             onNavigate={navigate}
             onOpenCopyModal={() => setCopyModalOpen(true)}
           />
@@ -226,8 +187,31 @@ export default function App() {
               </p>
             </div>
 
-            <ClosedTradesChart lang={lang} trades={trades} isLiveSynced={summary.isLiveSynced} />
-            <LiveTradeChart lang={lang} />
+            <ClosedTradesChart
+              lang={lang}
+              trades={trades}
+              isLiveSynced={summary.isLiveSynced}
+              liveStartDate={summary.liveStartDate}
+              syncedAt={summary.syncedAt}
+              liveTradesCount={summary.liveTradesCount}
+              backtestTradesCount={summary.backtestTradesCount}
+            />
+
+            <div className="rounded-2xl border border-amber-500/20 bg-amber-500/[0.05] px-5 py-4 flex items-start gap-3.5">
+              <div className="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center shrink-0 mt-0.5">
+                <Clock className="w-4 h-4 text-amber-300" />
+              </div>
+              <div>
+                <div className="text-[11px] font-mono font-semibold text-amber-300 uppercase tracking-wider">
+                  {t.curve.patienceTitle}
+                </div>
+                <p className="mt-1 text-sm text-slate-300 leading-relaxed">
+                  {t.curve.patienceBody}
+                </p>
+              </div>
+            </div>
+
+            <BtcBenchmarkChart lang={lang} trades={trades} liveStartDate={summary.liveStartDate} />
 
             {/* Next Page Bar */}
             <div className="pt-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/10">
@@ -266,61 +250,10 @@ export default function App() {
               </p>
             </div>
 
-            {/* Central Regime Orchestrator */}
-            <div className="rounded-2xl border border-emerald-500/30 bg-emerald-500/[0.06] p-5 sm:p-6 flex flex-col md:flex-row md:items-center justify-between gap-4">
-              <div className="flex items-start gap-3.5">
-                <div className="w-11 h-11 rounded-xl bg-emerald-500/20 border border-emerald-500/40 flex items-center justify-center text-emerald-300 shrink-0">
-                  <Brain className="w-5 h-5" />
-                </div>
-                <div>
-                  <div className="text-xs font-mono font-semibold text-emerald-300 tracking-wider">
-                    {t.agents.orchestratorLabel}
-                  </div>
-                  <p className="mt-1 text-sm text-slate-200 leading-relaxed max-w-3xl">
-                    {t.agents.orchestratorDesc}
-                  </p>
-                </div>
-              </div>
-              <span className="self-start md:self-center shrink-0 text-[11px] font-mono px-3 py-1.5 rounded-lg bg-[#06080f] border border-emerald-500/30 text-emerald-300">
-                {t.agents.syncedBadge}
-              </span>
-            </div>
+            {/* Interactive Hierarchical Meta-Agent -> 5 Subordinate Units Diagram */}
+            <TechnologyArchitecture lang={lang} />
 
-            {/* 5 Specialized Agents */}
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-5">
-              {t.agents.list.map((agent, idx) => {
-                const Icon = agentIcons[idx];
-                const style = agentStyles[idx];
-                const spanClass = idx < 3 ? 'lg:col-span-2' : 'lg:col-span-3';
-                return (
-                  <div
-                    key={agent.code}
-                    className={`${spanClass} rounded-2xl border bg-[#0b0f1a]/90 p-6 flex flex-col justify-between transition-colors ${style.border}`}
-                  >
-                    <div>
-                      <div className="flex items-center justify-between gap-2">
-                        <div className={`w-10 h-10 rounded-xl border flex items-center justify-center ${style.iconBox}`}>
-                          <Icon className="w-5 h-5" />
-                        </div>
-                        <span className={`text-[10px] font-mono px-2.5 py-1 rounded-md border ${style.badge}`}>
-                          {agent.code}
-                        </span>
-                      </div>
-                      <div className="mt-4 text-[11px] font-mono text-slate-500 uppercase tracking-wider">
-                        {agent.role}
-                      </div>
-                      <h3 className="mt-1 text-lg sm:text-xl font-semibold text-white">{agent.title}</h3>
-                      <p className="mt-2.5 text-sm text-slate-400 leading-relaxed">{agent.desc}</p>
-                    </div>
-                    <div className="mt-5 pt-3.5 border-t border-white/10 text-xs font-mono text-slate-300">
-                      {agent.highlight}
-                    </div>
-                  </div>
-                );
-              })}
-            </div>
-
-            {/* 6-Month Engineering & R&D Rigor */}
+            {/* Institutional R&D & Validation */}
             <div className="rounded-2xl border border-white/10 bg-[#0b0f1a]/85 p-6 sm:p-10 shadow-[0_24px_60px_rgba(0,0,0,0.4)]">
               <div className="max-w-3xl">
                 <div className="inline-flex items-center gap-2 text-xs font-mono text-cyan-400 uppercase tracking-wider">
@@ -363,14 +296,22 @@ export default function App() {
               </button>
               <button
                 type="button"
-                onClick={() => navigate('invest')}
+                onClick={() => navigate('news')}
                 className="inline-flex items-center gap-2 rounded-xl bg-emerald-500/15 hover:bg-emerald-500/25 border border-emerald-500/30 text-emerald-300 font-semibold px-5 py-2.5 text-sm transition-colors cursor-pointer"
               >
-                <span>{t.pageHeaders.nextToInvest}</span>
+                <span>{t.pageHeaders.nextToNews}</span>
                 <ArrowRight className="w-4 h-4" />
               </button>
             </div>
           </div>
+        )}
+
+        {page === 'news' && (
+          <NewsBriefPage
+            lang={lang}
+            onNavigate={navigate}
+            onOpenCopyModal={() => setCopyModalOpen(true)}
+          />
         )}
 
         {page === 'invest' && (
@@ -397,11 +338,11 @@ export default function App() {
             <div className="pt-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/10">
               <button
                 type="button"
-                onClick={() => navigate('technology')}
+                onClick={() => navigate('news')}
                 className="inline-flex items-center gap-2 text-sm text-slate-400 hover:text-white transition-colors cursor-pointer"
               >
                 <ArrowLeft className="w-4 h-4" />
-                <span>{t.nav.technology}</span>
+                <span>{t.nav.news}</span>
               </button>
               <button
                 type="button"
