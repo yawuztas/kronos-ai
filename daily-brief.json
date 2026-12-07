@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T14:16:52Z",
+    "updatedAt": "2026-12-07T15:30:07Z",
     "date": "2026-12-07",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,8 +12,8 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 46620.8,
-    "change24hPct": 1.36,
+    "price": 47014.3,
+    "change24hPct": 0.6,
     "high24h": 48750.0,
     "low24h": 45500.7
   },
@@ -21,10 +21,17 @@
   "sentimentScore": 52,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $46,620.8 (+1.36%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $46,620.8 (+1.36% over 24h) within a $45,500.7–$48,750.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $47,014.3 (+0.60%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $47,014.3 (+0.60% over 24h) within a $45,500.7–$48,750.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
+        {
+          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+          "detail": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
+        },
         {
           "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
           "detail": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
@@ -45,21 +52,21 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
-        },
-        {
-          "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-          "detail": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $46,620.8 (+1.36%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +1.36% değişimle $46,620.8 ($45,500.7–$48,750.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,014.3 (+0.60%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +0.60% değişimle $47,014.3 ($45,500.7–$48,750.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
+        {
+          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+          "detail": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
+        },
         {
           "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
           "detail": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
@@ -80,21 +87,21 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
-        },
-        {
-          "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-          "detail": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $46,620.8 (+1.36%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $46,620.8（24 小时 +1.36%，区间 $45,500.7–$48,750.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
+      "headline": "每日比特币与宏观快讯 · BTC $47,014.3 (+0.60%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,014.3（24 小时 +0.60%，区间 $45,500.7–$48,750.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
+        {
+          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+          "detail": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
+        },
         {
           "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
           "detail": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
@@ -115,18 +122,18 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
-        },
-        {
-          "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-          "detail": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
+      "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-07T14:37:02Z",
+      "snippet": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in..."
+    },
     {
       "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
       "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
@@ -175,13 +182,6 @@
       "source": "Cointelegraph",
       "publishedAt": "2026-12-07T10:36:57Z",
       "snippet": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued."
-    },
-    {
-      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
-      "url": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T08:40:22Z",
-      "snippet": "US spot Bitcoin ETF assets fell to $56 billion as quantum computing fears rattled the market and weekly net outflows reached $1.8 billion."
     }
   ]
 }
