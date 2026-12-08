@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T05:30:10Z",
+    "updatedAt": "2026-12-08T15:30:07Z",
     "date": "2026-12-08",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,176 +12,176 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 47278.5,
-    "change24hPct": -0.89,
-    "high24h": 48750.0,
-    "low24h": 46045.3
+    "price": 46676.2,
+    "change24hPct": -0.73,
+    "high24h": 48250.0,
+    "low24h": 46510.0
   },
   "sentiment": "NEUTRAL",
   "sentimentScore": 52,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $47,278.5 (-0.89%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $47,278.5 (-0.89% over 24h) within a $46,045.3–$48,750.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $46,676.2 (-0.73%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $46,676.2 (-0.73% over 24h) within a $46,510.0–$48,250.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-          "detail": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+          "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-          "detail": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+          "detail": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
+          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
         },
         {
-          "title": "Bitcoin treasury firms split on strategy amid market downturn",
-          "detail": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+          "detail": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
         },
         {
-          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-          "detail": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "detail": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,278.5 (-0.89%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -0.89% değişimle $47,278.5 ($46,045.3–$48,750.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $46,676.2 (-0.73%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -0.73% değişimle $46,676.2 ($46,510.0–$48,250.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-          "detail": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+          "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-          "detail": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+          "detail": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
+          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
         },
         {
-          "title": "Bitcoin treasury firms split on strategy amid market downturn",
-          "detail": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+          "detail": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
         },
         {
-          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-          "detail": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "detail": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $47,278.5 (-0.89%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,278.5（24 小时 -0.89%，区间 $46,045.3–$48,750.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
+      "headline": "每日比特币与宏观快讯 · BTC $46,676.2 (-0.73%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $46,676.2（24 小时 -0.73%，区间 $46,510.0–$48,250.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-          "detail": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
+          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+          "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-          "detail": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
+          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+          "detail": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
+          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
         },
         {
-          "title": "Bitcoin treasury firms split on strategy amid market downturn",
-          "detail": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+          "detail": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
         },
         {
-          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-          "detail": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+          "detail": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
         }
       ]
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
-      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
+      "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-08T04:57:35Z",
-      "snippet": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken."
+      "publishedAt": "2026-12-08T13:30:00Z",
+      "snippet": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs."
     },
     {
-      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
-      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
+      "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
+      "url": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan",
       "source": "Decrypt",
-      "publishedAt": "2026-12-07T22:31:03Z",
-      "snippet": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets."
+      "publishedAt": "2026-12-08T13:18:00Z",
+      "snippet": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21."
     },
     {
-      "title": "Bitcoin treasury firms split on strategy amid market downturn",
-      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
+      "url": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-08T10:52:16Z",
+      "snippet": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected."
+    },
+    {
+      "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
+      "url": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-08T10:12:57Z",
+      "snippet": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear."
+    },
+    {
+      "title": "BitTorrent creator proposes 41% smaller post-quantum Bitcoin signatures",
+      "url": "https://cointelegraph.com/news/bittorrent-creator-proposes-smaller-quantum-resistant-signatures-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T22:18:21Z",
-      "snippet": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target."
+      "publishedAt": "2026-12-08T10:03:06Z",
+      "snippet": "Bram Cohen estimates his design could cut signature size from 5,777 to 3,429 bytes without increasing the cost of signing or verification."
     },
     {
-      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
-      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T21:21:48Z",
-      "snippet": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year."
+      "publishedAt": "2026-12-08T08:31:57Z",
+      "snippet": "US Bitcoin ETFs took in a net $214 million on Monday as inflows to Fidelity’s fund outweighed $120 million in withdrawals from BlackRock’s IBIT."
     },
     {
-      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
-      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T20:33:41Z",
-      "snippet": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing."
-    },
-    {
-      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
-      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Ionic Digital sells remaining Bitcoin for $175M to fund data center push",
+      "url": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T19:56:18Z",
-      "snippet": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network."
+      "publishedAt": "2026-12-08T07:43:49Z",
+      "snippet": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027."
     },
     {
-      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
-      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T19:33:43Z",
-      "snippet": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack."
-    },
-    {
-      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
-      "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T19:02:09Z",
-      "snippet": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles."
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-08T05:57:10Z",
+      "snippet": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses."
     }
   ]
 }
