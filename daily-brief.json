@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T15:30:07Z",
+    "updatedAt": "2026-12-08T15:54:41Z",
     "date": "2026-12-08",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,19 +12,26 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 46676.2,
-    "change24hPct": -0.73,
+    "price": 46645.2,
+    "change24hPct": -2.13,
     "high24h": 48250.0,
-    "low24h": 46510.0
+    "low24h": 46438.3
   },
-  "sentiment": "NEUTRAL",
-  "sentimentScore": 52,
+  "sentiment": "CAUTIOUS",
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $46,676.2 (-0.73%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $46,676.2 (-0.73% over 24h) within a $46,510.0–$48,250.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $46,645.2 (-2.13%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $46,645.2 (-2.13% over 24h) within a $46,438.3–$48,250.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
+        {
+          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+          "detail": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
         {
           "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
           "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
@@ -45,21 +52,21 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
-        },
-        {
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "detail": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $46,676.2 (-0.73%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -0.73% değişimle $46,676.2 ($46,510.0–$48,250.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $46,645.2 (-2.13%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -2.13% değişimle $46,645.2 ($46,438.3–$48,250.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
+        {
+          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+          "detail": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
         {
           "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
           "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
@@ -80,21 +87,21 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
-        },
-        {
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "detail": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $46,676.2 (-0.73%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $46,676.2（24 小时 -0.73%，区间 $46,510.0–$48,250.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
+      "headline": "每日比特币与宏观快讯 · BTC $46,645.2 (-2.13%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $46,645.2（24 小时 -2.13%，区间 $46,438.3–$48,250.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
+        {
+          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+          "detail": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
         {
           "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
           "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
@@ -115,18 +122,18 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
-        },
-        {
-          "title": "Anthropic, OpenAI Found Flaw in Weaker Version of Elliptic Curve Cryptography: Report",
-          "detail": "The AI-discovered flaw does not require a quantum computer to exploit, though its severity and which curves it affects remain unclear.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384794/anthropic-openai-found-flaw-in-weaker-version-of-elliptic-curve-cryptography-report"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-08T15:43:28Z",
+      "snippet": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?"
+    },
     {
       "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
       "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -175,13 +182,6 @@
       "source": "Cointelegraph",
       "publishedAt": "2026-12-08T07:43:49Z",
       "snippet": "Ionic Digital sold its Bitcoin at an average price of $58,446 per BTC and plans to use the net proceeds to ramp up data center development throughout 2027."
-    },
-    {
-      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
-      "url": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-08T05:57:10Z",
-      "snippet": "BlackRock’s Bitcoin ETF delivered $2.04 billion in BTC through in-kind redemptions. A future redemption could come due halfway through a move to quantum-resistant addresses."
     }
   ]
 }
