@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-08T15:54:41Z",
+    "updatedAt": "2026-12-08T16:03:58Z",
     "date": "2026-12-08",
-    "aiGenerated": false,
-    "model": "rss-curated",
+    "aiGenerated": true,
+    "model": "gemini-3.6-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,116 +12,116 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 46645.2,
-    "change24hPct": -2.13,
+    "price": 46339.1,
+    "change24hPct": -3.04,
     "high24h": 48250.0,
-    "low24h": 46438.3
+    "low24h": 46267.4
   },
   "sentiment": "CAUTIOUS",
   "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $46,645.2 (-2.13%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $46,645.2 (-2.13% over 24h) within a $46,438.3–$48,250.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
-      "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
+      "headline": "Bitcoin Retreats to $46.3K Amid Quantum Security Debates and Fed Interest Rate Uncertainty",
+      "executiveSummary": "Bitcoin fell 3.04% to $46,339.1 as market participants balanced a rebound in ETF net inflows with emerging quantum cryptography defense discussions and upcoming Federal Reserve rate clarity. Major institutions including BlackRock, Fidelity, and Binance are proactively addressing post-quantum signature security and wallet migrations. Meanwhile, corporate treasury strategies remain divided alongside liquidations from miners pivoting to AI data infrastructure.",
+      "macroWatch": "Investors are closely monitoring the Federal Reserve's final interest rate decision of the year and its potential liquidity impact on risk assets.",
       "keyTakeaways": [
         {
-          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-          "detail": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-          "impact": "NEUTRAL",
+          "title": "US Bitcoin ETFs Rebound with $214M Net Inflows",
+          "detail": "Fidelity registered a $340 million daily haul, helping drag US spot Bitcoin ETFs out of a slump despite $120 million in redemptions from BlackRock's IBIT.",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-          "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+          "title": "Binance Relocates $15B BTC to Prepare for Quantum Threats",
+          "detail": "Binance transferred over 340,000 BTC into new addresses and pledged $10 million to assist industry-wide defense efforts against AI and quantum security risks.",
           "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+        },
+        {
+          "title": "Macro Rate Pressures Threaten Risk Asset Valuations",
+          "detail": "Industry analysts caution that persistent elevated interest rates could continue to compress valuations across AI, gold, and Bitcoin.",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-          "detail": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
-        },
-        {
-          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-          "detail": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
+          "title": "Ionic Digital Liquidates Remaining BTC Holdings for $175M",
+          "detail": "Miner Ionic Digital sold its entire Bitcoin reserve at an average price of $58,446 to fund data center expansions through 2027.",
+          "impact": "BEARISH",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $46,645.2 (-2.13%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -2.13% değişimle $46,645.2 ($46,438.3–$48,250.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
-      "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
+      "headline": "Bitcoin, Kuantum Güvenlik Tartışmaları ve Fed Faiz Belirsizliğiyle 46,3 Bin Dolar Seviyesine Geriledi",
+      "executiveSummary": "Bitcoin, piyasa katılımcılarının ETF net girişlerindeki toparlanmayı kuantum kriptografi tartışmaları ve yaklaşan Fed faiz kararıyla dengelemesiyle %3,04 düşerek 46.339,1 dolara geriledi. BlackRock, Fidelity ve Binance gibi büyük kurumlar, kuantum sonrası imza güvenliği ve cüzdan taşımalarını aktif olarak ele alıyor. Bu sırada, yapay zeka veri merkezlerine yönelen madencilerin satışları ve kurumsal hazine stratejilerindeki ayrışma dikkat çekiyor.",
+      "macroWatch": "Yatırımcılar, Fed'in yılın son faiz kararını ve bu kararın riskli varlık likiditesi üzerindeki olası etkilerini yakından takip ediyor.",
       "keyTakeaways": [
         {
-          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-          "detail": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-          "impact": "NEUTRAL",
+          "title": "ABD Bitcoin ETF'leri 214 Milyon Dolar Net Girişle Toparlandı",
+          "detail": "Fidelity'nin 340 milyon dolarlık girişi, BlackRock IBIT'teki 120 milyon dolarlık çıkışa rağmen spot Bitcoin ETF'lerinin durgunluktan çıkmasını sağladı.",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-          "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+          "title": "Binance Kuantum Tehditlerine Karşı 15 Milyar Dolarlık BTC Taşıdı",
+          "detail": "Binance, 340.000'den fazla BTC'yi yeni adreslere taşıdı ve yapay zeka ile kuantum güvenlik risklerine karşı sektörel savunma için 10 milyon dolar taahhüt etti.",
           "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+        },
+        {
+          "title": "Makro Faiz Baskısı Riskli Varlık Değerlemelerini Tehdit Ediyor",
+          "detail": "Sektör analistleri, yüksek seyreden faiz oranlarının yapay zeka, altın ve Bitcoin değerlemeleri üzerinde baskı oluşturmaya devam edebileceği konusunda uyarıyor.",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-          "detail": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
-        },
-        {
-          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-          "detail": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
+          "title": "Ionic Digital Kalan BTC Varlıklarını 175 Milyon Dolara Sattı",
+          "detail": "Madencilik firması Ionic Digital, 2027 boyunca veri merkezi geliştirmelerini finanse etmek için tüm Bitcoin rezervini ortalama 58.446 dolar fiyattan elden çıkardı.",
+          "impact": "BEARISH",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $46,645.2 (-2.13%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $46,645.2（24 小时 -2.13%，区间 $46,438.3–$48,250.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
-      "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
+      "headline": "量子安全讨论与美联储利率不确定性打压，比特币回撤至 4.63 万美元",
+      "executiveSummary": "随着市场参与者在 ETF 资金净流入回升、新兴量子加密防御讨论以及即将来临的美联储利率决策之间寻求平衡，比特币下跌 3.04% 至 46,339.1 美元。包括贝莱德、富达和币安在内的巨头机构正在积极应对后量子签名安全与钱包迁移。与此同时，企业财库策略出现分歧，矿企因转型 AI 数据中心而清仓 BTC。",
+      "macroWatch": "投资者正密切关注美联储今年最后一次利率决议及其对风险资产流动性的潜在影响。",
       "keyTakeaways": [
         {
-          "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-          "detail": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?",
-          "impact": "NEUTRAL",
+          "title": "美国比特币现货 ETF 净流入 2.14 亿美元实现反弹",
+          "detail": "富达单日吸引 3.4 亿美元资金流入，尽管贝莱德 IBIT 出现 1.2 亿美元赎回，仍推动比特币现货 ETF 走出低迷。",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-          "detail": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs.",
+          "title": "币安转移 150 亿美元 BTC 以应对量子安全威胁",
+          "detail": "币安将超过 34 万枚 BTC 迁移至新地址，并承诺出资至少 1000 万美元协助行业应对 AI 和量子计算带来的安全风险。",
           "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears"
+        },
+        {
+          "title": "宏观高利率压力威胁风险资产估值",
+          "detail": "行业分析师警告称，维持高利率可能会持续挤压 AI、黄金和比特币等资产的估值表现。",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Morning Minute: The Institutions Back Bitcoin’s Quantum Defense Plan",
-          "detail": "The institutions are showing up for Bitcoin and so are ETF buyers, with the BTC ETFs seeing their biggest inflows since Oct 21.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
-        },
-        {
-          "title": "Jack Dorsey-Backed Bitcoin Wallet Bitkey Hit by Shipping Partner Data Breach",
-          "detail": "The Bitcoin wallet manufacturer said nearly 8,700 email addresses were exposed, but its app, hardware and users' keys were not affected.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384801/jack-dorsey-backed-bitcoin-wallet-bitkey-hit-by-shipping-partner-data-breach"
+          "title": "Ionic Digital 变现剩余 BTC 筹资 1.75 亿美元",
+          "detail": "矿企 Ionic Digital 以均价 58,446 美元出售了全部比特币储备，筹集资金用于支持至 2027 年的数据中心建设。",
+          "impact": "BEARISH",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
