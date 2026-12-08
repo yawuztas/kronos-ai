@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-07T15:30:07Z",
-    "date": "2026-12-07",
+    "updatedAt": "2026-12-08T05:30:10Z",
+    "date": "2026-12-08",
     "aiGenerated": false,
     "model": "rss-curated",
     "sources": [
@@ -12,176 +12,176 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 47014.3,
-    "change24hPct": 0.6,
+    "price": 47278.5,
+    "change24hPct": -0.89,
     "high24h": 48750.0,
-    "low24h": 45500.7
+    "low24h": 46045.3
   },
   "sentiment": "NEUTRAL",
   "sentimentScore": 52,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $47,014.3 (+0.60%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $47,014.3 (+0.60% over 24h) within a $45,500.7–$48,750.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $47,278.5 (-0.89%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $47,278.5 (-0.89% over 24h) within a $46,045.3–$48,750.0 range. Add a free Gemini API key in Pi5 settings anytime to unlock full AI synthesis alongside these live dispatches.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-          "detail": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
-        },
-        {
-          "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-          "detail": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat"
-        },
-        {
-          "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-          "detail": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
+          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+          "detail": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-          "detail": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+          "detail": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
+          "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
+        },
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "detail": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "detail": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,014.3 (+0.60%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +0.60% değişimle $47,014.3 ($45,500.7–$48,750.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,278.5 (-0.89%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -0.89% değişimle $47,278.5 ($46,045.3–$48,750.0 bandı) seviyesinde fiyatlanıyor. Pi5 üzerinde ücretsiz Gemini API anahtarı tanımlandığında bu canlı başlıklar otomatik olarak yapay zeka yorumuyla sentezlenir.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-          "detail": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
-        },
-        {
-          "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-          "detail": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat"
-        },
-        {
-          "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-          "detail": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
+          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+          "detail": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-          "detail": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+          "detail": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
+          "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
+        },
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "detail": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "detail": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $47,014.3 (+0.60%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,014.3（24 小时 +0.60%，区间 $45,500.7–$48,750.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
+      "headline": "每日比特币与宏观快讯 · BTC $47,278.5 (-0.89%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,278.5（24 小时 -0.89%，区间 $46,045.3–$48,750.0）。在树莓派配置免费 Gemini API 密钥后，系统将自动生成完整三语 AI 深度点评。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-          "detail": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in...",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research"
-        },
-        {
-          "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-          "detail": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat"
-        },
-        {
-          "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-          "detail": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says.",
+          "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+          "detail": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-          "detail": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets.",
+          "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+          "detail": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime"
+          "sourceUrl": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc"
+        },
+        {
+          "title": "Bitcoin treasury firms split on strategy amid market downturn",
+          "detail": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+          "detail": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
     {
-      "title": "Morning Minute: The NSA Wants Clearances for AI Cryptography Research",
-      "url": "https://decrypt.co/384674/morning-minute-the-nsa-wants-clearances-for-ai-cryptography-research",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T14:37:02Z",
-      "snippet": "Crypto prices fell off a cliff on Friday, largely due to the “cryptography is cracked” rumor mill. Now the NSA is stepping in..."
-    },
-    {
-      "title": "Strategy Buys $24M in Bitcoin, Says the 'Fear Is Louder Than the Threat'",
-      "url": "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T13:51:41Z",
-      "snippet": "Michael Saylor's firm also repurchased $293 million of its STRC preferred stock, as rival Bitcoin treasury firms take a more defensive stance."
-    },
-    {
-      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
-      "url": "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "url": "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T13:08:46Z",
-      "snippet": "Developers can track advances in quantum hardware, but AI could uncover weaknesses in the math behind Bitcoin signatures, Ethan Heilman says."
+      "publishedAt": "2026-12-08T04:57:35Z",
+      "snippet": "The proposal would introduce two new signature schemes and introduce a “tripwire” that disables one of them should its related elliptic curve also be broken."
     },
     {
-      "title": "UK Regulators Target 2028 for Permanent Tokenized Securities Regime",
-      "url": "https://decrypt.co/384672/uk-regulators-target-2028-for-permanent-tokenized-securities-regime",
+      "title": "Bitcoin OG Who Called Craig Wright a Fraud Moves $714 Million as Dormant BTC Awakens",
+      "url": "https://decrypt.co/384774/bitcoin-og-craig-wright-fraud-moves-714-million-dormant-btc",
       "source": "Decrypt",
-      "publishedAt": "2026-12-07T11:40:49Z",
-      "snippet": "The FCA and the Bank of England have published 18 commitments to help firms issue, trade and settle tokenized assets in UK wholesale markets."
+      "publishedAt": "2026-12-07T22:31:03Z",
+      "snippet": "An early miner could move more than $1 billion in Bitcoin, according to Galaxy, as separate research shows only 9.7% of recently reactivated dormant coins reached identified cryptocurrency exchange wallets."
     },
     {
-      "title": "Quantum-exposed Bitcoin supply falls 3.7% as early miner moves $714M",
-      "url": "https://cointelegraph.com/news/quantum-exposed-bitcoin-falls-miner-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin treasury firms split on strategy amid market downturn",
+      "url": "https://cointelegraph.com/news/bitcoin-treasury-firms-split-strategy-market-downturn?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T11:38:28Z",
-      "snippet": "Galaxy Research traced 15,400 BTC to 308 block rewards from 2009 and 2010. Separately, Binance moved about $15 billion in BTC to eight new addresses."
+      "publishedAt": "2026-12-07T22:18:21Z",
+      "snippet": "Strive and Strategy bought more Bitcoin, while Smarter Web sold BTC to repay debt and Metaplanet scrapped its year-end accumulation target."
     },
     {
-      "title": "UK's Smarter Web Company Sells Over a Quarter of Its Bitcoin to Repay Coinbase Loan",
-      "url": "https://decrypt.co/384669/uks-smarter-web-company-sells-over-a-quarter-of-its-bitcoin-to-repay-coinbase-loan",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T11:28:35Z",
-      "snippet": "The London-listed firm sold 805 BTC at about a third of its average purchase price, as it seeks to remove liquidation risk."
-    },
-    {
-      "title": "NSA Weighs Security Clearances for AI Cryptography Research: Report",
-      "url": "https://decrypt.co/384661/nsa-weighs-security-clearances-for-ai-cryptography-research-report",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-07T10:40:03Z",
-      "snippet": "The proposals would be the toughest U.S. curbs on cryptography since the 1990s, with Google, OpenAI and Anthropic already pausing work."
-    },
-    {
-      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
-      "url": "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "url": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-07T10:36:57Z",
-      "snippet": "Bitcoin recovered toward $50,000 after Sunday’s weekly close as the debate around crypto quantum attack resistance continued."
+      "publishedAt": "2026-12-07T21:21:48Z",
+      "snippet": "Heavy ETF outflows and weak demand cloud Bitcoin’s recovery as investors await the Fed’s final interest rate decision of the year."
+    },
+    {
+      "title": "Binance Moves $15 Billion in Bitcoin to New Wallets Amid AI, Quantum Security Fears",
+      "url": "https://decrypt.co/384764/binance-moves-15-billion-bitcoin-wallets-ai-quantum-security-fears",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-07T20:33:41Z",
+      "snippet": "Binance has moved more than 340,000 BTC into fresh addresses and pledged at least $10 million to help the crypto industry prepare for future threats from AI and quantum computing."
+    },
+    {
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "url": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-07T19:56:18Z",
+      "snippet": "Nine Bitcoin Security Consortium members have pledged resources to help implement post-quantum signatures on the Bitcoin network."
+    },
+    {
+      "title": "Nestlé Probes Breach as Hackers Demand $80 Million in Bitcoin or Monero",
+      "url": "https://decrypt.co/384761/nestle-probes-breach-hackers-demand-80-million-bitcoin-monero",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-07T19:33:43Z",
+      "snippet": "Hackers threatened to leak the food giant's internal data unless it pays $80 million in Bitcoin or Monero, in an attack attributed to the same group blamed for last month's Holcim hack."
+    },
+    {
+      "title": "Nvidia Shares Plunge as Secret China Deal Surfaces, Board Sued Over Jensen Huang’s Return",
+      "url": "https://decrypt.co/384753/nvidia-shares-plunge-secret-china-deal-board-sued-jensen-huang",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-07T19:02:09Z",
+      "snippet": "The chipmaker has lost nearly half its value since October, with a shareholder challenging Huang’s reinstatement as CEO and newly disclosed accounting weaknesses adding to the company’s mounting legal troubles."
     }
   ]
 }
