@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-09T05:30:32Z",
+    "updatedAt": "2026-12-09T15:32:41Z",
     "date": "2026-12-09",
     "aiGenerated": true,
     "model": "gemini-3.6-flash",
@@ -12,176 +12,176 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 47593.9,
-    "change24hPct": 0.64,
-    "high24h": 48146.9,
+    "price": 50628.9,
+    "change24hPct": 8.48,
+    "high24h": 50830.0,
     "low24h": 46182.9
   },
-  "sentiment": "CAUTIOUS",
-  "sentimentScore": 38,
+  "sentiment": "BULLISH",
+  "sentimentScore": 68,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Holds $47.5K as Market Weighs Fed Rate Decision and Quantum Defense Plans",
-      "executiveSummary": "Bitcoin is consolidating near $47,500 as traders brace for the Federal Reserve's upcoming interest rate decision amid tight liquidity. Concerns around cryptographic quantum readiness have ignited active developer counter-plans, while spot ETF inflows rebounded sharply to offset heavy unrealized holder losses.",
-      "macroWatch": "Traders are closely watching tomorrow's Federal Reserve rate announcement and policy forward guidance for clear macro directional cues.",
+      "headline": "Bitcoin Reclaims $50K on $632M ETF Inflows and US 401(k) Policy Shift",
+      "executiveSummary": "Bitcoin surged 8.48% to clear $50,600 following a major policy opening from the US Labor Department regarding crypto in 401(k) retirement plans and a two-day reversal into $632 million of spot ETF net inflows. The relief rally comes despite GameStop liquidating its entire $329 million corporate treasury and ongoing debate around quantum resistance upgrades.",
+      "macroWatch": "Traders are closely watching tomorrow's Federal Reserve interest rate decision and forward guidance for 2027 monetary policy direction.",
       "keyTakeaways": [
         {
-          "title": "BTC Consolidates at $47K Ahead of Fed Decision",
-          "detail": "Bitcoin trades near $47,593 while low market liquidity heightens sensitivity to the Fed's upcoming interest rate statement.",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Institutions Back Quantum Security Defense Plans",
-          "detail": "Major asset managers including BlackRock and Fidelity are supporting post-quantum security measures to safeguard Bitcoin transactions.",
+          "title": "Spot Bitcoin ETFs Rebound with $632M Inflows",
+          "detail": "US spot Bitcoin ETFs recorded $632 million in net inflows over two days, snapping a multi-week streak of heavy outflows as BTC rallied back above $50,000.",
           "impact": "BULLISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+          "sourceUrl": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
         },
         {
-          "title": "Fidelity Leads $214M Net Bitcoin ETF Inflows",
-          "detail": "US Bitcoin ETFs snapped their outflow streak as Fidelity recorded $340M in net inflows, overriding $120M in redemptions from BlackRock's IBIT.",
+          "title": "US Labor Department Opens 401(k) Access to Crypto",
+          "detail": "The Labor Department officially opened doors for crypto assets to be integrated into 401(k) retirement plans, bolstering institutional access and long-term demand.",
           "impact": "BULLISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto"
         },
         {
-          "title": "Bitcoin Holders Face Record $177 Billion Paper Loss",
-          "detail": "Unrealized losses reached historic highs as BTC trades below its 200-week exponential moving average, keeping market sentiment constrained.",
+          "title": "Fed Rate Decision Imminent Amid Macro Uncertainty",
+          "detail": "Markets anticipate the Federal Reserve's rate decision tomorrow, with crypto traders focusing on long-term monetary policy guidance to gauge liquidity conditions.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+        },
+        {
+          "title": "GameStop Fully Exits $329M Bitcoin Treasury",
+          "detail": "GameStop completed the liquidation of its remaining Bitcoin position, selling $329 million worth of BTC to end its corporate treasury allocation strategy.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend"
+          "sourceUrl": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
         }
       ]
     },
     "tr": {
-      "headline": "Bitcoin, Fed Faiz Kararı ve Kuantum Savunma Planları Gölgesinde 47,5 Bin Dolarda Dengeleniyor",
-      "executiveSummary": "Düşük likidite ortamında Fed'in yarınki faiz kararına odaklanan Bitcoin, 47.500 dolar seviyesinde konsolide oluyor. Kuantum güvenliğiyle ilgili endişeler geliştiricileri savunma adımları atmaya iterken, ETF'lere giren taze sermaye rekor düzeydeki gerçekleşmemiş zararları dengelemeye çalışıyor.",
-      "macroWatch": "Yatırımcılar, Fed'in yarın açıklayacağı faiz kararını ve makro yönelimi belirleyecek politika açıklamalarını yakından takip ediyor.",
+      "headline": "Bitcoin, 632 Milyon Dolarlık ETF Girişi ve ABD 401(k) Adımıyla 50 Bin Doları Aşarak Yükseldi",
+      "executiveSummary": "Bitcoin, ABD Çalışma Bakanlığı'nın kripto varlıkların 401(k) emeklilik planlarına dahil edilmesinin önünü açması ve spot ETF'lere iki günde 632 milyon dolar girmesiyle %8,48 yükselerek 50.600 dolar seviyesine ulaştı. Yükseliş, GameStop'un 329 milyon dolarlık hazinesini tamamen nakde çevirmesine ve kuantum güvenliği tartışmalarına rağmen gerçekleşti.",
+      "macroWatch": "Yatırımcılar, yarın açıklanacak Fed faiz kararına ve 2027 para politikasına dair verilecek mesajlara odaklanmış durumda.",
       "keyTakeaways": [
         {
-          "title": "BTC, Fed Kararı Öncesi 47 Bin Dolar Seviyesinde Konsolide Oluyor",
-          "detail": "Bitcoin 47.593 dolar civarında işlem görürken zayıf likidite, yarınki Fed faiz kararı öncesinde volatilite riskini artırıyor.",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Kurumlar Kuantum Güvenlik Planlarına Destek Veriyor",
-          "detail": "BlackRock ve Fidelity gibi dev kurumlar, Bitcoin ağını olası kuantum tehditlerine karşı koruyacak güvenlik güncellemelerini destekliyor.",
+          "title": "Spot Bitcoin ETF'lerine 632 Milyon Dolarlık Sermaye Akışı",
+          "detail": "ABD spot Bitcoin ETF'leri iki günde 632 milyon dolarlık net giriş kaydederek haftalardır süren çıkış serisine son verdi ve BTC'nin 50.000 doları aşmasını destekledi.",
           "impact": "BULLISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+          "sourceUrl": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
         },
         {
-          "title": "Fidelity Öncülüğünde ETF'lere 214 Milyon Dolarlık Net Giriş",
-          "detail": "Fidelity'nin 340 milyon dolarlık girişi, BlackRock IBIT'teki 120 milyon dolarlık çıkışı geride bırakarak ABD Bitcoin ETF'lerini durgunluktan çıkardı.",
+          "title": "ABD Çalışma Bakanlığı 401(k) Emeklilik Planlarında Kriptoya Kapı Açtı",
+          "detail": "Çalışma Bakanlığı, kripto varlıkların 401(k) emeklilik fonlarına eklenmesine izin vererek uzun vadeli kurumsal talebi artıracak kritik bir adım attı.",
           "impact": "BULLISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto"
         },
         {
-          "title": "Bitcoin Yatırımcıları Rekor 177 Milyar Dolar Kağıt Üzerinde Zararda",
-          "detail": "BTC'nin 200 haftalık üssel hareketli ortalamasının altında kalmasıyla gerçekleşmemiş zararlar tarihin en yüksek seviyesine ulaştı.",
+          "title": "Makro Belirsizlik Ortamında Fed Faiz Kararı Bekleniyor",
+          "detail": "Piyasalar yarınki Fed faiz kararına odaklanırken, kripto tüccarları küresel likidite koşullarını anlamak için ileriye dönük politika sinyallerini izliyor.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+        },
+        {
+          "title": "GameStop 329 Milyon Dolarlık Bitcoin Hazinesini Tamamen Sattı",
+          "detail": "GameStop, elindeki kalan 329 milyon dolar değerindeki Bitcoin'i satarak şirket hazinesinde kripto tutma stratejisini sonlandırdı.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend"
+          "sourceUrl": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
         }
       ]
     },
     "zh": {
-      "headline": "美联储利率决议与量子防御方案交织，比特币于4.75万美元附近盘整",
-      "executiveSummary": "在市场流动性吃紧的背景下，比特币在美联储即将来临的利率决议前在47,500美元附近盘整。加密抗量子安全性的讨论促使开发者推进防御方案，而现货ETF资金的大幅回升正试图对冲史上创纪录的未实现亏损。",
-      "macroWatch": "交易员正密切关注美联储明日的利率决议及政策声明，以寻找明确的宏观导向。",
+      "headline": "受6.32亿美元ETF流入与美国401(k)政策利好推动，比特币收复50,000美元大关",
+      "executiveSummary": "在美国劳工部开放将加密资产纳入401(k)养老金计划以及现货ETF两天内反弹录得6.32亿美元净流入的利好下，比特币暴涨8.48%至50,600美元上方。尽管GameStop清仓了其3.29亿美元的比特币储备，且市场对量子计算防护存在争议，反弹势头依然强劲。",
+      "macroWatch": "交易员正密切关注美联储明日的利率决议及关于未来货币政策走向的表态。",
       "keyTakeaways": [
         {
-          "title": "美联储决议公布前，BTC于4.7万美元附近盘整",
-          "detail": "比特币交易价格维持在47,593美元附近，较低的流动性放大了市场对美联储利率立场的敏感度。",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "机构支持比特币量子安全防御计划",
-          "detail": "包括贝莱德和富达在内的多家大型机构表态支持后量子安全方案，以保障比特币交易的安全。",
+          "title": "现货比特币ETF单日反弹，两天流入6.32亿美元",
+          "detail": "美国现货比特币ETF在连续数周资金外流后强势反弹，两天内实现6.32亿美元净流入，助推BTC攀升至50,000美元以上。",
           "impact": "BULLISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384812/morning-minute-the-institutions-back-bitcoins-quantum-defense-plan"
+          "sourceUrl": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
         },
         {
-          "title": "富达领衔，比特币现货ETF单日净流入2.14亿美元",
-          "detail": "美股比特币现货ETF走出低谷，富达单日吸引3.4亿美元资金，抵消了贝莱德IBIT 1.2亿美元的流出。",
+          "title": "美国劳工部放开401(k)养老金投资加密货币限制",
+          "detail": "美国劳工部正式向401(k)退休计划纳入加密资产打开大门，极大地利好机构资金的长期配置需求。",
           "impact": "BULLISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto"
         },
         {
-          "title": "比特币持仓者面临1770亿美元创纪录浮亏",
-          "detail": "由于BTC持续运行在200周指数移动平均线下方，未实现亏损创历史新高，对整体情绪构成压制。",
+          "title": "美联储决议在即，宏观流动性引关注",
+          "detail": "市场预计美联储将于明日公布最新利率决议，加密市场交易员重点聚焦其远期货币政策指引。",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect"
+        },
+        {
+          "title": "GameStop清仓3.29亿美元比特币储备",
+          "detail": "GameStop已将其剩余的3.29亿美元比特币储备全部出售，正式结束了其企业财库配置比特币的战略。",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend"
+          "sourceUrl": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m"
         }
       ]
     }
   },
   "headlines": [
     {
-      "title": "'Can You Shut Up Already?': Crypto World Turns on Cloudflare's 'Serial Vagueposter' Over Another Bitcoin Warning",
-      "url": "https://decrypt.co/384853/cloudflare-ceo-bitcoin-quantum-warning-backlash",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-08T21:46:03Z",
-      "snippet": "Matthew Prince reignited the debate over Bitcoin’s cryptographic security, drawing criticism from industry figures over his vague warnings and prompting a Community Note questioning the evidence behind his lat..."
-    },
-    {
-      "title": "Bitcoin Developers Have a Plan B if AI or Quantum Computers Break Its Future Security",
-      "url": "https://decrypt.co/384846/bitcoin-developers-plan-b-quantum-computers-break-future-security",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-08T20:36:02Z",
-      "snippet": "A group of developers wants to give Bitcoin wallets a backup way to spend coins if their proposed new security system eventually fails. Existing holdings are a separate problem, though."
-    },
-    {
-      "title": "The Fed Will Decide on Interest Rates Tomorrow: Here’s What to Expect",
-      "url": "https://decrypt.co/384837/fed-decide-interest-rates-heres-what-expect",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-08T19:16:03Z",
-      "snippet": "Markets are almost certain the Fed will raise interest rates on Wednesday, despite Donald Trump’s demands for a cut. For Bitcoin traders, the bigger concern is what happens in 2027."
-    },
-    {
-      "title": "ETH, HYPE, BTC, SILVER, NVDA: Most Traded Perps On Decrypt",
-      "url": "https://decrypt.co/384815/eth-hype-btc-silver-nvda-most-traded-perps-on-decrypt",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-08T17:54:43Z",
-      "snippet": "Cryptography fears sent Bitcoin to its lowest level since January 2024, while traders cashed swings in silver and scandal-hit Nvidia"
-    },
-    {
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-08T17:01:59Z",
-      "snippet": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned."
+      "publishedAt": "2026-12-09T14:16:46Z",
+      "snippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
     },
     {
-      "title": "Bitcoin Holders Are $177 Billion Underwater, the Largest Paper Loss in History",
-      "url": "https://decrypt.co/384824/bitcoin-holders-underwater-btc-below-long-term-price-trend",
+      "title": "Bitcoin ETF Buyers Return With $632M in Two Days as BTC Tests $50K",
+      "url": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k",
       "source": "Decrypt",
-      "publishedAt": "2026-12-08T16:17:19Z",
-      "snippet": "Bitcoin holders are sitting on record paper losses as the cryptocurrency trades below its 200-week exponential moving average for the second time this year, following a failed summer recovery attempt."
+      "publishedAt": "2026-12-09T13:40:05Z",
+      "snippet": "U.S. spot Bitcoin ETFs took in around $632 million on Monday and Tuesday, but analysts warn it may be too early to call a turn."
     },
     {
-      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
-      "url": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-08T15:43:28Z",
-      "snippet": "BlackRock, Fidelity Digital Assets and Coinbase are backing a quantum-resistant way to spend Bitcoin. Who gets to spend the coins that never move to it?"
+      "publishedAt": "2026-12-09T13:30:00Z",
+      "snippet": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging."
     },
     {
-      "title": "Higher interest rates will hurt AI, gold and Bitcoin: Alice Liu",
-      "url": "https://cointelegraph.com/magazine/higher-interest-rates-will-hurt-ai-gold-and-bitcoin-alice-liu?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "$62M Crypto Fraudster Who Disguised Himself With Wigs on Investor Calls Pleads Guilty",
+      "url": "https://decrypt.co/384867/62m-crypto-fraudster-who-disguised-himself-with-wigs-on-investor-calls-pleads-guilty",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-09T13:23:41Z",
+      "snippet": "Kristijan Krstic ran more than 20 fake trading and Bitcoin mining platforms, using false identities and disguises to deceive investors."
+    },
+    {
+      "title": "Morning Minute: Labor Department Opens the 401(k) Door to Crypto",
+      "url": "https://decrypt.co/384863/morning-minute-labor-department-opens-the-401k-door-to-crypto",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-09T13:02:58Z",
+      "snippet": "The market likes it, with Bitcoin rallying on the back of the news alongside a two-day streak of ETF inflows."
+    },
+    {
+      "title": "Binance Hack Pushed Crypto 'Up the Agenda,' Says Global Watchdog FATF",
+      "url": "https://decrypt.co/384859/binance-hack-pushed-crypto-up-the-agenda-says-global-watchdog-fatf",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-09T12:06:00Z",
+      "snippet": "FATF President Giles Thomson said the watchdog has launched a \"short, sharp review\" of countries yet to implement its crypto standard."
+    },
+    {
+      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-08T13:30:00Z",
-      "snippet": "CoinMarketCap’s Alice Liu says higher rates could squeeze AI companies and weigh on gold as she watches for buyers to return to Bitcoin ETFs."
+      "publishedAt": "2026-12-09T11:05:16Z",
+      "snippet": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years."
+    },
+    {
+      "title": "GameStop Sells $329M in Bitcoin, Exiting the Treasury It Built for $500M",
+      "url": "https://decrypt.co/384856/gamestop-sells-329m-in-bitcoin-exiting-the-treasury-it-built-for-500m",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-09T09:49:02Z",
+      "snippet": "GameStop has offloaded all of its Bitcoin, a quarterly filing shows, ending a treasury bet it began with a $500 million purchase in 2025."
     }
   ]
 }
