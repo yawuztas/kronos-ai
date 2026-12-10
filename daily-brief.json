@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-10T05:30:48Z",
+    "updatedAt": "2026-12-10T15:30:28Z",
     "date": "2026-12-10",
     "aiGenerated": true,
-    "model": "gemini-3.7-flash",
+    "model": "gemini-3.6-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,43 +12,43 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 48610.9,
-    "change24hPct": 2.17,
+    "price": 47566.8,
+    "change24hPct": -6.04,
     "high24h": 51104.4,
-    "low24h": 47418.4
+    "low24h": 47325.0
   },
-  "sentiment": "CAUTIOUS",
-  "sentimentScore": 47,
+  "sentiment": "STRESS",
+  "sentimentScore": 28,
   "briefs": {
     "en": {
-      "headline": "Fed Delivers 25 bps Hike as BTC Retests $48.6K Amid Quantum Debates and ETF Inflows",
-      "executiveSummary": "Bitcoin pulled back to $48,610 after briefly touching $51,104, pressured by the Federal Reserve's 25 basis point rate hike and warnings that AI gains will not halt monetary tightening. Institutional capital offered underlying support via $632M in two-day spot ETF inflows alongside favorable U.S. 401(k) crypto guidance. Meanwhile, the broader ecosystem is mobilizing multi-year post-quantum roadmaps as theoretical cryptanalytic risks draw renewed market attention.",
-      "macroWatch": "Monitor post-FOMC interest rate trajectory and Treasury yield stability against BTC spot bid depth around the $48,000 support level.",
+      "headline": "Bitcoin Drops Below $48K Following Hawkish Fed Hike and Growing Quantum FUD",
+      "executiveSummary": "Bitcoin faces severe downward pressure, plunging over 6% in 24 hours to $47,566 following a 25 bps rate hike and a hawkish dot plot from the Federal Reserve. Macro headwinds are compounded by supply overhangs from dormant wallet movements and theoretical quantum security concerns across the crypto industry.",
+      "macroWatch": "Monitor broader stock futures and market reaction to Fed Chair Warsh's forward guidance alongside potential weekly closes near realized price levels.",
       "keyTakeaways": [
         {
-          "title": "Federal Reserve Hikes Rates by 25 bps Despite Political Pushback",
-          "detail": "The central bank lifted borrowing costs at its final 2026 meeting, with Chair Kevin Warsh signaling that AI productivity gains will not prevent further rate hikes.",
+          "title": "Fed Hikes Rates 25 bps with Hawkish Outlook",
+          "detail": "The Federal Reserve raised interest rates by 25 basis points while signaling continued monetary tightening in its updated dot plot, breaking Bitcoin's hold on $50,000.",
           "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Spot Bitcoin ETFs Capture $632M Inflows Across Two Sessions",
-          "detail": "U.S. ETF buyers returned aggressively as Bitcoin briefly reclaimed $50K, reinforced by the Labor Department opening paths for 401(k) digital asset allocations.",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
-        },
-        {
-          "title": "Google Research Spurs Industry-Wide Post-Quantum Defense Alliances",
-          "detail": "Google theorized network attacks capable of cracking keys in 21 seconds on hypothetical hardware, prompting post-quantum roadmaps from Ethereum, Solana, and over 80 firms.",
+          "title": "Crypto Sector Mobilizes Against Quantum Vulnerabilities",
+          "detail": "Following Google research detailing theoretical quantum attacks on BTC keys, over 83 major crypto firms including Coinbase and Ripple have pledged post-quantum security roadmaps.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+          "sourceUrl": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
         },
         {
-          "title": "France Proposes Heavy Criminal Penalties for Privacy Coin and Mixer Use",
-          "detail": "A new French legislative bill proposes up to five years imprisonment for using crypto mixers and mandates reporting self-custody holdings exceeding €50,000.",
+          "title": "Dormant Bitcoin Wallets Re-emerge to Sell",
+          "detail": "An OG miner's wallet from 15 years ago transferred 568 BTC ($27M), while another 500 BTC ($24M) linked to a law enforcement case moved to Coinbase, adding to potential sell pressure.",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+        },
+        {
+          "title": "France Proposes Ban and Jail Terms for Privacy Tools",
+          "detail": "French lawmakers introduced a bill mandating up to five-year prison sentences for using crypto mixers and privacy coins, alongside strict declaration thresholds for self-custody wallets.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
@@ -56,34 +56,34 @@
       ]
     },
     "tr": {
-      "headline": "Fed 25 Baz Puan Artırdı: BTC Kuantum Tartışmaları ve ETF Girişleriyle 48.600 Dolar Seviyesinde",
-      "executiveSummary": "Bitcoin, Fed'in 25 baz puanlık faiz artışı ve yapay zeka verimliliğinin parasal sıkılaşmayı durdurmayacağı uyarısıyla 51.104 dolarlık zirvesinden 48.610 dolara geriledi. İki günde gerçekleşen 632 milyon dolarlık spot ETF girişi ve ABD Çalışma Bakanlığı'nın 401(k) adımı kurumsal desteği korurken, piyasalar teorik kuantum tehditlerini fiyatlamaya devam ediyor. Kripto sektörü kuantum sonrası savunma planlarını hızlandırırken Fransa'nın gizlilik odaklı varlıklara getirmeyi planladığı cezai yaptırımlar regülasyon baskısını artırdı.",
-      "macroWatch": "FOMC kararı sonrası faiz patikasını ve BTC'nin 48.000 dolar destek bandındaki kurumsal alım iştahını izleyin.",
+      "headline": "Bitcoin, Şahin Fed Faiz Artışı ve Kuantum İndişeleriyle 48.000 Doların Altına Düştü",
+      "executiveSummary": "Bitcoin, Fed'in 25 baz puanlık faiz artırımı ve şahin nokta grafiği (dot plot) açıklamalarının ardından 24 saatte %6'dan fazla değer kaybederek 47.566 dolara geriledi. Makroekonomik baskılar, uykudan uyanan cüzdan hareketleri ve kuantum güvenliği endişeleriyle birleşiyor.",
+      "macroWatch": "Önümüzdeki 24 saat içinde Fed Başkanı Warsh'ın ileriye dönük yönlendirmelerine piyasanın tepkisini ve gerçekleşen fiyat seviyeleri etrafındaki haftalık kapanışları takip edin.",
       "keyTakeaways": [
         {
-          "title": "Fed Siyasi Baskılara Rağmen Politika Faizini 25 Baz Puan Artırdı",
-          "detail": "Fed, 2026'nın son toplantısında borçlanma maliyetlerini artırırken Başkan Kevin Warsh yapay zekanın kısa vadede faiz artışlarını engellemeyeceğini vurguladı.",
+          "title": "Fed 25 Baz Puan Faiz Artırdı, Görünüm Şahin",
+          "detail": "Federal Rezerv faiz oranlarını 25 baz puan artırırken güncellenen nokta grafiğinde sıkılaşmanın süreceği sinyalini vererek Bitcoin'in 50.000 dolar seviyesini kaybetmesine yol açtı.",
           "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Spot Bitcoin ETF'lerine İki Günde 632 Milyon Dolarlık Giriş",
-          "detail": "Bitcoin'in kısa süreliğine 50 bin doları aşması ve 401(k) emeklilik fonlarının kriptoya açılmasıyla spot ETF alımları yeniden ivme kazandı.",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
-        },
-        {
-          "title": "Google Raporu Sektör Çapında Kuantum Savunma Hamlesi Başlattı",
-          "detail": "Google'ın teorik kuantum saldırı senaryosu sonrası Ethereum, Solana ve 80'den fazla kripto kuruluşu kuantum dirençli yol haritalarını hızlandırdı.",
+          "title": "Kripto Sektörü Kuantum Tehdidine Karşı Harekete Geçti",
+          "detail": "Google'ın kuantum bilgisayarların BTC anahtarlarını kırabileceğine dair araştırmasının ardından Coinbase ve Ripple dahil 83'ten fazla şirket kuantum sonrası güvenlik yol haritaları açıkladı.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+          "sourceUrl": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
         },
         {
-          "title": "Fransa'dan Gizlilik Coin'leri ve Mikser Kullanımına 5 Yıl Hapis Teklifi",
-          "detail": "Yeni yasa tasarısı, gizlilik protokollerini kullananlara hapis cezası öngörürken 50.000 euro üzeri bireysel cüzdanların beyan edilmesini zorunlu kılıyor.",
+          "title": "Atıl Bitcoin Cüzdanları Satış İçin Hareketlendi",
+          "detail": "15 yıllık bir madenci cüzdanı 568 BTC (27M$) aktarırken, adli vakalarla ilişkili bir başka cüzdan Coinbase'e 500 BTC (24M$) göndererek satış baskısını artırdı.",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+        },
+        {
+          "title": "Fransa Gizlilik Araçlarına Hapis Cezası Önerdi",
+          "detail": "Fransız milletvekilleri, kripto karıştırıcıları ve gizlilik odaklı coinleri kullananlara 5 yıla kadar hapis cezası öngören ve kişisel cüzdanlar için bildirim zorunluluğu getiren bir yasa tasarısı sundu.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
@@ -91,34 +91,34 @@
       ]
     },
     "zh": {
-      "headline": "美联储加息25基点，比特币在量子讨论与ETF资金流入交织中回落至48,600美元",
-      "executiveSummary": "在美联储加息25个基点并明确AI生产力无法阻止政策紧缩后，比特币从51,104美元高点回调至48,610美元附近震荡。现货ETF两日吸金6.32亿美元，叠加美国劳工部放宽401(k)加密配置，为市场提供了关键底部支撑。与此同时，尽管谷歌提出的量子攻击场景尚需理论硬件支持，但行业已加速出台抗量子路线图，而法国针对隐私币的严控法案亦加剧了合规审慎情绪。",
-      "macroWatch": "重点跟踪美联储利率路径下的流动性变动，以及比特币在48,000美元核心支撑带的现货承接力度。",
+      "headline": "美联储鹰派加息及量子顾虑发酵，比特币跌破48,000美元",
+      "executiveSummary": "在美联储加息25个基点并发布鹰派点阵图后，比特币24小时内下跌超过6%，报47,566美元。宏观逆风与长期休眠钱包解冻带来的潜在抛压，以及加密行业对量子安全威胁的担忧交织在一起。",
+      "macroWatch": "密切关注未来24小时美联储主席沃什的前瞻性指引市场反应，以及比特币在已实现价格关键水平附近的周线收盘表现。",
       "keyTakeaways": [
         {
-          "title": "美联储顶住政治压力在年终会议加息25个基点",
-          "detail": "美联储如期提高借贷成本，主席凯文·沃什警告称AI带来的长期生产力改善不会改变近期的持续紧缩立场。",
+          "title": "美联储加息25基点，点阵图偏鹰",
+          "detail": "美联储宣布加息25个基点，并在最新的点阵图中释放持续紧缩信号，导致比特币失守50,000美元大关。",
           "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "比特币现货ETF两日内吸引6.32亿美元净流入",
-          "detail": "受401(k)退休金账户向加密资产敞开大门的政策利好提振，美股现货ETF买盘在BTC冲击5万美元期间大幅回流。",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384862/bitcoin-etf-buyers-return-with-632m-as-bitcoin-tests-50k"
-        },
-        {
-          "title": "谷歌量子攻击设想促使加密行业结成防御联盟",
-          "detail": "谷歌研究称未来量子网络或可在21秒内破解私钥，推动以太坊、Solana及80余家机构密集公布抗量子升级计划。",
+          "title": "加密行业动员应对量子安全威胁",
+          "detail": "针对谷歌提出的量子计算机破解BTC私钥理论研究，包括Coinbase和Ripple在内的83家主要加密企业承诺发布后量子防御路线图。",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds"
+          "sourceUrl": "https://decrypt.co/384906/coinbase-ripple-and-a16z-among-83-crypto-firms-pledging-post-quantum-roadmaps"
         },
         {
-          "title": "法国议案拟对使用隐私币与混币器者判处最高五年监禁",
-          "detail": "法国新法案拟将增强匿名性的加密交易定罪，并强制要求持有超过5万欧元自托管钱包的用户主动申报。",
+          "title": "休眠比特币钱包再次异动",
+          "detail": "一个沉寂15年的早期矿工钱包转移了568枚BTC（2700万美元），另有与案件相关的500枚BTC（2400万美元）流入Coinbase，加剧抛售压力。",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc"
+        },
+        {
+          "title": "法国拟立法惩罚隐私加密工具",
+          "detail": "法国议员提交新法案，建议对使用加密混币器和隐私币的行为处以最高5年监禁，并规定超过5万欧元的自托管钱包需强制申报。",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384887/french-lawmakers-propose-five-year-jail-terms-for-using-privacy-coins-and-crypto-mixers"
@@ -127,6 +127,34 @@
     }
   },
   "headlines": [
+    {
+      "title": "Morning Minute: The Fed Hikes, Provides Forward Guidance",
+      "url": "https://decrypt.co/384934/morning-minute-the-fed-hikes-provides-forward-guidance",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-10T14:11:40Z",
+      "snippet": "Warsh and the Fed hiked rates 25 bps at FOMC yesterday, but the bigger news was their forward-looking dot plot."
+    },
+    {
+      "title": "Another $24M of Irish Drug Dealer's 'Lost' Bitcoin Moves to Coinbase",
+      "url": "https://decrypt.co/384944/another-24m-of-irish-drug-dealers-lost-bitcoin-moves-to-coinbase",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-10T14:02:20Z",
+      "snippet": "Another 500 BTC wallet linked to Clifton Collins sent its coins to Coinbase on Wednesday, the sixth to move this year, Arkham data shows."
+    },
+    {
+      "title": "OG Bitcoin Miner Wakes After 15 Years to Move $27M in BTC",
+      "url": "https://decrypt.co/384935/og-bitcoin-miner-wakes-after-15-years-to-move-27m-in-btc",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-10T13:34:20Z",
+      "snippet": "An early miner's wallet sent 568 BTC to a new address, as long-dormant coins continue to stir amid converns over Bitcoin's cryptography."
+    },
+    {
+      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-10T11:34:16Z",
+      "snippet": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+    },
     {
       "title": "AI Productivity Gains Won’t Prevent More Rate Hikes, Fed Chair Says",
       "url": "https://decrypt.co/384925/ai-productivity-gains-rate-hikes-fed",
@@ -154,34 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-09T19:28:03Z",
       "snippet": "Signatories to a Blockchain Association letter will publish post-quantum plans, as Casper targets quantum-safe accounts in early 2027."
-    },
-    {
-      "title": "Fed Raises Interest Rates by 25 Basis Points as Bitcoin Again Trades Above $50K",
-      "url": "https://decrypt.co/384918/fed-raises-interest-rates-25-basis-points-bitcoin-price",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-09T19:10:07Z",
-      "snippet": "The Federal Reserve raised borrowing costs at its final meeting of 2026 despite President Donald Trump's calls for lower interest rates, as inflation remains well above the central bank's target."
-    },
-    {
-      "title": "Cloudflare Stock Slides as Bitcoin Backers Fight FUD With FUD",
-      "url": "https://decrypt.co/384900/cloudflare-stock-slides-bitcoin-quantum-fud",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-09T17:19:04Z",
-      "snippet": "Crypto Twitter gave Cloudflare CEO Matthew Prince a taste of his own medicine, spreading bogus hack rumors as the company’s shares fell more than 5% before the opening bell."
-    },
-    {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-09T16:27:50Z",
-      "snippet": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price."
-    },
-    {
-      "title": "Google Says 13 Quantum Computers Could Crack a Bitcoin Key in 21 Seconds—But There's a Big If",
-      "url": "https://decrypt.co/384889/google-13-quantum-computers-crack-bitcoin-21-seconds",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-09T16:16:03Z",
-      "snippet": "Google researchers estimate that networked quantum computers could break Bitcoin's cryptography before transactions are confirmed, but the hardware required to pull off such an attack doesn't exist yet."
     }
   ]
 }
