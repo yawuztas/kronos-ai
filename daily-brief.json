@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-11T05:31:04Z",
+    "updatedAt": "2026-12-11T15:30:41Z",
     "date": "2026-12-11",
     "aiGenerated": true,
-    "model": "gemini-3.8-flash",
+    "model": "gemini-3.7-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,176 +12,176 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 46654.1,
-    "change24hPct": -4.06,
-    "high24h": 48870.0,
-    "low24h": 46361.1
+    "price": 46205.9,
+    "change24hPct": -2.89,
+    "high24h": 47764.3,
+    "low24h": 45620.9
   },
-  "sentiment": "CAUTIOUS",
-  "sentimentScore": 32,
+  "sentiment": "STRESS",
+  "sentimentScore": 24,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Slides Toward $46.6K as Hawkish Fed and Inflation Fears Shake Risk Assets",
-      "executiveSummary": "Bitcoin retreated over 4% in 24 hours to trade near $46,654, erasing earlier rebounds after hawkish signals from the Federal Reserve and elevated US inflation prints pressured risk assets. Despite a brief $632M inflow streak in spot ETFs led by Fidelity, macro headwinds and long-term quantum security debates continue to dominate market sentiment.",
-      "macroWatch": "Monitor weekly closing levels around $46,400 to see if BTC avoids an unprecedented 10th consecutive weekly loss amid broader macro tightness.",
+      "headline": "Bitcoin Drops Below $46.5K as Fed Rate Hikes and Quantum Vulnerability Concerns Weigh",
+      "executiveSummary": "Bitcoin traded down 2.89% over the past 24 hours to $46,205.9, pressured by persistent dollar strength following an FOMC rate hike and sticky inflation data. Market anxiety has intensified amid emergent post-quantum cryptography risks and an acknowledged Taproot key-exposure vulnerability affecting older Ledger implementations. Concurrently, Asian equity weakness tied to AI financing constraints and movements of long-dormant wallets have exacerbated broad risk-off sentiment.",
+      "macroWatch": "Monitor broader contagion across risk assets following the Federal Reserve's hawkish forward guidance, alongside industry responses to hardware wallet security updates.",
       "keyTakeaways": [
         {
-          "title": "Fed Hawkishness Triggers Sharp Pullback",
-          "detail": "Bitcoin sank to the $47,000 range as an 'all hawkish' Fed meeting and renewed inflation data sparked broader selling across risk-on markets.",
+          "title": "Fed Rate Hikes and Sticky Inflation Dampen Risk Appetite",
+          "detail": "The FOMC delivered a 25 bps rate hike while signaling further increases into 2027, sparking sell-offs across risk assets and driving Bitcoin below $47,000.",
           "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
         },
         {
-          "title": "Risk of Historic 10-Week Losing Streak",
-          "detail": "BTC faces heavy technical pressure near its realized price, risking a record streak of 10 consecutive weekly losses if it closes below $46,400.",
+          "title": "Ledger Acknowledges Taproot Flaw Affecting Legacy App Versions",
+          "detail": "Hardware security provider Ledger urged users to update and migrate funds after confirming a Taproot vulnerability in older app releases, with exposure estimated at 1,211 BTC.",
           "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "title": "Spot ETFs Rebound with $632M Inflows",
-          "detail": "US spot Bitcoin ETFs snapped a six-week, $7.8B outflow streak, led by Fidelity recording roughly $639M in fresh inflows.",
-          "impact": "BULLISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Corporate Treasury Liquidations for Infrastructure",
-          "detail": "Ionic Digital liquidated its remaining Bitcoin holdings for $175M at an average price of $58,446 to finance data center expansion.",
+          "title": "Quantum Vulnerability Fears Drive Strategic Shifts",
+          "detail": "Institutions are expediting quantum-resistant protocols; Coinbase plans single-use wallet migrations by January, while legislative efforts focus on potential quantum-driven hard forks.",
           "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+        },
+        {
+          "title": "AI Financing Concerns Trigger Equity Contagion into Crypto",
+          "detail": "Regional stock downturns led by South Korean chipmakers, driven by AI infrastructure funding concerns, spilled over to depress crypto asset prices.",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Şahin Fed ve Enflasyon Baskısıyla Bitcoin 46.600 Dolar Seviyesine Geriledi",
-      "executiveSummary": "Bitcoin, Fed'in şahin açıklamaları ve ABD enflasyon verilerinin risk iştahını baskılamasıyla son 24 saatte %4'ün üzerinde düşerek 46.654 dolar civarına geriledi. Fidelity öncülüğündeki spot ETF'lerin iki günde 632 milyon dolar çekmesine rağmen, makroekonomik belirsizlikler ve kuantum güvenliği tartışmaları temkinli görünümü koruyor.",
-      "macroWatch": "BTC'nin 10 haftalık rekor bir kayıp serisinden kaçınabilmesi için 46.400 dolar seviyesindeki haftalık kapanış performansı yakından izlenmeli.",
+      "headline": "Fed Faiz Artışları ve Kuantum Endişeleriyle Bitcoin 46.500 Doların Altına Geriledi",
+      "executiveSummary": "Bitcoin, FOMC faiz artışı ve yapışkan enflasyon verilerinin ardından güçlenen dolar baskısıyla son 24 saatte %2,89 düşüşle 46.205,9 dolara geriledi. Ortaya çıkan kuantum kriptografisi riskleri ve eski Ledger sürümlerindeki Taproot açıklarının doğrulanması piyasadaki tedirginliği artırdı. Ayrıca Asya borsalarında yapay zekâ finansmanına ilişkin kaygılar ve harekete geçen eski cüzdanlar genel riskten kaçış eğilimini derinleştirdi.",
+      "macroWatch": "Önümüzdeki 24 saat içinde Fed'in şahin ileriye dönük yönlendirmelerinin risk varlıklarına etkisi ve donanım cüzdanı güvenlik güncellemeleri takip edilmelidir.",
       "keyTakeaways": [
         {
-          "title": "Şahin Fed Toplantısı Düşüşü Hızlandırdı",
-          "detail": "Fed'in şahin tutumu ve yükselen enflasyon verileri, riskli varlıklardan genel bir kaçış tetikleyerek Bitcoin'i 47.000 dolar seviyesine çekti.",
+          "title": "Fed Faiz Artışı ve Enflasyon Risk İştahını Baskılıyor",
+          "detail": "FOMC'nin 25 baz puanlık faiz artışı ve 2027'ye yönelik sıkılaşma sinyalleri, riskli varlıklardan çıkışı tetikleyerek Bitcoin'i 47.000 doların altına düşürdü.",
           "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
         },
         {
-          "title": "10 Haftalık Tarihi Kayıp Serisi Riski",
-          "detail": "Gerçekleşen fiyat seviyelerinde baskı altında kalan BTC, 46.400 doların altında haftalık kapanış yapması durumunda tarihi 10 haftalık negatif seriyi tamamlayabilir.",
+          "title": "Ledger Eski Sürümlerdeki Taproot Açığını Doğruladı",
+          "detail": "Donanım cüzdanı üreticisi Ledger, eski Bitcoin uygulamalarındaki Taproot açığı sonrası kullanıcıları fonlarını taşımaya çağırırken Galaxy riski 1.211 BTC olarak belirledi.",
           "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "title": "Spot ETF'lere 632 Milyon Dolarlık Giriş",
-          "detail": "ABD spot Bitcoin ETF'leri, Fidelity'nin sağladığı yaklaşık 639 milyon dolarlık katkıyla altı haftalık kesintisiz çıkış serisini sonlandırdı.",
-          "impact": "BULLISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Veri Merkezi Genişlemesi İçin Rezerv Satışı",
-          "detail": "Ionic Digital, 2027 veri merkezi yatırımlarını finanse etmek amacıyla elindeki tüm Bitcoin'leri ortalama 58.446 dolardan 175 milyon dolara sattı.",
+          "title": "Kuantum Endişeleri Kriptoda Güvenlik Değişimini Hızlandırıyor",
+          "detail": "Coinbase fonlarını Ocak ayına kadar kuantum dirençli cüzdanlara taşımayı planlarken, ABD Senatosu olası kuantum hard fork tehditlerine karşı yasal düzenlemeler hazırlıyor.",
           "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+        },
+        {
+          "title": "Yapay Zekâ Finansman Endişeleri Kripto Piyasasını Etkiliyor",
+          "detail": "Yapay zekâ altyapı fonlamasına dair soru işaretleriyle Güney Koreli çip üreticileri öncülüğünde gerileyen Asya hisseleri, kripto paralardaki kayıpları artırdı.",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "美联储鹰派立场与通胀忧虑施压，比特币跌至46,600美元附近",
-      "executiveSummary": "受美联储鹰派预期和美国通胀数据打压，比特币24小时内下跌超4%，回落至46,654美元附近。尽管由富达主导的现货ETF出现6.32亿美元资金回流，但宏观流动性紧缩与长期抗量子升级争议依然使市场情绪偏向谨慎。",
-      "macroWatch": "重点关注46,400美元的周线防守，若失守恐创下连续10周收跌的历史纪录。",
+      "headline": "受美联储加息及量子安全担忧打压，比特币跌破46,500美元",
+      "executiveSummary": "在FOMC加息和美国高通胀推升美元走强的背景下，比特币24小时内下跌2.89%至46,205.9美元。针对后量子密码学风险的市场焦虑以及Ledger旧版应用中的Taproot私钥漏洞确认，进一步加剧了下行压力。与此同时，亚洲股市因AI基建融资担忧下挫，叠加长期休眠钱包活跃，共同强化了广泛的避险情绪。",
+      "macroWatch": "重点关注美联储鹰派前瞻指引在未来24小时内对风险资产的持续外溢效应，以及主流硬件钱包安全修复的进展。",
       "keyTakeaways": [
         {
-          "title": "美联储鹰派态度引发风险资产回调",
-          "detail": "通胀数据高企与美联储全盘偏鹰的基调重挫风险偏好，比特币回吐前期涨幅并滑落至4.7万美元区间。",
+          "title": "美联储加息及通胀黏性抑制市场风险偏好",
+          "detail": "FOMC宣布加息25个基点并释放偏鹰派的点阵图指引，引发全球风险资产抛售，比特币失守47,000美元大关。",
           "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
         },
         {
-          "title": "面临连续10周下跌的历史风险",
-          "detail": "比特币在其实现价格附近持续承压，若周线收于46,400美元下方，将创下连续10周下跌的最长纪录。",
+          "title": "Ledger确认旧版应用存在Taproot私钥泄露漏洞",
+          "detail": "安全厂商Ledger敦促用户更新并转移资产，Galaxy指出受该Taproot漏洞潜在影响的资金达1,211枚比特币。",
           "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "title": "现货ETF终结资金流出录得6.32亿美元流入",
-          "detail": "在经历连续六周总计78亿美元流出后，富达基金单日约6.39亿美元的流入带动美股现货ETF重新恢复净买入。",
-          "impact": "BULLISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "企业抛售BTC储备转投数据中心建设",
-          "detail": "Ionic Digital以58,446美元均价清空剩余比特币储备套现1.75亿美元，资金将用于后续数据中心扩建。",
+          "title": "后量子计算安全忧虑加速行业防御部署",
+          "detail": "Coinbase拟于明年1月将托管的比特币迁至单次使用钱包以抵御量子风险，相关议案亦在评估量子分叉对ETF持仓的潜在冲击。",
           "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+        },
+        {
+          "title": "AI融资顾虑拖累亚太股市，波及加密市场",
+          "detail": "因对AI基础设施资金筹措的担忧加剧，韩国芯片股带头下跌，避险情绪迅速蔓延至加密资产领域。",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/ionic-digital-sells-bitcoin-data-center-push?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
     {
-      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
-      "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-10T16:45:07Z",
-      "snippet": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets."
+      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
+      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-11T15:03:37Z",
+      "snippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
     },
     {
-      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
-      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-10T11:34:16Z",
-      "snippet": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
+      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-11T13:33:44Z",
+      "snippet": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
     },
     {
-      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
-      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-09T16:27:50Z",
-      "snippet": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price."
+      "publishedAt": "2026-12-11T11:52:08Z",
+      "snippet": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds."
     },
     {
-      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
-      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-09T14:16:46Z",
-      "snippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
+      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
+      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-11T11:35:15Z",
+      "snippet": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs."
     },
     {
-      "title": "Bitcoin’s race to PQAI: Can Bitcoiners agree on an upgrade in time?",
-      "url": "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-09T13:30:00Z",
-      "snippet": "‘The Avengers’ new plan to upgrade Bitcoin to post quantum and post-AI is technically achievable… but gaining consensus for a soft fork in time will be challenging."
+      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
+      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-11T10:01:56Z",
+      "snippet": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
     },
     {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "url": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-09T11:05:16Z",
-      "snippet": "Bitcoin’s realized price began falling in early November, a month before BTC plunged to its lowest level in nearly three years."
+      "publishedAt": "2026-12-11T07:58:36Z",
+      "snippet": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects."
     },
     {
-      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-09T08:20:00Z",
-      "snippet": "US spot Bitcoin ETFs returned to inflows for two consecutive days, with Fidelity attracting roughly $639 million as Bitcoin recovered from a weekend low."
+      "title": "Coinbase Aims to Make All Its Stored Bitcoin Quantum-Resistant by January",
+      "url": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-10T19:46:03Z",
+      "snippet": "The exchange is moving customers’ funds to single-use wallets, targeting January 19 for Bitcoin and the end of February for 85% of its assets, ahead of wider blockchain security upgrades."
     },
     {
-      "title": "Bitcoin consolidates near $47K as traders await Fed’s tone on rates",
-      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-08T17:01:59Z",
-      "snippet": "Thin crypto liquidity could amplify volatility as traders await the Fed’s rate decision and guidance, Talos warned."
+      "title": "The Bitcoin Senator's Final Crypto Bill Takes On the Quantum Fork Threat",
+      "url": "https://decrypt.co/384971/bitcoin-senator-final-crypto-bill-quantum-fork-threat",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-10T18:36:04Z",
+      "snippet": "The retiring \"Bitcoin Senator\" Cynthia Lummis wants to stop a single asset manager from deciding which coins ETF holders keep if a quantum-driven fork splits Bitcoin—but she's nearly out of time to pass it."
     }
   ]
 }
