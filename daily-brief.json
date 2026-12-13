@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-12T15:31:51Z",
-    "date": "2026-12-12",
+    "updatedAt": "2026-12-13T05:30:55Z",
+    "date": "2026-12-13",
     "aiGenerated": true,
-    "model": "gemini-3.7-flash",
+    "model": "gemini-3.8-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,116 +12,116 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 48187.2,
-    "change24hPct": 4.34,
-    "high24h": 48293.0,
-    "low24h": 46168.7
+    "price": 48416.9,
+    "change24hPct": 1.78,
+    "high24h": 48723.0,
+    "low24h": 47364.6
   },
   "sentiment": "CAUTIOUS",
-  "sentimentScore": 48,
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Reclaims $48K in Tech-Led Rebound Amid Lingering Quantum and Fed Concerns",
-      "executiveSummary": "Bitcoin rebounded +4.34% over the last 24 hours to trade above $48,100, tracking a relief bounce in US equities and falling oil prices. However, broader institutional sentiment remains guarded against a backdrop of sticky inflation, prospective Federal Reserve rate pressure, and growing market scrutiny over cryptographic security. Cryptographic risks have moved to center stage as the industry races toward post-quantum upgrades while addressing wallet vulnerabilities.",
-      "macroWatch": "Track dollar index strength and equity momentum as Bitcoin tests overhead resistance near $48,300 against hawkish macro expectations.",
+      "headline": "Bitcoin Consolidates Near $48.4K Amid Quantum Security Concerns and Sticky Inflation",
+      "executiveSummary": "Bitcoin traded higher at $48,416 (+1.78%) over the past 24 hours, stabilizing after earlier dips below $46K-$47K driven by sticky US inflation prints and persistent Fed rate hike expectations. The market narrative is increasingly dominated by post-quantum security readiness—highlighted by moves from Coinbase and legislative scrutiny—alongside technical vulnerabilities, including a patched Ledger Taproot flaw affecting older apps.",
+      "macroWatch": "Monitor broader risk asset correlations as market participants digest US inflation data, dollar strength, and tech sector developments tied to AI infrastructure financing.",
       "keyTakeaways": [
         {
-          "title": "Coinbase Prepares Full Migration to Quantum-Resistant Wallets",
-          "detail": "Coinbase plans to transition all stored customer Bitcoin to single-use quantum-resistant wallets by January 19, addressing growing security concerns across institutional holders.",
+          "title": "Fed Outlook and Inflation Data Cap Crypto Upside",
+          "detail": "Sticky US inflation data has reinforced expectations that the Federal Reserve may maintain tighter monetary policy longer, putting pressure on risk assets and crypto valuations.",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+        },
+        {
+          "title": "Crypto Industry Accelerates Post-Quantum Readiness",
+          "detail": "Coinbase announced plans to migrate user funds to quantum-resistant single-use addresses by early next year as quantum security concerns gain traction across the industry.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
         },
         {
-          "title": "Ledger Confirms Taproot Key Exposure Vulnerability",
-          "detail": "Ledger acknowledged a flaw in older Bitcoin app versions exposing keys on heavily used Taproot addresses, with Galaxy estimating exposure at roughly 1,211 BTC.",
+          "title": "Ledger Taproot Vulnerability Flags Security Risk",
+          "detail": "Ledger confirmed a Taproot vulnerability in older versions of its Bitcoin application, prompting warnings for users to update or migrate funds, with Galaxy estimating 1,211 BTC in exposure.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "title": "Macro Headwinds Persist as Fed Rate Expectations Cloud Risk Assets",
-          "detail": "Sticky US inflation figures and renewed dollar strength have spurred expectations of extended monetary tightening, keeping risk asset valuations under macro pressure.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
-        },
-        {
-          "title": "Scaramucci Highlights Downside Risk Toward Low-$30K Range",
-          "detail": "SkyBridge founder Anthony Scaramucci warned that Bitcoin could drop toward the low-$30,000s as the network navigates emerging post-quantum and AI challenges.",
-          "impact": "BEARISH",
+          "title": "Equities Rebound and Oil Decline Offer Short-Term Relief",
+          "detail": "A pullback in crude oil prices alongside a bounce in tech equities provided relief to Bitcoin, allowing it to recover from intraday lows above $48K.",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Bitcoin, Kuantum ve Fed Endişelerine Rağmen Teknoloji Desteğiyle 48 Bin Doları Geri Kazandı",
-      "executiveSummary": "Bitcoin, son 24 saatte %4,34 değer kazanarak düşen petrol fiyatları ve ABD hisse senetlerindeki toparlanmanın desteğiyle 48.100 doların üzerine çıktı. Ancak yapışkan enflasyon, Fed'in faiz artırımı beklentileri ve kriptografik güvenlik endişeleri kurumsal duyarlılığı temkinli tutmaya devam ediyor. Kuantum sonrası yükseltme gereksinimleri ve cüzdan açıkları piyasanın ana gündem maddeleri arasında yer alıyor.",
-      "macroWatch": "BTC 48.300 dolar direncini test ederken dolar endeksindeki gücü ve küresel hisse senedi risk iştahını izleyin.",
+      "headline": "Bitcoin Kuantum Endişeleri ve Enflasyon Baskısı Arasında 48.400 Dolar Seviyesinde Dengeleniyor",
+      "executiveSummary": "Bitcoin, yapışkan ABD enflasyonu ve Fed faiz artışı beklentileriyle 46.000-47.000 dolar bandına geriledikten sonra son 24 saatte %1,78 yükselerek 48.416 dolara toparlandı. Piyasa gündemi, Coinbase'in kuantum güvenliği adımları ve Ledger'ın eski Taproot açığı gibi teknik ve güvenlik odaklı gelişmelerle şekilleniyor.",
+      "macroWatch": "ABD enflasyon verileri, dolar endeksinin seyri ve yapay zeka altyapı finansmanı endişelerinin küresel risk iştahı üzerindeki etkisi izlenmeli.",
       "keyTakeaways": [
         {
-          "title": "Coinbase, Kuantum Dirençli Cüzdanlara Geçişi Hızlandırıyor",
-          "detail": "Coinbase, kurumsal güvenlik endişelerini gidermek amacıyla depolanan tüm müşteri Bitcoin'lerini 19 Ocak'a kadar tek kullanımlık kuantum korumalı adreslere taşımayı hedefliyor.",
+          "title": "Fed Beklentileri ve Enflasyon Kripto Üzerinde Baskı Yaratıyor",
+          "detail": "Yüksek gelen ABD enflasyon verileri, Fed'in sıkı para politikasını sürdüreceği beklentisini güçlendirerek riskli varlıklar ve Bitcoin üzerinde satış baskısı oluşturdu.",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+        },
+        {
+          "title": "Kripto Sektöründe Kuantum Sonrası Güvenlik Yarışı Hızlandı",
+          "detail": "Coinbase, kuantum güvenliği tehditlerine karşı müşteri varlıklarını Ocak ayına kadar tek kullanımlık adreslere taşıyacağını duyurdu.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
         },
         {
-          "title": "Ledger, Taproot Açığını Doğruladı ve Kullanıcıları Uyardı",
-          "detail": "Ledger, eski Bitcoin uygulamalarındaki Taproot adreslerini etkileyen bir açığı kabul ederken, Galaxy bu açıktan etkilenen miktarın yaklaşık 1.211 BTC olduğunu belirtti.",
+          "title": "Ledger'ın Taproot Açığı Güvenlik Endişelerini Artırdı",
+          "detail": "Ledger, eski Bitcoin uygulamasındaki Taproot açığını doğruladı; Galaxy verilerine göre yaklaşık 1.211 BTC'lik maruziyet söz konusu.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "title": "Fed Faiz Beklentileri ve Güçlü Dolar Baskısı Sürüyor",
-          "detail": "Kalıcı ABD enflasyonu ve güçlenen dolar, sıkı para politikasının devam edeceği beklentilerini körükleyerek risk varlıkları üzerinde makro baskı oluşturuyor.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
-        },
-        {
-          "title": "Scaramucci, 30 Bin Dolar Seviyelerine Düşüş Riski Konusunda Uyardı",
-          "detail": "SkyBridge kurucusu Anthony Scaramucci, Bitcoin ağının kuantum ve yapay zeka kaynaklı yapısal dönüşümler esnasında 30.000 doların alt bantlarına gerileyebileceğini belirtti.",
-          "impact": "BEARISH",
+          "title": "Hisse Senetlerindeki Toparlanma ve Petrolün Düşüşü Nefes Aldırdı",
+          "detail": "Ham petrol fiyatlarındaki düşüş ve teknoloji hisselerindeki toparlanma, Bitcoin'in yeniden 48.000 dolar üzerine çıkmasını destekledi.",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "比特币随科技股反弹重回4.8万美元，但量子与美联储紧缩忧虑犹存",
-      "executiveSummary": "随着原油价格下跌及美股反弹，比特币24小时内上涨4.34%重回48,100美元上方。然而，在顽固通胀预期、美联储潜在加息压力及密码学安全审视的背景下，机构情绪依然偏向谨慎。抗量子升级需求与硬件漏洞问题正成为行业关注的核心焦点。",
-      "macroWatch": "在鹰派宏观预期笼罩下，需重点监测比特币测试48,300美元阻力位时的美元指数走势与美股风险偏好。",
+      "headline": "比特币在抗量子安全担忧与通胀压力下于4.84万美元附近整固",
+      "executiveSummary": "在经历因美国顽固通胀和美联储加息预期引发的下挫后，比特币24小时内上涨1.78%，回升至48,416美元。除宏观压力外，Coinbase的后量子防御举措以及Ledger旧版Taproot漏洞等加密底层安全事件成为当前市场核心焦点。",
+      "macroWatch": "未来24小时需密切关注美国宏观通胀走势、美元走强压力及AI基建融资担忧对科技股与风险资产的传导。",
       "keyTakeaways": [
         {
-          "title": "Coinbase计划在1月前全面实现托管比特币抗量子化",
-          "detail": "Coinbase正加速将其托管的客户比特币迁移至单次使用钱包，计划于1月19日前完成以抵御潜在的量子计算威胁。",
+          "title": "美联储预期与通胀数据压制加密市场上行",
+          "detail": "美国顽固的通胀数据强化了美联储可能继续维持鹰派政策的预期，令加密资产等风险品种承压走低。",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
+        },
+        {
+          "title": "加密行业加速布局抗量子技术储备",
+          "detail": "Coinbase宣布计划在1月中旬前将存储的比特币迁移至抗量子单次地址，推动行业应对未来量子计算风险。",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
         },
         {
-          "title": "Ledger确认旧版Taproot漏洞，涉及约1,211枚BTC",
-          "detail": "Ledger确认其旧版比特币应用存在私钥暴露风险，受影响的高频Taproot地址敞口经Galaxy估计约为1,211枚比特币。",
+          "title": "Ledger证实Taproot漏洞引发资产转移关注",
+          "detail": "Ledger确认其旧版比特币应用中存在Taproot地址私钥暴露漏洞，Galaxy预估受影响风险敞口约为1,211枚BTC。",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
         },
         {
-          "title": "美联储加息预期与强势美元持续压制风险资产",
-          "detail": "美国通胀数据黏性推动美元走强，并强化了市场对货币政策长期紧缩的预期，对比特币估值构成持续压制。",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
-        },
-        {
-          "title": "Scaramucci警告比特币可能回调至3万美元初段",
-          "detail": "天桥资本创始人Anthony Scaramucci表示，随着网络应对抗量子与人工智能时代的挑战，比特币价格可能回落至30,000美元出头区间。",
-          "impact": "BEARISH",
+          "title": "科技股反弹与油价回落助力短线企稳",
+          "detail": "原油价格下行伴随美股科技板块企稳，带动比特币脱离此前跌势，回升至4.8万美元上方。",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
