@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-13T05:30:55Z",
+    "updatedAt": "2026-12-13T15:32:28Z",
     "date": "2026-12-13",
-    "aiGenerated": true,
-    "model": "gemini-3.8-flash",
+    "aiGenerated": false,
+    "model": "rss-curated",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,128 +12,121 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 48416.9,
-    "change24hPct": 1.78,
+    "price": 47852.9,
+    "change24hPct": -0.69,
     "high24h": 48723.0,
-    "low24h": 47364.6
+    "low24h": 47380.0
   },
-  "sentiment": "CAUTIOUS",
-  "sentimentScore": 42,
+  "sentiment": "NEUTRAL",
+  "sentimentScore": 52,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Consolidates Near $48.4K Amid Quantum Security Concerns and Sticky Inflation",
-      "executiveSummary": "Bitcoin traded higher at $48,416 (+1.78%) over the past 24 hours, stabilizing after earlier dips below $46K-$47K driven by sticky US inflation prints and persistent Fed rate hike expectations. The market narrative is increasingly dominated by post-quantum security readiness—highlighted by moves from Coinbase and legislative scrutiny—alongside technical vulnerabilities, including a patched Ledger Taproot flaw affecting older apps.",
-      "macroWatch": "Monitor broader risk asset correlations as market participants digest US inflation data, dollar strength, and tech sector developments tied to AI infrastructure financing.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $47,852.9 (-0.69%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph. BTC/USDT currently trades near $47,852.9 (-0.69% over 24h) within a $47,380.0–$48,723.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Fed Outlook and Inflation Data Cap Crypto Upside",
-          "detail": "Sticky US inflation data has reinforced expectations that the Federal Reserve may maintain tighter monetary policy longer, putting pressure on risk assets and crypto valuations.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
-        },
-        {
-          "title": "Crypto Industry Accelerates Post-Quantum Readiness",
-          "detail": "Coinbase announced plans to migrate user funds to quantum-resistant single-use addresses by early next year as quantum security concerns gain traction across the industry.",
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "detail": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Ledger Taproot Vulnerability Flags Security Risk",
-          "detail": "Ledger confirmed a Taproot vulnerability in older versions of its Bitcoin application, prompting warnings for users to update or migrate funds, with Galaxy estimating 1,211 BTC in exposure.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
-        },
-        {
-          "title": "Equities Rebound and Oil Decline Offer Short-Term Relief",
-          "detail": "A pullback in crude oil prices alongside a bounce in tech equities provided relief to Bitcoin, allowing it to recover from intraday lows above $48K.",
-          "impact": "BULLISH",
+          "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+          "detail": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+          "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+          "detail": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+          "detail": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Bitcoin Kuantum Endişeleri ve Enflasyon Baskısı Arasında 48.400 Dolar Seviyesinde Dengeleniyor",
-      "executiveSummary": "Bitcoin, yapışkan ABD enflasyonu ve Fed faiz artışı beklentileriyle 46.000-47.000 dolar bandına geriledikten sonra son 24 saatte %1,78 yükselerek 48.416 dolara toparlandı. Piyasa gündemi, Coinbase'in kuantum güvenliği adımları ve Ledger'ın eski Taproot açığı gibi teknik ve güvenlik odaklı gelişmelerle şekilleniyor.",
-      "macroWatch": "ABD enflasyon verileri, dolar endeksinin seyri ve yapay zeka altyapı finansmanı endişelerinin küresel risk iştahı üzerindeki etkisi izlenmeli.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,852.9 (-0.69%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -0.69% değişimle $47,852.9 ($47,380.0–$48,723.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Fed Beklentileri ve Enflasyon Kripto Üzerinde Baskı Yaratıyor",
-          "detail": "Yüksek gelen ABD enflasyon verileri, Fed'in sıkı para politikasını sürdüreceği beklentisini güçlendirerek riskli varlıklar ve Bitcoin üzerinde satış baskısı oluşturdu.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
-        },
-        {
-          "title": "Kripto Sektöründe Kuantum Sonrası Güvenlik Yarışı Hızlandı",
-          "detail": "Coinbase, kuantum güvenliği tehditlerine karşı müşteri varlıklarını Ocak ayına kadar tek kullanımlık adreslere taşıyacağını duyurdu.",
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "detail": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Ledger'ın Taproot Açığı Güvenlik Endişelerini Artırdı",
-          "detail": "Ledger, eski Bitcoin uygulamasındaki Taproot açığını doğruladı; Galaxy verilerine göre yaklaşık 1.211 BTC'lik maruziyet söz konusu.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
-        },
-        {
-          "title": "Hisse Senetlerindeki Toparlanma ve Petrolün Düşüşü Nefes Aldırdı",
-          "detail": "Ham petrol fiyatlarındaki düşüş ve teknoloji hisselerindeki toparlanma, Bitcoin'in yeniden 48.000 dolar üzerine çıkmasını destekledi.",
-          "impact": "BULLISH",
+          "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+          "detail": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+          "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+          "detail": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+          "detail": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "比特币在抗量子安全担忧与通胀压力下于4.84万美元附近整固",
-      "executiveSummary": "在经历因美国顽固通胀和美联储加息预期引发的下挫后，比特币24小时内上涨1.78%，回升至48,416美元。除宏观压力外，Coinbase的后量子防御举措以及Ledger旧版Taproot漏洞等加密底层安全事件成为当前市场核心焦点。",
-      "macroWatch": "未来24小时需密切关注美国宏观通胀走势、美元走强压力及AI基建融资担忧对科技股与风险资产的传导。",
+      "headline": "每日比特币与宏观快讯 · BTC $47,852.9 (-0.69%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,852.9（24 小时 -0.69%，区间 $47,380.0–$48,723.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "美联储预期与通胀数据压制加密市场上行",
-          "detail": "美国顽固的通胀数据强化了美联储可能继续维持鹰派政策的预期，令加密资产等风险品种承压走低。",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384952/bitcoin-price-below-48000-sticky-us-inflation"
-        },
-        {
-          "title": "加密行业加速布局抗量子技术储备",
-          "detail": "Coinbase宣布计划在1月中旬前将存储的比特币迁移至抗量子单次地址，推动行业应对未来量子计算风险。",
+          "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+          "detail": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384980/coinbase-stored-bitcoin-quantum-resistant-january"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Ledger证实Taproot漏洞引发资产转移关注",
-          "detail": "Ledger确认其旧版比特币应用中存在Taproot地址私钥暴露漏洞，Galaxy预估受影响风险敞口约为1,211枚BTC。",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
-        },
-        {
-          "title": "科技股反弹与油价回落助力短线企稳",
-          "detail": "原油价格下行伴随美股科技板块企稳，带动比特币脱离此前跌势，回升至4.8万美元上方。",
-          "impact": "BULLISH",
+          "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+          "detail": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August.",
+          "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+          "detail": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+          "detail": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
-    {
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-12T15:01:03Z",
-      "snippet": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first."
-    },
     {
       "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
       "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -149,20 +142,6 @@
       "snippet": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August."
     },
     {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-11T15:03:37Z",
-      "snippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-11T13:33:44Z",
-      "snippet": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
-    },
-    {
       "title": "Ledger says Bitcoin Taproot flaw was patched in November",
       "url": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
@@ -170,18 +149,39 @@
       "snippet": "Ledger faces questions over its November security update after publicly acknowledging a Bitcoin Taproot vulnerability following reports of stolen funds."
     },
     {
-      "title": "Baltimore Sues Two Bitcoin ATM Firms as Crypto Kiosk Crackdown Spreads",
-      "url": "https://decrypt.co/384997/baltimore-sues-two-bitcoin-atm-firms-as-crypto-kiosk-crackdown-spreads",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-11T11:35:15Z",
-      "snippet": "Baltimore says Bitstop and Express BTM failed to stop scams at their kiosks, as cities and states move to curb or ban crypto ATMs."
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "url": "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-11T07:58:36Z",
+      "snippet": "Bitcoin slipped below $47,000 as South Korean chipmakers led regional stock losses amid growing concerns over funding for AI infrastructure projects."
     },
     {
-      "title": "Ledger Confirms Taproot Flaw in Older Bitcoin App, Urges Users to Move Funds Today",
-      "url": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-11T10:01:56Z",
-      "snippet": "Older versions of Ledger's Bitcoin app may expose keys of heavily used Taproot addresses, with Galaxy putting exposure at 1,211 BTC."
+      "title": "Bitcoin sinks to $47K as US inflation data, Fed outlook weigh on markets",
+      "url": "https://cointelegraph.com/markets/bitcoin-sinks-47k-us-inflation-data-fed-outlook-markets?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-10T16:45:07Z",
+      "snippet": "Bitcoin erased its pre-Fed rally to $51,000 as mounting macroeconomic concerns fueled a broader sell-off across risk assets."
+    },
+    {
+      "title": "Bitcoin loses $50K as ‘all hawkish’ Fed meeting weighs on stock futures",
+      "url": "https://cointelegraph.com/markets/bitcoin-loses-50k-all-hawkish-fed-meeting-stock-futures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-10T11:34:16Z",
+      "snippet": "Bitcoin faced renewed selling pressure near its realized price and risks a record streak of 10 consecutive weekly losses if it closes below $46,400."
+    },
+    {
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-09T16:27:50Z",
+      "snippet": "Bitcoin rebounded $10,000 from its weekend low as buyers aimed to reclaim the $51,570 realized price."
+    },
+    {
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "url": "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-09T14:16:46Z",
+      "snippet": "The proposed method could recover Bitcoin private keys in 21 seconds using a fleet of quantum computers with capabilities beyond existing hardware."
     }
   ]
 }
