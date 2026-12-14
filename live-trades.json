@@ -1,11 +1,11 @@
 {
   "meta": {
-    "syncedAt": "2026-12-14T02:35:15Z",
+    "syncedAt": "2026-12-14T05:05:15Z",
     "launchDateIso": "2026-02-14",
     "liveStartDate": "2026-12-04",
     "backtestTradesCount": 84,
     "liveTradesCount": 0,
-    "openTradesCount": 0,
+    "openTradesCount": 1,
     "leadTraderUrl": "https://www.binance.com/en/copy-trading",
     "sharpeRatio": 3.37
   },
