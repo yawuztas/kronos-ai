@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-14T05:30:33Z",
+    "updatedAt": "2026-12-14T15:34:07Z",
     "date": "2026-12-14",
-    "aiGenerated": true,
-    "model": "gemini-3.8-flash",
+    "aiGenerated": false,
+    "model": "rss-curated",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,176 +12,176 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 47300.1,
-    "change24hPct": -2.28,
-    "high24h": 48673.5,
-    "low24h": 47101.0
+    "price": 47158.7,
+    "change24hPct": -1.44,
+    "high24h": 48166.2,
+    "low24h": 46560.5
   },
   "sentiment": "CAUTIOUS",
-  "sentimentScore": 38,
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "BTC Slips to $47.3K as Quantum Migration and Macro Headwinds Pressure Sentiment",
-      "executiveSummary": "Bitcoin retreated 2.28% to $47,300 as heightened awareness around quantum vulnerabilities triggered massive wallet reshuffling, with $30B moving from legacy addresses. Simultaneously, macroeconomic headwinds from US dollar strength and AI infrastructure financing concerns continue to constrain upward momentum following a brief relief bounce. Custody and protocol security remain focal points following disclosures regarding hardware wallet Taproot vulnerabilities.",
-      "macroWatch": "Monitor US Dollar strength and Asian market sentiment for further contagion from AI capital expenditure concerns.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $47,158.7 (-1.44%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $47,158.7 (-1.44% over 24h) within a $46,560.5–$48,166.2 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "$30B Migrates from Quantum-Vulnerable Addresses",
-          "detail": "Holders moved over $30 billion out of legacy vulnerable Bitcoin addresses in seven days, including nearly $1 billion from wallets dormant for over a decade.",
+          "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+          "detail": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Ledger Taproot Vulnerability Disclosed",
-          "detail": "Ledger confirmed an address reuse flaw in older Bitcoin app versions affecting Taproot keys, with analytics placing potential exposure at 1,211 BTC.",
-          "impact": "BEARISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+          "sourceUrl": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
         },
         {
-          "title": "Dollar Strength and Rate Expectations Weigh on Crypto",
-          "detail": "Macro headwinds driven by a firmer greenback alongside quantum security fears have deepened selling pressure across the digital asset complex.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
-        },
-        {
-          "title": "Nine-Week Losing Streak Briefly Snapped",
-          "detail": "Bitcoin halted nine consecutive weeks of negative returns with a modest 3% weekly gain, though traders note historical 2022 analogs brought extended drawdowns.",
+          "title": "Morning Minute: Washington Turns AI on the Hackers",
+          "detail": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
+        },
+        {
+          "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+          "detail": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware"
+        },
+        {
+          "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+          "detail": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak"
         }
       ]
     },
     "tr": {
-      "headline": "Kuantum Göçü ve Makro Baskılar Arasında BTC 47.300 Dolara Geriledi",
-      "executiveSummary": "Bitcoin, kuantum kırılganlığı taşıyan adreslerden 30 milyar dolarlık fonun taşınması ve güvenlik endişelerinin artmasıyla %2,28 gerileyerek 47.300 dolara indi. ABD dolarındaki güçlenme ve yapay zeka altyapı finansmanı endişeleri, son dönemdeki kısa süreli toparlanmanın ardından yukarı yönlü hareketi kısıtlıyor. Donanım cüzdanlarındaki Taproot güvenlik açığı açıklamaları ise kurumsal saklama tarafında ihtiyatı artırıyor.",
-      "macroWatch": "Yapay zeka finansman baskıları ve ABD dolar endeksinin Asya hisse senetleri üzerindeki etkilerini izleyin.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,158.7 (-1.44%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -1.44% değişimle $47,158.7 ($46,560.5–$48,166.2 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Kuantum Riski Taşıyan Adreslerden 30 Milyar Dolarlık Göç",
-          "detail": "Yatırımcılar bir hafta içinde kuantum tehdidine açık adreslerden 30 milyar dolar taşıdı; bunun 1 milyar doları 10 yıldan uzun süredir hareketsiz olan cüzdanlardan geldi.",
+          "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+          "detail": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Ledger Taproot Güvenlik Açığı Teyit Edildi",
-          "detail": "Ledger, eski Bitcoin uygulamalarında Taproot anahtarlarını açığa çıkarabilecek bir hatayı doğruladı; risk altındaki miktar 1.211 BTC olarak açıklandı.",
-          "impact": "BEARISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+          "sourceUrl": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
         },
         {
-          "title": "Güçlü Dolar ve Faiz Baskısı Kriptoyu Zorluyor",
-          "detail": "Güçlenen ABD doları ve kuantum belirsizlikleri, kripto piyasası üzerindeki satış baskısını artıran temel makro etkenler olmaya devam ediyor.",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
-        },
-        {
-          "title": "9 Haftalık Düşüş Serisi Kırıldı",
-          "detail": "Bitcoin yaklaşık %3'lük artışla dokuz haftalık kayıp serisini sonlandırdı, ancak geçmişteki 2022 döngüsü ek düşüş riskine işaret ediyor.",
+          "title": "Morning Minute: Washington Turns AI on the Hackers",
+          "detail": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
+        },
+        {
+          "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+          "detail": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware"
+        },
+        {
+          "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+          "detail": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak"
         }
       ]
     },
     "zh": {
-      "headline": "量子迁移潮与宏观逆风共振 比特币回调至47,300美元",
-      "executiveSummary": "比特币24小时下跌2.28%至47,300美元，因抗量子安全忧虑引发链上大规模转账，单周内有300亿美元资产迁出易受攻击地址。美元走强与AI基础设施融资担忧令宏观情绪承压，限制了此前技术性反弹的空间。硬件钱包Taproot漏洞披露进一步加剧了机构托管层面的谨慎情绪。",
-      "macroWatch": "密切关注美元指数走势以及AI融资忧虑对亚洲股市风险偏好的持续传导。",
+      "headline": "每日比特币与宏观快讯 · BTC $47,158.7 (-1.44%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,158.7（24 小时 -1.44%，区间 $46,560.5–$48,166.2）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "300亿美元比特币迁出易受量子攻击地址",
-          "detail": "持有者在一周内从旧版易受攻击地址转移了超300亿美元比特币，其中包括休眠逾十年的近10亿美元资产。",
+          "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+          "detail": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Ledger确认旧版Taproot安全缺陷",
-          "detail": "Ledger承认其旧版比特币应用存在暴露Taproot私钥的风险，Galaxy研报显示约有1,211枚BTC面临潜在暴露。",
-          "impact": "BEARISH",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/384994/ledger-users-urged-to-move-taproot-bitcoin-after-researcher-flags-key-exposure-flaw"
+          "sourceUrl": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings"
         },
         {
-          "title": "美元走强与加息预期压制加密市场",
-          "detail": "在美元接近阻力位与量子安全担忧交织的背景下，宏观逆风进一步加剧了加密市场的卖压。",
-          "impact": "BEARISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto"
-        },
-        {
-          "title": "比特币终结九周连跌态势",
-          "detail": "比特币此前录得近3%的周度涨幅并打破九周连跌，但历史经验显示2022年类似形态后曾出现深度回调。",
+          "title": "Morning Minute: Washington Turns AI on the Hackers",
+          "detail": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers"
+        },
+        {
+          "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+          "detail": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware"
+        },
+        {
+          "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+          "detail": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak"
         }
       ]
     }
   },
   "headlines": [
     {
+      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
+      "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-14T13:28:36Z",
+      "snippet": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion."
+    },
+    {
+      "title": "Morning Minute: Washington Turns AI on the Hackers",
+      "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-14T13:03:28Z",
+      "snippet": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks."
+    },
+    {
+      "title": "Fake GTA 6 PC Ports Are Spreading Crypto-Stealing Malware",
+      "url": "https://decrypt.co/385044/fake-gta-6-pc-ports-are-spreading-crypto-stealing-malware",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-14T12:20:45Z",
+      "snippet": "Cybersecurity firm Huntress found three separate malware campaigns using GitHub repos that offered unofficial PC versions of GTA 6."
+    },
+    {
+      "title": "Bitcoin Back Under $47K as ETFs Snap Six-Week Losing Streak",
+      "url": "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-14T11:28:37Z",
+      "snippet": "Bitcoin ETFs drew $571 million last week to end six weeks of outflows, though the buying faded as Bitcoin slipped back under $47,000."
+    },
+    {
+      "title": "Vitalik Buterin: Crypto Lets You 'Choose Your Own Reversibility'",
+      "url": "https://decrypt.co/385038/vitalik-buterin-crypto-lets-you-choose-your-own-reversibility",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-14T11:08:52Z",
+      "snippet": "Ethereum's co-founder said banks' power to reverse payments protects users less than people think, and crypto can offer clearer guarantees."
+    },
+    {
+      "title": "Worst December in 13 years? Three things to know in Bitcoin this week",
+      "url": "https://cointelegraph.com/markets/worst-december-13-years-three-things-know-bitcoin-this-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-14T08:13:59Z",
+      "snippet": "Bitcoin enters the final full trading week before Christmas with December losses exceeding 20% and three major central banks expected to raise rates."
+    },
+    {
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "url": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-14T07:36:02Z",
+      "snippet": "US spot Bitcoin ETFs ended a six-week outflow streak, though investors resumed withdrawals following the Federal Reserve’s interest rate hike."
+    },
+    {
       "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
       "url": "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
       "publishedAt": "2026-12-14T02:25:13Z",
       "snippet": "Nearly $1 billion of the Bitcoin moved came from addresses that had been dormant for more than a decade, according to Chainalysis."
-    },
-    {
-      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
-      "url": "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-14T00:02:43Z",
-      "snippet": "The only other time Bitcoin recorded nine consecutive weeks of losses was in 2022, when it went on to shed another 40% in less than two weeks."
-    },
-    {
-      "title": "What Are Hash-Based Signatures? Crypto's Back-to-Basics Quantum Fix",
-      "url": "https://decrypt.co/resources/what-are-hash-based-signatures-cryptos-back-to-basics-quantum-fix",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-13T15:01:03Z",
-      "snippet": "Hash-based signatures rely only on hash functions to resist quantum attacks. Zcash, Ethereum and Bitcoin developers all want to use them."
-    },
-    {
-      "title": "How AI Is Hunting Bugs in Crypto Code and Cryptography",
-      "url": "https://decrypt.co/resources/how-ai-is-hunting-bugs-in-crypto-code-and-cryptography",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-12T15:01:03Z",
-      "snippet": "AI models are finding bugs in crypto code and cryptography, a boon for auditors that could also help attackers find weaknesses first."
-    },
-    {
-      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
-      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-12T09:13:00Z",
-      "snippet": "As Bitcoin faces a crisis, a post-quantum and post-AI upgrade is being explored."
-    },
-    {
-      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
-      "url": "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-11T17:43:44Z",
-      "snippet": "Bitcoin followed US stocks in recovering from early losses as oil prices fell to lowest level since early August."
-    },
-    {
-      "title": "Bitcoin Slides Under $46K as Dollar Strength and Fed Rate Hikes Weigh on Crypto",
-      "url": "https://decrypt.co/385009/bitcoin-slides-under-46k-as-dollar-strength-and-fed-rate-hikes-weigh-on-crypto",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-11T15:03:37Z",
-      "snippet": "Bitcoin fell further Friday as the dollar neared resistance, with CoinShares saying quantum fears may have deepened the crypto selloff."
-    },
-    {
-      "title": "Morning Minute: Crypto’s Race to Post-Quantum Accelerates",
-      "url": "https://decrypt.co/385003/morning-minute-cryptos-race-to-post-quantum-accelerates",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-11T13:33:44Z",
-      "snippet": "Coinbase shared new details on its post-quantum plans, and Ethereum devs are sacrificing roadmap features to push post-quantum faster."
     }
   ]
 }
