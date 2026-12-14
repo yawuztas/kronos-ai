@@ -1,11 +1,11 @@
 {
   "meta": {
-    "syncedAt": "2026-12-14T14:27:15Z",
+    "syncedAt": "2026-12-14T15:03:36Z",
     "launchDateIso": "2026-02-14",
     "liveStartDate": "2026-12-04",
     "backtestTradesCount": 84,
-    "liveTradesCount": 0,
-    "openTradesCount": 1,
+    "liveTradesCount": 1,
+    "openTradesCount": 0,
     "leadTraderUrl": "https://www.binance.com/en/copy-trading",
     "sharpeRatio": 3.37
   },
@@ -1101,6 +1101,19 @@
       "bal": 3957.42,
       "roi": 295.74,
       "source": "backtest"
+    },
+    {
+      "n": 85,
+      "date": "2026-12-14",
+      "pair": "XRP/USDT",
+      "dir": "SHORT",
+      "tag": "AI GRID",
+      "lev": 6.0,
+      "pnlPct": 9.81,
+      "pnlUsd": 12.75,
+      "bal": 3970.17,
+      "roi": 297.02,
+      "source": "live"
     }
   ]
 }
