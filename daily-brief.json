@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-15T05:32:09Z",
+    "updatedAt": "2026-12-15T15:31:16Z",
     "date": "2026-12-15",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,121 +12,163 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 44568.4,
-    "change24hPct": -5.78,
-    "high24h": 47648.9,
-    "low24h": 44400.0
+    "price": 44868.7,
+    "change24hPct": -4.83,
+    "high24h": 47248.4,
+    "low24h": 43656.6
   },
   "sentiment": "STRESS",
   "sentimentScore": 28,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $44,568.4 (-5.78%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $44,568.4 (-5.78% over 24h) within a $44,400.0–$47,648.9 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $44,868.7 (-4.83%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $44,868.7 (-4.83% over 24h) within a $43,656.6–$47,248.4 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-          "detail": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "detail": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
+          "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
         },
         {
-          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-          "detail": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels...",
+          "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+          "detail": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time"
+          "sourceUrl": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
         },
         {
-          "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-          "detail": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
+          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+          "detail": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach"
+          "sourceUrl": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
         },
         {
-          "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-          "detail": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
+          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+          "detail": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $44,568.4 (-5.78%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -5.78% değişimle $44,568.4 ($44,400.0–$47,648.9 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $44,868.7 (-4.83%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -4.83% değişimle $44,868.7 ($43,656.6–$47,248.4 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-          "detail": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "detail": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
+          "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
         },
         {
-          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-          "detail": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels...",
+          "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+          "detail": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time"
+          "sourceUrl": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
         },
         {
-          "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-          "detail": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
+          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+          "detail": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach"
+          "sourceUrl": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
         },
         {
-          "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-          "detail": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
+          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+          "detail": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $44,568.4 (-5.78%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $44,568.4（24 小时 -5.78%，区间 $44,400.0–$47,648.9）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $44,868.7 (-4.83%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $44,868.7（24 小时 -4.83%，区间 $43,656.6–$47,248.4）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-          "detail": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment.",
+          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+          "detail": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto"
+          "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
         },
         {
-          "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-          "detail": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels...",
+          "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+          "detail": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time"
+          "sourceUrl": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
         },
         {
-          "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-          "detail": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry.",
+          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+          "detail": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach"
+          "sourceUrl": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
         },
         {
-          "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-          "detail": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million.",
+          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+          "detail": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
           "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
+      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T14:01:02Z",
+      "snippet": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code."
+    },
+    {
+      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
+      "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T13:38:39Z",
+      "snippet": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?"
+    },
+    {
+      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
+      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T11:50:46Z",
+      "snippet": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
+    },
+    {
+      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
+      "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T11:11:07Z",
+      "snippet": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized."
+    },
+    {
+      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
+      "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T10:40:27Z",
+      "snippet": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush."
+    },
+    {
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-15T07:49:13Z",
+      "snippet": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level."
+    },
     {
       "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
       "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
@@ -140,48 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-14T20:36:02Z",
       "snippet": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels..."
-    },
-    {
-      "title": "Bitcoin Wallet Maker Trezor Says More Customer Data Has Been Exposed",
-      "url": "https://decrypt.co/385076/bitcoin-wallet-trezor-more-customer-data-exposed-breach",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-14T17:46:03Z",
-      "snippet": "The hardware wallet maker disclosed two more sets of leaked customer records, some dating back to 2021, as third-party security incidents continue to plague the crypto self-custody industry."
-    },
-    {
-      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
-      "url": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-14T17:27:42Z",
-      "snippet": "Bitcoin fell 1.4% on Monday after ending a nine-week losing streak, while US stocks moved higher and crypto liquidations topped $177 million."
-    },
-    {
-      "title": "Joe Lubin Says You'll Soon Be 'Talking to Your MetaMask' as AI Becomes Crypto's UI",
-      "url": "https://decrypt.co/385064/joe-lubin-says-youll-soon-be-talking-to-your-metamask-as-ai-becomes-cryptos-ui",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-14T17:21:18Z",
-      "snippet": "The MetaMask CEO told Decrypt that machine intelligence will make crypto usable for the next billion users, starting with its own wallet."
-    },
-    {
-      "title": "Bitcoin Whale Moves $186 Million After Six Years as Dormant Wallets Keep Waking Up",
-      "url": "https://decrypt.co/385053/bitcoin-whale-moves-186-million-six-years-dormant-wallets",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-14T16:23:12Z",
-      "snippet": "The transfer comes amid a surge in activity from long-dormant Bitcoin wallets, as concerns over advances in artificial intelligence and quantum computing prompt a broader reassessment of the cryptocurrency’s s..."
-    },
-    {
-      "title": "Strategy Buys $23.8M in Bitcoin, Adds Another 500 BTC to Holdings",
-      "url": "https://decrypt.co/385049/strategy-buys-23-8m-in-bitcoin-adds-another-500-btc-to-holdings",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-14T13:28:36Z",
-      "snippet": "It also spent $307 million buying back its STRC preferred stock, nearly 13 times as much, and raised its buyback program's cap to $5 billion."
-    },
-    {
-      "title": "Morning Minute: Washington Turns AI on the Hackers",
-      "url": "https://decrypt.co/385046/morning-minute-washington-turns-ai-on-the-hackers",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-14T13:03:28Z",
-      "snippet": "Meanwhile, Vitalik continues his “war mode” arc and Bitcoin closed its first green weekly candle in 10 weeks."
     }
   ]
 }
