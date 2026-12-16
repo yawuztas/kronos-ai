@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-15T15:31:16Z",
-    "date": "2026-12-15",
-    "aiGenerated": false,
-    "model": "rss-curated",
+    "updatedAt": "2026-12-16T05:31:28Z",
+    "date": "2026-12-16",
+    "aiGenerated": true,
+    "model": "gemini-3.6-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,176 +12,176 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 44868.7,
-    "change24hPct": -4.83,
-    "high24h": 47248.4,
+    "price": 44973.5,
+    "change24hPct": 0.94,
+    "high24h": 46168.9,
     "low24h": 43656.6
   },
-  "sentiment": "STRESS",
-  "sentimentScore": 28,
+  "sentiment": "CAUTIOUS",
+  "sentimentScore": 38,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $44,868.7 (-4.83%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $44,868.7 (-4.83% over 24h) within a $43,656.6–$47,248.4 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
-      "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
+      "headline": "Bitcoin Holds $44.9K Amid Persistent Inflation Pressures and Onchain Security Focus",
+      "executiveSummary": "Bitcoin is trading near $44,973 (+0.94% 24h) as hotter-than-expected US Producer Price Index data keeps Federal Reserve hawkishness in focus amid a 64% drawdown from all-time highs. Meanwhile, regulatory tailwinds emerge from the SEC's onchain ETF approval for WisdomTree, offsetting headwinds from record 2026 crypto exploit metrics and security upgrades.",
+      "macroWatch": "Traders are monitoring incoming Fed rate expectations following stubborn PPI figures alongside Nvidia's China chip shipment halts.",
       "keyTakeaways": [
         {
-          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-          "detail": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+          "title": "US PPI Inflation Dampens Rate Cut Hopes",
+          "detail": "US producer prices fell less than expected, renewing concerns over persistent inflation and keeping potential Fed monetary tightening in play.",
+          "impact": "BEARISH",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "SEC Clears WisdomTree Onchain ETF Shares",
+          "detail": "The SEC issued a first-of-its-kind no-action letter allowing WisdomTree to offer 1940 Act fund shares directly onchain, convertible one-for-one.",
+          "impact": "BULLISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
+        },
+        {
+          "title": "Record 15-Year-Old Bitcoin Supply Moves",
+          "detail": "Over 23,100 BTC dormant for 15 years migrated at record speed, driven by address migration to lower quantum and cryptographic attack risks.",
           "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Global Crypto Hack Losses Reach Record $9.6B",
+          "detail": "CertiK reported annual exploit losses rising to a historic high in 2026, driven by infrastructure compromises and key management vulnerabilities.",
+          "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
-        },
-        {
-          "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-          "detail": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
-        },
-        {
-          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-          "detail": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
-        },
-        {
-          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-          "detail": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $44,868.7 (-4.83%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -4.83% değişimle $44,868.7 ($43,656.6–$47,248.4 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
-      "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
+      "headline": "Bitcoin $44.9K Seviyesinde Tutunurken Enflasyon Baskıları ve Zincir Üstü Güvenlik Öne Çıkıyor",
+      "executiveSummary": "ABD Üretici Fiyat Endeksi'nin (ÜFE) beklenenden yüksek gelmesi Fed'in şahin tutumunu koruyacağı beklentisini artırırken Bitcoin $44.973 (+%0.94) seviyelerinde işlem görüyor. SEC'in WisdomTree için onayladığı zincir üstü ETF kararı piyasaya düzenleyici destek sağlarken, 2026'daki rekor siber saldırı kayıpları piyasa üzerindeki baskıyı sürdürüyor.",
+      "macroWatch": "Yatırımcılar, inatçı ÜFE verilerinin ardından Fed faiz beklentilerini ve Nvidia'nın Çin çip sevkiyatlarını durdurma kararını takip ediyor.",
       "keyTakeaways": [
         {
-          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-          "detail": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+          "title": "ABD ÜFE Verisi Faiz İndirimi Beklentilerini Zayıflattı",
+          "detail": "ABD üretici fiyatlarının beklenenden az düşmesi katı enflasyon endişelerini artırarak Fed'in olası sıkılaşma adımlarını gündemde tuttu.",
+          "impact": "BEARISH",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "SEC, WisdomTree Zincir Üstü ETF Hisselerine Onay Verdi",
+          "detail": "SEC, WisdomTree'nin fon hisselerini bire bir dönüştürülebilir şekilde doğrudan blokzincir üzerinde ihraç etmesine izin veren tarihi bir karar yayımladı.",
+          "impact": "BULLISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
+        },
+        {
+          "title": "15 Yıldır Uykuda Olan Bitcoin'lerde Rekor Hareketlilik",
+          "detail": "15 yıldır hareketsiz duran 23.100'den fazla BTC, olası kriptografik risklere karşı güvenli adreslere taşınarak rekor bir hızla transfer edildi.",
           "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Kripto Saldırı Kayıpları 2026'da 9,6 Milyar Dolarla Rekor Kırdı",
+          "detail": "CertiK raporuna göre, sistem altyapıları ve imzalama cihazlarını hedef alan saldırılar sonucu yıllık kripto kayıpları tüm zamanların en yüksek seviyesine ulaştı.",
+          "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
-        },
-        {
-          "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-          "detail": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
-        },
-        {
-          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-          "detail": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
-        },
-        {
-          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-          "detail": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $44,868.7 (-4.83%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $44,868.7（24 小时 -4.83%，区间 $43,656.6–$47,248.4）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
-      "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
+      "headline": "通胀压力与链上安全担忧交织 比特币坚守44.9K美元",
+      "executiveSummary": "由于高于预期的美国PPI数据维持了美联储的鹰派预期，比特币在从历史高点回撤64%后收于44,973美元附近（24小时微涨0.94%）。与此同时，美国SEC批准WisdomTree发行链上ETF股票带来监管利好，但2026年创纪录的加密安全损失仍构成压制。",
+      "macroWatch": "交易员正在关注通胀粘性背景下的美联储加息预期，以及英伟达暂停对华芯片出货的影响。",
       "keyTakeaways": [
         {
-          "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-          "detail": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code.",
+          "title": "美国PPI通胀居高不下 打压降息预期",
+          "detail": "美国生产者价格指数跌幅不及预期，重燃对持续通胀的担忧，使美联储维持紧缩货币政策的可能性上升。",
+          "impact": "BEARISH",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "SEC批准WisdomTree发行链上ETF代币化股票",
+          "detail": "SEC发布首例不采取行动信函，允许WisdomTree直接在链上发行与传统基金股票1:1兑换的代币化股票。",
+          "impact": "BULLISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
+        },
+        {
+          "title": "休眠15年的比特币巨额转移 创历史纪录",
+          "detail": "超过23,100枚休眠长达15年的比特币快速转移，主要系转移至抗量子化及更低密码学攻击风险的新地址。",
           "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "2026年加密黑客攻击损失达96亿美元 创历史新高",
+          "detail": "CertiK报告显示，因签名系统与基础设施遭攻击，2026年全球加密黑客攻击损失总额刷新历史纪录。",
+          "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
-        },
-        {
-          "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-          "detail": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin"
-        },
-        {
-          "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-          "detail": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms"
-        },
-        {
-          "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-          "detail": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims"
         }
       ]
     }
   },
   "headlines": [
     {
-      "title": "Crypto Hack Losses Hit Record $9.6B in 2026 as Binance Heist Dominates: CertiK",
-      "url": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T14:01:02Z",
-      "snippet": "Even excluding Binance, losses rose by a third, CertiK said, as attackers targeted the signing systems and devices surrounding the code."
-    },
-    {
-      "title": "Morning Minute: Will Clavicular Save Bitcoin?",
-      "url": "https://decrypt.co/385147/morning-minute-will-clavicular-save-bitcoin",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T13:38:39Z",
-      "snippet": "The 20-year-old looksmaxxing streamer just earned Nic Carter's endorsement for his Bitcoin knowledge. Is this how Gen Z gets into crypto?"
-    },
-    {
-      "title": "Vitalik Buterin Says Ethereum Should Move to 160-Bit Security as AI Threat Looms",
-      "url": "https://decrypt.co/385131/vitalik-buterin-says-ethereum-should-move-to-160-bit-security-as-ai-threat-looms",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T11:50:46Z",
-      "snippet": "Ethereum's co-founder said 128-bit security may not be future-proof as AI advances, and the network should eventually upgrade."
-    },
-    {
-      "title": "Cyprus Operation Breaks Up $52M Crypto Investment Scam With 2,600 Victims",
-      "url": "https://decrypt.co/385129/cyprus-operation-breaks-up-52m-crypto-investment-scam-with-2600-victims",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T11:11:07Z",
-      "snippet": "French prosecutors said the network used fake trading platforms and Polish shell companies, with luxury goods and bank accounts seized."
-    },
-    {
-      "title": "Bitcoin Dips to $44K as Strong Dollar and Central Bank Week Weigh on Crypto",
-      "url": "https://decrypt.co/385126/bitcoin-dips-to-44k-as-strong-dollar-and-central-bank-week-weigh-on-crypto",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T10:40:27Z",
-      "snippet": "Analysts say a hawkish Fed, a resurgent dollar and rate decisions in Europe and Japan are draining risk appetite, with dip-buyers in no rush."
-    },
-    {
-      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
-      "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-15T07:49:13Z",
-      "snippet": "Bitcoin extended losses as concerns over AI financing rattled global markets, with a market analyst identifying $40,000 as a potential support level."
+      "publishedAt": "2026-12-15T22:02:20Z",
+      "snippet": "The record movement of early Bitcoin holdings comes amid a broader migration of coins to addresses with reduced exposure to potential cryptographic attacks."
     },
     {
-      "title": "Looksmaxxing Influencer Clavicular Was About to 'Unmask' Satoshi. Then He Wasn't.",
-      "url": "https://decrypt.co/385103/looksmaxxing-influencer-clavicular-bitcoin-satoshi-nakamoto",
+      "title": "Zcash Is Preparing to Go Quantum-Resistant: Here's How",
+      "url": "https://decrypt.co/385211/zcash-quantum-resistant-upgrade-mainnet",
       "source": "Decrypt",
-      "publishedAt": "2026-12-14T22:36:03Z",
-      "snippet": "Clavicular promised to identify Bitcoin’s creator within two weeks. Now the looksmaxxing streamer says he will keep the names secret after a \"family member\" raised concerns about potential harassment."
+      "publishedAt": "2026-12-15T20:46:03Z",
+      "snippet": "The Zcash Foundation released Zebra 8.0.0, setting the stage for Thursday's network upgrade, which introduces quantum-resistant signatures for transparent payments and begins retiring the cryptocurrency's olde..."
     },
     {
-      "title": "OpenAI Launches Skydive, Letting ChatGPT Control Your Computer in Real Time",
-      "url": "https://decrypt.co/385095/openai-skydive-chatgpt-control-your-computer-real-time",
+      "title": "Nvidia Halts Shipments to China of AI Chips It Is Legally Allowed to Sell",
+      "url": "https://decrypt.co/385210/nvidia-halts-shipments-china-ai-chips",
       "source": "Decrypt",
-      "publishedAt": "2026-12-14T20:36:02Z",
-      "snippet": "OpenAI’s new interface lets users operate desktop applications using voice commands, with action speeds up to 26 times faster than ChatGPT’s previous computer-use capabilities, while maintaining similar levels..."
+      "publishedAt": "2026-12-15T20:26:28Z",
+      "snippet": "The chipmaker's retreat puts billions of dollars in potential sales in question, just days before Commerce Secretary Howard Lutnick faces lawmakers over Washington's handling of restrictions on advanced AI chi..."
+    },
+    {
+      "title": "Anthropic Stock Jumps as Claude Maker Secures $1.9 Billion Australian Data Center Deal",
+      "url": "https://decrypt.co/385193/anthropic-stock-jumps-claude-maker-australian-data-center-deal",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T19:16:03Z",
+      "snippet": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally."
+    },
+    {
+      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
+      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T18:46:03Z",
+      "snippet": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share."
+    },
+    {
+      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
+      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T18:16:03Z",
+      "snippet": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant."
+    },
+    {
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-15T18:03:32Z",
+      "snippet": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus."
+    },
+    {
+      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
+      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-15T17:29:27Z",
+      "snippet": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid."
     }
   ]
 }
