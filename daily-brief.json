@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-16T05:31:28Z",
+    "updatedAt": "2026-12-16T15:33:05Z",
     "date": "2026-12-16",
-    "aiGenerated": true,
-    "model": "gemini-3.6-flash",
+    "aiGenerated": false,
+    "model": "rss-curated",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,121 +12,149 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 44973.5,
-    "change24hPct": 0.94,
-    "high24h": 46168.9,
-    "low24h": 43656.6
+    "price": 43061.2,
+    "change24hPct": -4.16,
+    "high24h": 45848.2,
+    "low24h": 42900.0
   },
-  "sentiment": "CAUTIOUS",
-  "sentimentScore": 38,
+  "sentiment": "STRESS",
+  "sentimentScore": 28,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Holds $44.9K Amid Persistent Inflation Pressures and Onchain Security Focus",
-      "executiveSummary": "Bitcoin is trading near $44,973 (+0.94% 24h) as hotter-than-expected US Producer Price Index data keeps Federal Reserve hawkishness in focus amid a 64% drawdown from all-time highs. Meanwhile, regulatory tailwinds emerge from the SEC's onchain ETF approval for WisdomTree, offsetting headwinds from record 2026 crypto exploit metrics and security upgrades.",
-      "macroWatch": "Traders are monitoring incoming Fed rate expectations following stubborn PPI figures alongside Nvidia's China chip shipment halts.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $43,061.2 (-4.16%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $43,061.2 (-4.16% over 24h) within a $42,900.0–$45,848.2 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "US PPI Inflation Dampens Rate Cut Hopes",
-          "detail": "US producer prices fell less than expected, renewing concerns over persistent inflation and keeping potential Fed monetary tightening in play.",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "SEC Clears WisdomTree Onchain ETF Shares",
-          "detail": "The SEC issued a first-of-its-kind no-action letter allowing WisdomTree to offer 1940 Act fund shares directly onchain, convertible one-for-one.",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
-        },
-        {
-          "title": "Record 15-Year-Old Bitcoin Supply Moves",
-          "detail": "Over 23,100 BTC dormant for 15 years migrated at record speed, driven by address migration to lower quantum and cryptographic attack risks.",
+          "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+          "detail": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Global Crypto Hack Losses Reach Record $9.6B",
-          "detail": "CertiK reported annual exploit losses rising to a historic high in 2026, driven by infrastructure compromises and key management vulnerabilities.",
-          "impact": "BEARISH",
+          "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+          "detail": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+          "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+          "sourceUrl": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
+        },
+        {
+          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "detail": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+          "detail": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Bitcoin $44.9K Seviyesinde Tutunurken Enflasyon Baskıları ve Zincir Üstü Güvenlik Öne Çıkıyor",
-      "executiveSummary": "ABD Üretici Fiyat Endeksi'nin (ÜFE) beklenenden yüksek gelmesi Fed'in şahin tutumunu koruyacağı beklentisini artırırken Bitcoin $44.973 (+%0.94) seviyelerinde işlem görüyor. SEC'in WisdomTree için onayladığı zincir üstü ETF kararı piyasaya düzenleyici destek sağlarken, 2026'daki rekor siber saldırı kayıpları piyasa üzerindeki baskıyı sürdürüyor.",
-      "macroWatch": "Yatırımcılar, inatçı ÜFE verilerinin ardından Fed faiz beklentilerini ve Nvidia'nın Çin çip sevkiyatlarını durdurma kararını takip ediyor.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $43,061.2 (-4.16%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -4.16% değişimle $43,061.2 ($42,900.0–$45,848.2 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "ABD ÜFE Verisi Faiz İndirimi Beklentilerini Zayıflattı",
-          "detail": "ABD üretici fiyatlarının beklenenden az düşmesi katı enflasyon endişelerini artırarak Fed'in olası sıkılaşma adımlarını gündemde tuttu.",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "SEC, WisdomTree Zincir Üstü ETF Hisselerine Onay Verdi",
-          "detail": "SEC, WisdomTree'nin fon hisselerini bire bir dönüştürülebilir şekilde doğrudan blokzincir üzerinde ihraç etmesine izin veren tarihi bir karar yayımladı.",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
-        },
-        {
-          "title": "15 Yıldır Uykuda Olan Bitcoin'lerde Rekor Hareketlilik",
-          "detail": "15 yıldır hareketsiz duran 23.100'den fazla BTC, olası kriptografik risklere karşı güvenli adreslere taşınarak rekor bir hızla transfer edildi.",
+          "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+          "detail": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Kripto Saldırı Kayıpları 2026'da 9,6 Milyar Dolarla Rekor Kırdı",
-          "detail": "CertiK raporuna göre, sistem altyapıları ve imzalama cihazlarını hedef alan saldırılar sonucu yıllık kripto kayıpları tüm zamanların en yüksek seviyesine ulaştı.",
-          "impact": "BEARISH",
+          "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+          "detail": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+          "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+          "sourceUrl": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
+        },
+        {
+          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "detail": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+          "detail": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "通胀压力与链上安全担忧交织 比特币坚守44.9K美元",
-      "executiveSummary": "由于高于预期的美国PPI数据维持了美联储的鹰派预期，比特币在从历史高点回撤64%后收于44,973美元附近（24小时微涨0.94%）。与此同时，美国SEC批准WisdomTree发行链上ETF股票带来监管利好，但2026年创纪录的加密安全损失仍构成压制。",
-      "macroWatch": "交易员正在关注通胀粘性背景下的美联储加息预期，以及英伟达暂停对华芯片出货的影响。",
+      "headline": "每日比特币与宏观快讯 · BTC $43,061.2 (-4.16%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $43,061.2（24 小时 -4.16%，区间 $42,900.0–$45,848.2）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "美国PPI通胀居高不下 打压降息预期",
-          "detail": "美国生产者价格指数跌幅不及预期，重燃对持续通胀的担忧，使美联储维持紧缩货币政策的可能性上升。",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "SEC批准WisdomTree发行链上ETF代币化股票",
-          "detail": "SEC发布首例不采取行动信函，允许WisdomTree直接在链上发行与传统基金股票1:1兑换的代币化股票。",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain"
-        },
-        {
-          "title": "休眠15年的比特币巨额转移 创历史纪录",
-          "detail": "超过23,100枚休眠长达15年的比特币快速转移，主要系转移至抗量子化及更低密码学攻击风险的新地址。",
+          "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+          "detail": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "2026年加密黑客攻击损失达96亿美元 创历史新高",
-          "detail": "CertiK报告显示，因签名系统与基础设施遭攻击，2026年全球加密黑客攻击损失总额刷新历史纪录。",
-          "impact": "BEARISH",
+          "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+          "detail": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly.",
+          "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385134/crypto-hack-losses-hit-record-9-6b-in-2026-as-binance-heist-dominates-certik"
+          "sourceUrl": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup"
+        },
+        {
+          "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+          "detail": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+          "detail": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "AI paper claims cryptographic advance, poses no immediate Bitcoin threat",
+      "url": "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-16T13:05:34Z",
+      "snippet": "A proposed classical algorithm offers no practical shortcut to recovering Bitcoin private keys but could challenge long-standing security assumptions."
+    },
+    {
+      "title": "From Apple Shares to Treasuries: Coinbase Adds BlackRock ETFs to Its Base Lineup",
+      "url": "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-16T13:01:02Z",
+      "snippet": "The exchange is adding Coinbase-issued tokens tied to 11 iShares funds—spanning Treasuries, gold and international equities—letting eligible non-U.S. investors trade diversified exposure permissionlessly."
+    },
+    {
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-16T10:05:34Z",
+      "snippet": "Strategy is weighing a more cautious approach to preferred stock sales after issuing 75.3 million STRC shares in the first half of 2026."
+    },
+    {
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-16T08:43:09Z",
+      "snippet": "Bitcoin trades near $44,000 after the Crypto Fear & Greed Index matched its record low, with analysts weighing a potential market bottom."
+    },
     {
       "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
       "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -154,34 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-15T19:16:03Z",
       "snippet": "Anthropic shares hit a fresh high after securing a 15-year lease in Sydney, as bullish Wall Street forecasts and growing computing demand fuel the AI company's post-IPO stock rally."
-    },
-    {
-      "title": "The SEC Just Cleared the Way for WisdomTree to Put ETF Shares Directly Onchain",
-      "url": "https://decrypt.co/385204/sec-clears-wisdomtree-etf-shares-onchain",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T18:46:03Z",
-      "snippet": "The first-of-its-kind no-action letter lets a single 1940 Act fund issue shares in both conventional and tokenized form, convertible one-for-one, with the token serving as the actual fund share."
-    },
-    {
-      "title": "Saylor's Strategy Admits It Overissued STRC to Fuel Its Bitcoin Buying",
-      "url": "https://decrypt.co/385190/saylos-strategy-admits-overissued-strc-fuel-bitcoin-buying",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T18:16:03Z",
-      "snippet": "Head of investor relations CJ Jain said on a podcast that Strategy sold too much Stretch preferred stock during early-2026's enthusiasm, a rare admission of error from the Bitcoin treasury giant."
-    },
-    {
-      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
-      "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-15T18:03:32Z",
-      "snippet": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in focus."
-    },
-    {
-      "title": "ANT, NVDA, BTC, ETH, NEAR: Most Traded Perps on Decrypt",
-      "url": "https://decrypt.co/385175/ant-nvda-btc-eth-near-most-traded-perps-on-decrypt",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-15T17:29:27Z",
-      "snippet": "Anthropic's stock unlock and Nvidia's leadership drama drove trading on Decrypt, as Bitcoin and Ethereum edged higher and NEAR slid."
     }
   ]
 }
