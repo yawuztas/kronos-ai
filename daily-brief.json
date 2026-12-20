@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-20T05:30:29Z",
+    "updatedAt": "2026-12-20T15:32:48Z",
     "date": "2026-12-20",
     "aiGenerated": true,
-    "model": "gemini-3.8-flash",
+    "model": "gemini-3.5-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,43 +12,43 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 46320.1,
-    "change24hPct": -1.35,
-    "high24h": 47470.6,
-    "low24h": 46082.1
+    "price": 46324.8,
+    "change24hPct": -2.23,
+    "high24h": 47450.0,
+    "low24h": 45866.2
   },
   "sentiment": "CAUTIOUS",
-  "sentimentScore": 44,
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Consolidates Near $46K Amid BOJ Rate Hike and Mining Regulatory Headwinds",
-      "executiveSummary": "Bitcoin hovers around $46,320 down 1.35% over the past 24 hours, stabilizing above $45,000 despite macroeconomic pressure from the Bank of Japan hiking interest rates to a 31-year high. Market sentiment remains cautious as Texas introduces higher power grid fees for miners and Block faces a $964 million regulatory penalty over compliance deficiencies. Concurrently, core infrastructure debates focus on quantum resilience with the unveiling of the revised 'Waystone' upgrade proposal.",
-      "macroWatch": "Monitor potential carry-trade unwinds following Japan's 31-year peak interest rates alongside miner profitability shifts under Texas's newly adopted grid fees.",
+      "headline": "Bitcoin Holds $46K Range Amid BOJ Policy Shift and Heightened Security Risks",
+      "executiveSummary": "Bitcoin is trading at $46,324.8 (-2.23% in 24h) after holding above key support despite Japan raising interest rates to a 31-year high. Market sentiment remains cautious following reports of record $10 billion crypto thefts in 2026 and new power grid fee structures targeting miners in Texas. Protocol developers across Bitcoin and L2 networks are accelerating quantum-resistant cryptography upgrades.",
+      "macroWatch": "Monitor global liquidity reactions to Japan's rate hike and incoming US regulatory responses to energy grid policies.",
       "keyTakeaways": [
         {
-          "title": "Macro Pressure as BOJ Hikes Rates to 31-Year Peak",
-          "detail": "Bitcoin reclaimed the $45,000 threshold even as the Bank of Japan raised benchmark interest rates to levels unseen since 1995, testing global liquidity conditions.",
-          "impact": "NEUTRAL",
+          "title": "BOJ Rate Hike & BTC Price Action",
+          "detail": "Bitcoin recovered above $45,000 even as the Bank of Japan raised benchmark interest rates to levels not seen since 1995.",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Texas Enacts New Grid Fees Impacting Bitcoin Mining",
-          "detail": "Texas authorities adopted new power grid tariffs targeting large power users including Bitcoin miners and AI data centers, raising operational overhead despite pushback.",
+          "title": "Record $10B Stolen in 2026 Exploits",
+          "detail": "Chainalysis reported annual crypto thefts exceeded $10 billion in 2026, with North Korea linked to approximately 86% of stolen funds.",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+        },
+        {
+          "title": "Texas Enacts New Grid Fees for Miners",
+          "detail": "Texas adopted updated power grid fee rules for Bitcoin miners and AI data centers, potentially raising operational electricity costs.",
           "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Block Settles AML Enforcement for $964 Million",
-          "detail": "Jack Dorsey's Block reached a $964 million settlement with prosecutors over systemic anti-money laundering compliance failures tied to Cash App's Bitcoin transactions.",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin Devs Revise Quantum Strategy via 'Waystone'",
-          "detail": "Core developers dropped controversial 'tripwire' mechanics in favor of 'Waystone', offering an opt-in roadmap to safeguard Bitcoin addresses against quantum computing threats.",
+          "title": "Bitcoin Protocol Advances Quantum Upgrade Plan",
+          "detail": "Developers revised the quantum-era upgrade proposal under the name 'Waystone' to streamline the adoption of post-quantum cryptography.",
           "impact": "BULLISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
@@ -56,34 +56,34 @@
       ]
     },
     "tr": {
-      "headline": "Bitcoin, BOJ Faiz Artışı ve Madencilik Regülasyonları Arasında 46 Bin Dolar Seviyesinde Dengeleniyor",
-      "executiveSummary": "Bitcoin, Japonya Merkez Bankası'nın faiz oranlarını son 31 yılın zirvesine çıkarmasının yarattığı makroekonomik baskıya rağmen 45.000 doların üzerinde tutunarak son 24 saatte %1,35 kayıpla 46.320 dolar civarında seyrediyor. Teksas'ın madencilere yönelik yeni şebeke ücretleri getirmesi ve Block'un 964 milyon dolarlık kara para aklamayı önleme cezası piyasada temkinli bir hava yaratıyor. Aynı zamanda çekirdek geliştiriciler kuantum riskine karşı revize edilen 'Waystone' yükseltmesini gündeme taşıdı.",
-      "macroWatch": "Japonya'nın faiz kararı sonrası küresel carry-trade likidite değişimlerini ve Teksas şebeke ücretlerinin madenci kârlılığı üzerindeki etkilerini izleyin.",
+      "headline": "Bitcoin, Japonya Merkez Bankasi Karari ve Guvenlik Riskleri Arasinda 46 Bin Dolar Seviyesini Koruyor",
+      "executiveSummary": "Bitcoin, Japonya'nin faiz oranlarini son 31 mevisimin en yuksek seviyesine cikarmasina ragmen kritik destegin uzerinde tutunarak 46.324,8 dolar seviyesinden islem goruyor (-%2,23). 2026 yilinda rekor kiran 10 milyar dolarlik kripto hirsizligi raporlari ve Teksas'taki madencilere yonelik yeni sebeke ucreti duzenlemeleri piyasada temkinli bir hava yaratmaktadir.",
+      "macroWatch": "Japonya'nin faiz artisinin kuresel likiditeye etkilerini ve ABD'deki enerji sebekesi duzenlemelerini yakindan takip edin.",
       "keyTakeaways": [
         {
-          "title": "BOJ 31 Yılın Zirvesine Faiz Artırırken BTC Direniyor",
-          "detail": "Bitcoin, Japonya Merkez Bankası'nın 1995'ten bu yana en yüksek faiz artışına gitmesiyle oluşan küresel likidite baskısına rağmen 45.000 dolar seviyesini korudu.",
-          "impact": "NEUTRAL",
+          "title": "BOJ Faiz Artisi ve BTC Fiyat Tepkisi",
+          "detail": "Bitcoin, Japonya Merkez Bankasi'nin faizleri 1995'ten bu yana en yuksek seviyeye cikarmasina ragmen 45.000 dolarin uzerine yukseldi.",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Teksas'tan Bitcoin Madencilerine Yeni Şebeke Vergileri",
-          "detail": "Teksas eyaleti, itirazlara rağmen Bitcoin madencileri ve yapay zeka veri merkezleri gibi büyük enerji tüketicilerine ek şebeke ücretleri getiren düzenlemeyi kabul etti.",
+          "title": "2026'da Rekor 10 Milyar Dolarlik Kripto Hirsizligi",
+          "detail": "Chainalysis verilerine gore 2026'da calinan kripto varliklar 10 milyar dolari asti ve fonlarin %86'si Kuzey Kore baglantili saldirganlara baglandi.",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+        },
+        {
+          "title": "Teksas Madenciler Icin Yeni Sebeke Ucretlerini Onayladi",
+          "detail": "Teksas, Bitcoin madencileri ve yapay zeka veri merkezleri icin elektrik maliyetlerini artirabilecek yeni sebeke ucret kurallarini kabul etti.",
           "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Block, 964 Milyon Dolarlık AML Cezasını Kabul Etti",
-          "detail": "Block, Cash App üzerindeki Bitcoin transferlerinde tespit edilen kara para aklamayı önleme yetersizlikleri sebebiyle 964 milyon dolarlık cezayı ödemeyi kabul etti.",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Geliştiriciler Kuantum Tehdidine Karşı 'Waystone'u Açıkladı",
-          "detail": "Bitcoin geliştiricileri, tartışmalı güvenlik önlemlerini kaldırarak kuantum riskine karşı daha esnek kriptografi sağlayan 'Waystone' yükseltme planını sundu.",
+          "title": "Bitcoin Geliştiricileri Kuantum Güncelleme Planini Revize Etti",
+          "detail": "Geliştiriciler, kuantum sonrasi kriptografi adaptasyonunu kolaylaştirmak amaciyla kuantum çaği güncelleme onerisini 'Waystone' adiyla revize etti.",
           "impact": "BULLISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
@@ -91,34 +91,34 @@
       ]
     },
     "zh": {
-      "headline": "比特币在日银加息与矿业监管承压下于46,000美元附近整固",
-      "executiveSummary": "尽管日本央行将利率上调至31年来的新高给宏观流动性带来压力，比特币过去24小时仍企稳于45,000美元上方，现报46,320美元（微跌1.35%）。德克萨斯州对矿工加征电网费用以及Block因反洗钱合规不力面临9.64亿美元罚款，令市场情绪保持谨慎。与此同时，比特币核心开发者正式公布了修订版抗量子攻击方案“Waystone”。",
-      "macroWatch": "重点关注日本央行加息引发的套息交易平仓风险，以及德州电网新规对矿企运营成本的后续冲击。",
+      "headline": "比特币在日央行加息及安全风险增加背景下企稳46,000美元上方",
+      "executiveSummary": "尽管日本将利率上调至31年来的最高水平，比特币仍坚守关键支撑位，目前报46,324.8美元（24小时下跌2.23%）。鉴于2026年被盗加密资产金额达到创纪录的100亿美元以及德克萨斯州对矿工加征电网费用，市场情绪维持谨慎。比特币及L2开发者正加快部署抗量子密码学升级。",
+      "macroWatch": "重点关注日本加息对全球流动性的影响以及美国针对能源政策的监管回应。",
       "keyTakeaways": [
         {
-          "title": "日本央行加息至31年高位 比特币站稳4.5万美元",
-          "detail": "尽管日本央行将基准利率上调至1995年以来的最高水平引发宏观波动，比特币仍有效收复并企稳于45,000美元上方。",
-          "impact": "NEUTRAL",
+          "title": "日央行加息与比特币价格走势",
+          "detail": "尽管日本央行将基准利率上调至1995年以来的最高水平，比特币仍成功重回45,000美元上方。",
+          "impact": "BULLISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "德州通过针对加密矿企和AI数据中心的新电网收费规定",
-          "detail": "德州正式批准针对大型用电主体的新增电网费用，尽管遭到行业反对，比特币矿企面临更高的电力运营成本。",
+          "title": "2026年加密资产盗窃额创100亿美元新高",
+          "detail": "Chainalysis报告称，2026年加密货币被盗金额突破100亿美元，其中约86%与朝鲜黑客组织有关。",
+          "impact": "BEARISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
+        },
+        {
+          "title": "德克萨斯州对比特币矿工实施新电网收费规则",
+          "detail": "德克萨斯州通过了针对比特币矿工和AI数据中心的新电网收费规定，可能推高大型用电户的运营成本。",
           "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Block因反洗钱合规缺陷同意支付9.64亿美元罚款",
-          "detail": "检察机关指出Block未能有效防范Cash App平台内比特币交易的洗钱风险，最终公司达成9.64亿美元巨额和解。",
-          "impact": "BEARISH",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "比特币开发者推出抗量子升级修订案“Waystone”",
-          "detail": "Pieter Wuille等开发者调整了此前备受争议的技术路线，推出“Waystone”方案以更平滑地支持更高级别密码学防范量子威胁。",
+          "title": "比特币开发者修改抗量子升级方案",
+          "detail": "开发者更新了名为'Waystone'的抗量子方案，旨在简化后量子密码学的采用流程。",
           "impact": "BULLISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
@@ -128,18 +128,32 @@
   },
   "headlines": [
     {
-      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
-      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+      "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
       "source": "Decrypt",
-      "publishedAt": "2026-12-19T15:01:03Z",
-      "snippet": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
+      "publishedAt": "2026-12-20T15:01:04Z",
+      "snippet": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul."
     },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-18T21:58:56Z",
+      "publishedAt": "2026-12-20T12:15:00Z",
       "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
+      "url": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-20T07:43:00Z",
+      "snippet": "Investors 40 and above make up about 80 percent of crypto holdings in Korea."
+    },
+    {
+      "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+      "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-19T15:01:03Z",
+      "snippet": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it."
     },
     {
       "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
@@ -168,20 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-18T17:52:03Z",
       "snippet": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’s custome..."
-    },
-    {
-      "title": "Bitcoin reclaims $45K as Japan raises interest rates to 31-year high",
-      "url": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-18T17:40:44Z",
-      "snippet": "Bitcoin recovered above $45,000 as Japan raised interest rates to their highest level since 1995."
-    },
-    {
-      "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
-      "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-18T17:08:44Z",
-      "snippet": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them."
     }
   ]
 }
