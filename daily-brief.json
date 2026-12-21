@@ -1,9 +1,9 @@
 {
   "meta": {
-    "updatedAt": "2026-12-20T15:32:48Z",
-    "date": "2026-12-20",
+    "updatedAt": "2026-12-21T05:32:53Z",
+    "date": "2026-12-21",
     "aiGenerated": true,
-    "model": "gemini-3.5-flash",
+    "model": "gemini-3.6-flash",
     "sources": [
       "Cointelegraph",
       "CoinDesk",
@@ -12,134 +12,134 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 46324.8,
-    "change24hPct": -2.23,
+    "price": 45596.8,
+    "change24hPct": -1.57,
     "high24h": 47450.0,
-    "low24h": 45866.2
+    "low24h": 45358.5
   },
   "sentiment": "CAUTIOUS",
   "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Bitcoin Holds $46K Range Amid BOJ Policy Shift and Heightened Security Risks",
-      "executiveSummary": "Bitcoin is trading at $46,324.8 (-2.23% in 24h) after holding above key support despite Japan raising interest rates to a 31-year high. Market sentiment remains cautious following reports of record $10 billion crypto thefts in 2026 and new power grid fee structures targeting miners in Texas. Protocol developers across Bitcoin and L2 networks are accelerating quantum-resistant cryptography upgrades.",
-      "macroWatch": "Monitor global liquidity reactions to Japan's rate hike and incoming US regulatory responses to energy grid policies.",
+      "headline": "Bitcoin Holds $45.5K Amid Japan Rate Hike, Security Concerns, and Mining Power Fees",
+      "executiveSummary": "Bitcoin trades near $45,596 (-1.57%) as macro headwinds emerge following Japan's interest rate hike to a 31-year high. On-chain metrics indicate institutional accumulation near $40K despite security risks from record cyber thefts and operational headwinds from new Texas power grid fees.",
+      "macroWatch": "Monitor global liquidity adjustments following Japan's rate hike alongside key Bitcoin support clusters around $40,000.",
       "keyTakeaways": [
         {
-          "title": "BOJ Rate Hike & BTC Price Action",
-          "detail": "Bitcoin recovered above $45,000 even as the Bank of Japan raised benchmark interest rates to levels not seen since 1995.",
-          "impact": "BULLISH",
+          "title": "Japan Interest Rates Reach 31-Year High",
+          "detail": "Japan raised interest rates to levels unseen since 1995, creating global macro shifts while Bitcoin defended the $45,000 threshold.",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Record $10B Stolen in 2026 Exploits",
-          "detail": "Chainalysis reported annual crypto thefts exceeded $10 billion in 2026, with North Korea linked to approximately 86% of stolen funds.",
+          "title": "Crypto Theft Reaches Record $10B in 2026",
+          "detail": "Total stolen crypto assets doubled 2025 levels, with North Korean actors responsible for approximately 86% of the breaches.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
         },
         {
-          "title": "Texas Enacts New Grid Fees for Miners",
-          "detail": "Texas adopted updated power grid fee rules for Bitcoin miners and AI data centers, potentially raising operational electricity costs.",
+          "title": "Glassnode Highlights $40K Accumulation Zone",
+          "detail": "Large buyers are building positions below recent lows, showing reduced loss-realization among holders compared to prior weeks.",
+          "impact": "BULLISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend"
+        },
+        {
+          "title": "Texas Imposes Power Grid Fees on Miners",
+          "detail": "New grid fee structures in Texas threaten to escalate operational electricity costs for large Bitcoin miners and AI data centers.",
           "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin Protocol Advances Quantum Upgrade Plan",
-          "detail": "Developers revised the quantum-era upgrade proposal under the name 'Waystone' to streamline the adoption of post-quantum cryptography.",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
         }
       ]
     },
     "tr": {
-      "headline": "Bitcoin, Japonya Merkez Bankasi Karari ve Guvenlik Riskleri Arasinda 46 Bin Dolar Seviyesini Koruyor",
-      "executiveSummary": "Bitcoin, Japonya'nin faiz oranlarini son 31 mevisimin en yuksek seviyesine cikarmasina ragmen kritik destegin uzerinde tutunarak 46.324,8 dolar seviyesinden islem goruyor (-%2,23). 2026 yilinda rekor kiran 10 milyar dolarlik kripto hirsizligi raporlari ve Teksas'taki madencilere yonelik yeni sebeke ucreti duzenlemeleri piyasada temkinli bir hava yaratmaktadir.",
-      "macroWatch": "Japonya'nin faiz artisinin kuresel likiditeye etkilerini ve ABD'deki enerji sebekesi duzenlemelerini yakindan takip edin.",
+      "headline": "Bitcoin, Japonya Faiz Artışı ve Madencilik Ek Maliyetleri Gölgesinde 45,5 Bin Dolarda",
+      "executiveSummary": "Bitcoin, Japonya'nın faiz oranlarını 31 yılın zirvesine çıkarmasının yarattığı makro baskıyla 45.596 $ seviyesinde (-%1,57) işlem görüyor. Rekor seviyedeki siber hırsızlıklar ve Teksas'taki yeni şebeke ücretlerine rağmen, zincir üstü veriler 40.000 $ civarında güçlü alıcı ilgisine işaret ediyor.",
+      "macroWatch": "Japonya'nın parasal sıkılaşmasına karşı küresel likidite tepkilerini ve BTC'nin 40.000 $ bölgesindeki destek noktalarını takip edin.",
       "keyTakeaways": [
         {
-          "title": "BOJ Faiz Artisi ve BTC Fiyat Tepkisi",
-          "detail": "Bitcoin, Japonya Merkez Bankasi'nin faizleri 1995'ten bu yana en yuksek seviyeye cikarmasina ragmen 45.000 dolarin uzerine yukseldi.",
-          "impact": "BULLISH",
+          "title": "Japonya Faiz Oranları 31 Yılın Zirvesinde",
+          "detail": "Japonya faizleri 1995'ten bu yana en yüksek seviyeye çıkarırken, Bitcoin bu makro rüzgarlara karşı 45.000 $ seviyesini savundu.",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "2026'da Rekor 10 Milyar Dolarlik Kripto Hirsizligi",
-          "detail": "Chainalysis verilerine gore 2026'da calinan kripto varliklar 10 milyar dolari asti ve fonlarin %86'si Kuzey Kore baglantili saldirganlara baglandi.",
+          "title": "Kripto Hırsızlığı 2026'da 10 Milyar Dolarla Rekor Kırdı",
+          "detail": "Çalınan toplam kripto varlık miktarı 2025'i ikiye katlarken, saldırıların yaklaşık %86'sının arkasında Kuzey Koreli korsanlar yer aldı.",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
         },
         {
-          "title": "Teksas Madenciler Icin Yeni Sebeke Ucretlerini Onayladi",
-          "detail": "Teksas, Bitcoin madencileri ve yapay zeka veri merkezleri icin elektrik maliyetlerini artirabilecek yeni sebeke ucret kurallarini kabul etti.",
+          "title": "Glassnode 40 Bin Dolar Akümülasyon Bölgesine İşaret Ediyor",
+          "detail": "Büyük alıcılar son dip seviyelerin altında pozisyon alırken, zararına satış yapan yatırımcı oranında belirgin düşüş gözleniyor.",
+          "impact": "BULLISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend"
+        },
+        {
+          "title": "Teksas Madencilere Yeni Şebeke Ücretleri Getirdi",
+          "detail": "Teksas'ta kabul edilen yeni düzenlemeler, büyük Bitcoin madencileri ve yapay zeka veri merkezleri için elektrik maliyetlerini artırabilir.",
           "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin Geliştiricileri Kuantum Güncelleme Planini Revize Etti",
-          "detail": "Geliştiriciler, kuantum sonrasi kriptografi adaptasyonunu kolaylaştirmak amaciyla kuantum çaği güncelleme onerisini 'Waystone' adiyla revize etti.",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
         }
       ]
     },
     "zh": {
-      "headline": "比特币在日央行加息及安全风险增加背景下企稳46,000美元上方",
-      "executiveSummary": "尽管日本将利率上调至31年来的最高水平，比特币仍坚守关键支撑位，目前报46,324.8美元（24小时下跌2.23%）。鉴于2026年被盗加密资产金额达到创纪录的100亿美元以及德克萨斯州对矿工加征电网费用，市场情绪维持谨慎。比特币及L2开发者正加快部署抗量子密码学升级。",
-      "macroWatch": "重点关注日本加息对全球流动性的影响以及美国针对能源政策的监管回应。",
+      "headline": "比特币在日元加息与挖矿用电加费双重压力下于4.55万美元支撑震荡",
+      "executiveSummary": "日本将利率上调至31年来新高引发宏观紧缩担忧，比特币暂报45,596美元（24小时跌1.57%）。尽管创纪录的网络安全事件及德州新电网费用带来不利影响，链上指标仍反映机构买家在40,000美元关口附近积极布局。",
+      "macroWatch": "密切关注全球流动性对日本央行加息的后续反应以及比特币在40,000美元一线的支撑强度。",
       "keyTakeaways": [
         {
-          "title": "日央行加息与比特币价格走势",
-          "detail": "尽管日本央行将基准利率上调至1995年以来的最高水平，比特币仍成功重回45,000美元上方。",
-          "impact": "BULLISH",
+          "title": "日本央行加息至31年来最高水平",
+          "detail": "日本将基准利率升至1995年以来新高，加剧宏观流动性风险，比特币在震荡中守住45,000美元关口。",
+          "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/markets/bitcoin-reclaims-45k-japan-raises-interest-rates-31-year-high?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "2026年加密资产盗窃额创100亿美元新高",
-          "detail": "Chainalysis报告称，2026年加密货币被盗金额突破100亿美元，其中约86%与朝鲜黑客组织有关。",
+          "title": "2026年加密盗窃金额创100亿美元新高",
+          "detail": "全年被盗加密资产规模较2025年翻倍，其中约86%的安全漏洞与朝鲜黑客组织相关。",
           "impact": "BEARISH",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea"
         },
         {
-          "title": "德克萨斯州对比特币矿工实施新电网收费规则",
-          "detail": "德克萨斯州通过了针对比特币矿工和AI数据中心的新电网收费规定，可能推高大型用电户的运营成本。",
+          "title": "Glassnode：4.0万美元关口显现强劲筹码吸纳",
+          "detail": "大型买家正在近期低点下方挂单建仓，持币者割肉抛售的比例较前两周明显下降。",
+          "impact": "BULLISH",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385365/why-bitcoins-40k-zone-is-a-level-to-watch-rather-than-a-line-to-defend"
+        },
+        {
+          "title": "德州通过针对BTC矿工的新电网收费标准",
+          "detail": "德克萨斯州通过的电力新规将增加大型比特币矿企及人工智能数据中心的操作性用电成本。",
           "impact": "BEARISH",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "比特币开发者修改抗量子升级方案",
-          "detail": "开发者更新了名为'Waystone'的抗量子方案，旨在简化后量子密码学的采用流程。",
-          "impact": "BULLISH",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone"
         }
       ]
     }
   },
   "headlines": [
     {
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-20T19:00:00Z",
+      "snippet": "It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review."
+    },
+    {
       "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
       "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
       "source": "Decrypt",
       "publishedAt": "2026-12-20T15:01:04Z",
       "snippet": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-20T12:15:00Z",
-      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
