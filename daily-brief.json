@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-21T15:30:17Z",
-    "date": "2026-12-21",
+    "updatedAt": "2026-12-22T05:30:21Z",
+    "date": "2026-12-22",
     "aiGenerated": false,
     "model": "rss-curated",
     "sources": [
@@ -12,25 +12,25 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 45013.0,
-    "change24hPct": -2.88,
-    "high24h": 46982.6,
-    "low24h": 44627.0
+    "price": 45022.8,
+    "change24hPct": -1.27,
+    "high24h": 46066.0,
+    "low24h": 44413.9
   },
   "sentiment": "CAUTIOUS",
   "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $45,013.0 (-2.88%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $45,013.0 (-2.88% over 24h) within a $44,627.0–$46,982.6 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $45,022.8 (-1.27%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $45,022.8 (-1.27% over 24h) within a $44,413.9–$46,066.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-          "detail": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "detail": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -40,32 +40,32 @@
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-          "detail": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+          "title": "Top 10 Best-Performing Crypto Assets of 2026",
+          "detail": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move"
+          "sourceUrl": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
         },
         {
-          "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-          "detail": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+          "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+          "detail": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $45,013.0 (-2.88%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -2.88% değişimle $45,013.0 ($44,627.0–$46,982.6 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $45,022.8 (-1.27%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -1.27% değişimle $45,022.8 ($44,413.9–$46,066.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-          "detail": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "detail": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -75,32 +75,32 @@
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-          "detail": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+          "title": "Top 10 Best-Performing Crypto Assets of 2026",
+          "detail": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move"
+          "sourceUrl": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
         },
         {
-          "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-          "detail": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+          "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+          "detail": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $45,013.0 (-2.88%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $45,013.0（24 小时 -2.88%，区间 $44,627.0–$46,982.6）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $45,022.8 (-1.27%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $45,022.8（24 小时 -1.27%，区间 $44,413.9–$46,066.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-          "detail": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop.",
+          "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+          "detail": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -110,36 +110,64 @@
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
-          "detail": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+          "title": "Top 10 Best-Performing Crypto Assets of 2026",
+          "detail": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move"
+          "sourceUrl": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026"
         },
         {
-          "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-          "detail": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.",
+          "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+          "detail": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
     {
-      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
-      "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-21T14:28:41Z",
-      "snippet": "Bitmine now holds 6.1 million ETH, 17 months after launching its treasury strategy. It hasn't said whether its weekly buying will stop."
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "url": "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-22T00:25:54Z",
+      "snippet": "Exposed information included email addresses and subscription details, but did not include sensitive personal information such as phone numbers and addresses."
     },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
       "source": "Cointelegraph",
-      "publishedAt": "2026-12-21T14:08:40Z",
+      "publishedAt": "2026-12-21T22:20:25Z",
       "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Top 10 Best-Performing Crypto Assets of 2026",
+      "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-21T19:01:03Z",
+      "snippet": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains."
+    },
+    {
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "url": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-21T17:42:56Z",
+      "snippet": "Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January."
+    },
+    {
+      "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
+      "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-21T17:01:03Z",
+      "snippet": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket."
+    },
+    {
+      "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
+      "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-21T14:28:41Z",
+      "snippet": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy."
     },
     {
       "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
@@ -154,34 +182,6 @@
       "source": "Cointelegraph",
       "publishedAt": "2026-12-21T13:28:07Z",
       "snippet": "Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks."
-    },
-    {
-      "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
-      "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-21T13:27:48Z",
-      "snippet": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales."
-    },
-    {
-      "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
-      "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-21T12:48:18Z",
-      "snippet": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators."
-    },
-    {
-      "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
-      "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-21T10:37:09Z",
-      "snippet": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\""
-    },
-    {
-      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-      "url": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-21T10:08:20Z",
-      "snippet": "Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day."
     }
   ]
 }
