@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-23T05:31:13Z",
+    "updatedAt": "2026-12-23T15:33:06Z",
     "date": "2026-12-23",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,121 +12,156 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 47012.1,
-    "change24hPct": 4.41,
+    "price": 46328.2,
+    "change24hPct": 2.09,
     "high24h": 49580.0,
-    "low24h": 44610.0
+    "low24h": 44922.0
   },
-  "sentiment": "BULLISH",
-  "sentimentScore": 68,
+  "sentiment": "NEUTRAL",
+  "sentimentScore": 52,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $47,012.1 (+4.41%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $47,012.1 (+4.41% over 24h) within a $44,610.0–$49,580.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $46,328.2 (+2.09%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $46,328.2 (+2.09% over 24h) within a $44,922.0–$49,580.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Five of the Best-Performing Crypto Stocks of 2026",
-          "detail": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyo...",
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "detail": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
+          "sourceUrl": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
         },
         {
-          "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-          "detail": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+          "title": "How to survive a merry little crypto interrogation this Christmas",
+          "detail": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-          "detail": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+          "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+          "detail": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
+          "sourceUrl": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
         },
         {
-          "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-          "detail": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+          "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "detail": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $47,012.1 (+4.41%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +4.41% değişimle $47,012.1 ($44,610.0–$49,580.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $46,328.2 (+2.09%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +2.09% değişimle $46,328.2 ($44,922.0–$49,580.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Five of the Best-Performing Crypto Stocks of 2026",
-          "detail": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyo...",
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "detail": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
+          "sourceUrl": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
         },
         {
-          "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-          "detail": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+          "title": "How to survive a merry little crypto interrogation this Christmas",
+          "detail": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-          "detail": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+          "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+          "detail": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
+          "sourceUrl": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
         },
         {
-          "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-          "detail": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+          "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "detail": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $47,012.1 (+4.41%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $47,012.1（24 小时 +4.41%，区间 $44,610.0–$49,580.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $46,328.2 (+2.09%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $46,328.2（24 小时 +2.09%，区间 $44,922.0–$49,580.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Five of the Best-Performing Crypto Stocks of 2026",
-          "detail": "Despite a brutal crypto winter, several crypto-related companies delivered impressive gains in 2026, driven by multibillion-dollar AI deals, alternative cryptocurrency investments, and new business models beyo...",
+          "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+          "detail": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly).",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026"
+          "sourceUrl": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever"
         },
         {
-          "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
-          "detail": "Bitcoin struggled to regain momentum as semiconductor stocks slid and December ETF outflows neared $2 billion.",
+          "title": "How to survive a merry little crypto interrogation this Christmas",
+          "detail": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Swedish Prosecutors Target 'VPN-Friendly' Crypto Casino Rainbet",
-          "detail": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed.",
+          "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+          "detail": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385607/swedish-prosecutors-target-vpn-friendly-crypto-casino-rainbet"
+          "sourceUrl": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts"
         },
         {
-          "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-          "detail": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm.",
+          "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+          "detail": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Morning Minute: Claude Calls Zcash 'Most Sophisticated Cryptography Ever'",
+      "url": "https://decrypt.co/385630/morning-minute-claude-calls-zcash-most-sophisticated-cryptography-ever",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-23T13:16:26Z",
+      "snippet": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly)."
+    },
+    {
+      "title": "How to survive a merry little crypto interrogation this Christmas",
+      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-23T11:00:00Z",
+      "snippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
+    },
+    {
+      "title": "Zcash, Bitcoin Surge As Anthropic Highlights Post-Quantum Cryptography Efforts",
+      "url": "https://decrypt.co/385624/zcash-bitcoin-surge-as-anthropic-highlights-post-quantum-cryptography-efforts",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-23T10:43:50Z",
+      "snippet": "Privacy coin Zcash jumped double digits as the AI firm singled out its cryptography as \"perhaps the most sophisticated\" deployed."
+    },
+    {
+      "title": "Bitcoin pares gains after rallying to $49K on Anthropic quantum review",
+      "url": "https://cointelegraph.com/markets/bitcoin-pares-rallying-49k-anthropic-quantum-review?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-23T09:38:14Z",
+      "snippet": "Bitcoin topped $49,000 after Anthropic published an AI-assisted review of a proposal by Bitcoin developers to add quantum-resistant backup signatures to wallets."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-23T05:57:22Z",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "Five of the Best-Performing Crypto Stocks of 2026",
       "url": "https://decrypt.co/385506/five-best-performing-crypto-stocks-2026",
@@ -147,41 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-22T16:01:02Z",
       "snippet": "The probe follows a Guardian and SVT investigation, which found the casino appears to target markets where it isn't licensed."
-    },
-    {
-      "title": "'Leverage Has Not Left the Market' as Bitcoin Holds Near $45K",
-      "url": "https://decrypt.co/385608/leverage-has-not-left-the-market-as-bitcoin-holds-near-45k",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-22T15:18:13Z",
-      "snippet": "Futures and options positions sit at record highs in coin terms, while most Bitcoin is now held at a loss, according to the analytics firm."
-    },
-    {
-      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
-      "url": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-22T13:32:19Z",
-      "snippet": "Stacks Labs is targeting a February mainnet launch for a vault that requires a second, quantum-resistant signature for withdrawals."
-    },
-    {
-      "title": "Galaxy Digital Must Pay BitGo $100M for Scrapping $1.2B Crypto Merger, Judge Rules",
-      "url": "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-22T12:56:57Z",
-      "snippet": "The court also found that Galaxy concealed an SEC enforcement letter from BitGo as the two companies renegotiated the terms of their deal."
-    },
-    {
-      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
-      "url": "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-22T12:01:57Z",
-      "snippet": "Banks can restore account access and potentially reimburse losses, while self-custody offers fewer recovery options after a cryptographic attack."
-    },
-    {
-      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
-      "url": "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-22T11:40:44Z",
-      "snippet": "South Korea’s Bitmax plans to convert all its Bitcoin into USDt, citing uncertainty over Bitcoin’s short-term recovery."
     }
   ]
 }
