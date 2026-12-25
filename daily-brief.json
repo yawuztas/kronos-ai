@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-24T15:30:05Z",
-    "date": "2026-12-24",
+    "updatedAt": "2026-12-25T05:30:04Z",
+    "date": "2026-12-25",
     "aiGenerated": false,
     "model": "rss-curated",
     "sources": [
@@ -12,19 +12,33 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 49540.4,
-    "change24hPct": 6.92,
-    "high24h": 49898.0,
-    "low24h": 46269.1
+    "price": 49692.5,
+    "change24hPct": 4.82,
+    "high24h": 49949.6,
+    "low24h": 47334.5
   },
   "sentiment": "BULLISH",
   "sentimentScore": 68,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $49,540.4 (+6.92%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,540.4 (+6.92% over 24h) within a $46,269.1–$49,898.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $49,692.5 (+4.82%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,692.5 (+4.82% over 24h) within a $47,334.5–$49,949.6 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
+        {
+          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+          "detail": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+          "detail": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026"
+        },
         {
           "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
           "detail": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
@@ -33,33 +47,33 @@
           "sourceUrl": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
           "title": "Russia’s largest bank Sberbank rolls out crypto trading",
           "detail": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-          "detail": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,540.4 (+6.92%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +6.92% değişimle $49,540.4 ($46,269.1–$49,898.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,692.5 (+4.82%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +4.82% değişimle $49,692.5 ($47,334.5–$49,949.6 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
+        {
+          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+          "detail": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+          "detail": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026"
+        },
         {
           "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
           "detail": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
@@ -68,33 +82,33 @@
           "sourceUrl": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
           "title": "Russia’s largest bank Sberbank rolls out crypto trading",
           "detail": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-          "detail": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $49,540.4 (+6.92%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,540.4（24 小时 +6.92%，区间 $46,269.1–$49,898.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $49,692.5 (+4.82%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,692.5（24 小时 +4.82%，区间 $47,334.5–$49,949.6）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
+        {
+          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+          "detail": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+          "detail": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026"
+        },
         {
           "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
           "detail": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide.",
@@ -103,43 +117,36 @@
           "sourceUrl": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market"
         },
         {
-          "title": "Here’s what happened in crypto today",
-          "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
           "title": "Russia’s largest bank Sberbank rolls out crypto trading",
           "detail": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-          "detail": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
     {
+      "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
+      "url": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-24T16:26:00Z",
+      "snippet": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk."
+    },
+    {
+      "title": "Decrypt's Top 10 WTF Moments in Crypto and Tech 2026",
+      "url": "https://decrypt.co/385282/top-10-wtf-moments-crypto-tech-2026",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-24T16:01:02Z",
+      "snippet": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
+    },
+    {
       "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
       "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
       "source": "Decrypt",
       "publishedAt": "2026-12-24T14:01:03Z",
       "snippet": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-24T13:25:01Z",
-      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Russia’s largest bank Sberbank rolls out crypto trading",
@@ -175,13 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-23T13:16:26Z",
       "snippet": "Unsurprisingly, ZEC ripped on the back of that news, surging double digits. The rest of crypto followed in its wake (at least briefly)."
-    },
-    {
-      "title": "How to survive a merry little crypto interrogation this Christmas",
-      "url": "https://cointelegraph.com/magazine/how-to-survive-a-merry-little-crypto-interrogation-this-christmas?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-23T11:00:00Z",
-      "snippet": "Four crypto insiders help navigate awkward Christmas dinner questions about Bitcoin losses, quantum threats, Wall Street and gambling."
     }
   ]
 }
