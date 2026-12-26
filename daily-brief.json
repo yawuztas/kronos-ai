@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-25T15:30:04Z",
-    "date": "2026-12-25",
+    "updatedAt": "2026-12-26T05:30:04Z",
+    "date": "2026-12-26",
     "aiGenerated": false,
     "model": "rss-curated",
     "sources": [
@@ -12,121 +12,142 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 49272.2,
-    "change24hPct": -0.53,
+    "price": 48951.3,
+    "change24hPct": -1.44,
     "high24h": 50669.7,
-    "low24h": 48175.2
+    "low24h": 48722.2
   },
-  "sentiment": "NEUTRAL",
-  "sentimentScore": 52,
+  "sentiment": "CAUTIOUS",
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $49,272.2 (-0.53%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,272.2 (-0.53% over 24h) within a $48,175.2–$50,669.7 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $48,951.3 (-1.44%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $48,951.3 (-1.44% over 24h) within a $48,722.2–$50,669.7 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
+        {
+          "title": "The 10 Most-Hyped Crypto Projects of 2026",
+          "detail": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+        },
+        {
+          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+          "detail": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+          "detail": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+        },
         {
           "title": "Here’s what happened in crypto today",
           "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-          "detail": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-          "detail": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-          "detail": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,272.2 (-0.53%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -0.53% değişimle $49,272.2 ($48,175.2–$50,669.7 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $48,951.3 (-1.44%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -1.44% değişimle $48,951.3 ($48,722.2–$50,669.7 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
+        {
+          "title": "The 10 Most-Hyped Crypto Projects of 2026",
+          "detail": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+        },
+        {
+          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+          "detail": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+          "detail": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+        },
         {
           "title": "Here’s what happened in crypto today",
           "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-          "detail": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-          "detail": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-          "detail": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $49,272.2 (-0.53%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,272.2（24 小时 -0.53%，区间 $48,175.2–$50,669.7）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $48,951.3 (-1.44%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $48,951.3（24 小时 -1.44%，区间 $48,722.2–$50,669.7）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
+        {
+          "title": "The 10 Most-Hyped Crypto Projects of 2026",
+          "detail": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026"
+        },
+        {
+          "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+          "detail": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+          "detail": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking"
+        },
         {
           "title": "Here’s what happened in crypto today",
           "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin taps $50K for first time in 2 weeks as Santa rally holds",
-          "detail": "Bitcoin climbed to its highest level since Dec. 10 on Christmas Day, but a potential “death cross” in January could signal further weakness.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
-          "detail": "US spot Bitcoin ETFs ended the holiday-shortened trading week with $7.6 million in net inflows after investors withdrew nearly $294 million on Monday and Tuesday.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin nears $50K as global tensions ease, but Christmas rally faces risks",
-          "detail": "Bitcoin climbed as geopolitical tensions eased, but lower trading activity over Christmas and weak ETF demand could put its recovery at risk.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "The 10 Most-Hyped Crypto Projects of 2026",
+      "url": "https://decrypt.co/385405/10-most-hyped-crypto-projects-2026",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-25T18:01:02Z",
+      "snippet": "Crypto traders spent part of 2026 betting on oil, Wall Street got into prediction markets, and Robinhood built a blockchain for stocks that quickly became a playground for meme coins."
+    },
+    {
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "url": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-25T18:00:00Z",
+      "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
+    },
+    {
+      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
+      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-25T16:01:04Z",
+      "snippet": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -161,27 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-24T16:01:02Z",
       "snippet": "From an international affair scandal that shook Wall Street to AI agents finding religion and a $43 billion Bitcoin giveaway, 2026 was anything but a normal year in tech."
-    },
-    {
-      "title": "The Year in Solana 2026: Faster Than Ever, Despite a Brutal Market",
-      "url": "https://decrypt.co/385516/year-in-solana-2026-faster-than-ever-brutal-market",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-24T14:01:03Z",
-      "snippet": "Solana shipped the biggest upgrade in its history and won over Western Union, but SOL couldn't escape the market's slide."
-    },
-    {
-      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
-      "url": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-24T12:24:16Z",
-      "snippet": "Sberbank has launched Bitcoin and Ether trading in its banking app, after receiving more than 40,000 crypto wallet applications since early December."
-    },
-    {
-      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
-      "url": "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-24T09:08:08Z",
-      "snippet": "Bitcoin and Asian equities edged higher after the US and China extended their trade truce by six months, easing fears of another round of tariff hikes."
     }
   ]
 }
