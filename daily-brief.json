@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-26T05:30:04Z",
+    "updatedAt": "2026-12-26T15:30:04Z",
     "date": "2026-12-26",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,17 +12,17 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 48951.3,
-    "change24hPct": -1.44,
-    "high24h": 50669.7,
-    "low24h": 48722.2
+    "price": 49407.9,
+    "change24hPct": 0.26,
+    "high24h": 50272.6,
+    "low24h": 48618.0
   },
-  "sentiment": "CAUTIOUS",
-  "sentimentScore": 42,
+  "sentiment": "NEUTRAL",
+  "sentimentScore": 52,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $48,951.3 (-1.44%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $48,951.3 (-1.44% over 24h) within a $48,722.2–$50,669.7 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $49,407.9 (+0.26%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,407.9 (+0.26% over 24h) within a $48,618.0–$50,272.6 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
@@ -56,8 +56,8 @@
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $48,951.3 (-1.44%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -1.44% değişimle $48,951.3 ($48,722.2–$50,669.7 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,407.9 (+0.26%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +0.26% değişimle $49,407.9 ($48,618.0–$50,272.6 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
@@ -91,8 +91,8 @@
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $48,951.3 (-1.44%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $48,951.3（24 小时 -1.44%，区间 $48,722.2–$50,669.7）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $49,407.9 (+0.26%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,407.9（24 小时 +0.26%，区间 $48,618.0–$50,272.6）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
