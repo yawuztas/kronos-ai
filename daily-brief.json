@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-27T15:30:04Z",
-    "date": "2026-12-27",
+    "updatedAt": "2026-12-28T05:30:05Z",
+    "date": "2026-12-28",
     "aiGenerated": false,
     "model": "rss-curated",
     "sources": [
@@ -12,19 +12,33 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 49933.5,
-    "change24hPct": 1.05,
-    "high24h": 50218.7,
-    "low24h": 48924.0
+    "price": 48305.5,
+    "change24hPct": -1.86,
+    "high24h": 50469.1,
+    "low24h": 48223.7
   },
-  "sentiment": "NEUTRAL",
-  "sentimentScore": 52,
+  "sentiment": "CAUTIOUS",
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $49,933.5 (+1.05%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,933.5 (+1.05% over 24h) within a $48,924.0–$50,218.7 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $48,305.5 (-1.86%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $48,305.5 (-1.86% over 24h) within a $48,223.7–$50,469.1 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
+        {
+          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+          "detail": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "detail": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
         {
           "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
           "detail": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
@@ -38,28 +52,28 @@
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-          "detail": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-          "detail": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,933.5 (+1.05%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +1.05% değişimle $49,933.5 ($48,924.0–$50,218.7 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $48,305.5 (-1.86%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -1.86% değişimle $48,305.5 ($48,223.7–$50,469.1 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
+        {
+          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+          "detail": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "detail": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
         {
           "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
           "detail": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
@@ -73,28 +87,28 @@
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-          "detail": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-          "detail": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $49,933.5 (+1.05%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,933.5（24 小时 +1.05%，区间 $48,924.0–$50,218.7）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $48,305.5 (-1.86%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $48,305.5（24 小时 -1.86%，区间 $48,223.7–$50,469.1）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
+        {
+          "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+          "detail": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+          "detail": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats.",
+          "impact": "NEUTRAL",
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
         {
           "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
           "detail": "Prediction markets hit record volumes in this year, but insider trading scandals piled on regulatory pressure.",
@@ -108,25 +122,25 @@
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
           "sourceUrl": "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
-          "detail": "Sovereign Bitcoin holdings went from a symbol of mainstream adoption to a source of market anxiety as threats of government sales held traders hostage.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "The Year in XRP 2026: Ripple Becomes a Bank as XRP Breaks Below $1",
-          "detail": "Ripple won a federal bank charter, a Moody's rating and Robinhood's business. XRP holders got a 79% drawdown.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385553/year-xrp-2026-ripple-becomes-bank-xrp-breaks-below"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Bitcoin slips to $48.5K as Christmas rally loses steam again",
+      "url": "https://cointelegraph.com/markets/bitcoin-slips-to-485k-as-christmas-rally-loses-steam?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-28T03:28:24Z",
+      "snippet": "Bitcoin has fallen between Christmas and New Year’s Eve in seven out of the past 10 years."
+    },
+    {
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "url": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-28T01:41:23Z",
+      "snippet": "Crypto hackers didn’t take Christmas off, with Coinbase among the firms hit over the holiday. Meanwhile, Bitcoin briefly reclaimed $50,000 and Ethereum developers advanced plans to tackle quantum threats."
+    },
     {
       "title": "The Year in Prediction Markets 2026: Insider Trading Rumbles Regulators and Lawmakers",
       "url": "https://decrypt.co/385030/the-year-in-prediction-markets-2026-insider-trading-rumbles-regulators-and-lawmakers",
@@ -168,20 +182,6 @@
       "source": "Cointelegraph",
       "publishedAt": "2026-12-25T18:00:00Z",
       "snippet": "As Wall Street embraces Bitcoin, its growing institutional adoption raises questions about its original promise of financial freedom, individual sovereignty and decentralization."
-    },
-    {
-      "title": "The Year in AI Security 2026: The Machines Start Hacking on Their Own",
-      "url": "https://decrypt.co/385399/year-ai-security-2026-machines-start-hacking",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-25T16:01:04Z",
-      "snippet": "AI went from finding bugs for defenders to breaking into real systems on its own—and the industry is still catching up."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-25T13:33:38Z",
-      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     }
   ]
 }
