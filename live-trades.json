@@ -1,11 +1,11 @@
 {
   "meta": {
-    "syncedAt": "2026-12-28T06:12:00Z",
+    "syncedAt": "2026-12-28T15:25:20Z",
     "launchDateIso": "2026-02-14",
     "liveStartDate": "2026-12-04",
     "backtestTradesCount": 84,
-    "liveTradesCount": 1,
-    "openTradesCount": 2,
+    "liveTradesCount": 3,
+    "openTradesCount": 0,
     "leadTraderUrl": "https://www.binance.com/en/copy-trading",
     "sharpeRatio": 3.37
   },
@@ -1113,6 +1113,32 @@
       "pnlUsd": 12.75,
       "bal": 3970.17,
       "roi": 297.02,
+      "source": "live"
+    },
+    {
+      "n": 86,
+      "date": "2026-12-28",
+      "pair": "LINK/USDT",
+      "dir": "LONG",
+      "tag": "AI GRID",
+      "lev": 6.0,
+      "pnlPct": -18.75,
+      "pnlUsd": -25.15,
+      "bal": 3945.02,
+      "roi": 294.5,
+      "source": "live"
+    },
+    {
+      "n": 87,
+      "date": "2026-12-28",
+      "pair": "XRP/USDT",
+      "dir": "LONG",
+      "tag": "AI GRID",
+      "lev": 6.0,
+      "pnlPct": -19.04,
+      "pnlUsd": -25.53,
+      "bal": 3919.49,
+      "roi": 291.95,
       "source": "live"
     }
   ]
