@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T05:30:04Z",
+    "updatedAt": "2026-12-31T15:30:04Z",
     "date": "2026-12-31",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,8 +12,8 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 51171.1,
-    "change24hPct": 5.07,
+    "price": 50475.3,
+    "change24hPct": 3.24,
     "high24h": 51740.0,
     "low24h": 48163.0
   },
@@ -21,112 +21,140 @@
   "sentimentScore": 68,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $51,171.1 (+5.07%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $51,171.1 (+5.07% over 24h) within a $48,163.0–$51,740.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $50,475.3 (+3.24%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $50,475.3 (+3.24% over 24h) within a $48,163.0–$51,740.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-          "detail": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+          "title": "Here’s what happened in crypto today",
+          "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-          "detail": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+          "detail": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
+        },
+        {
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "detail": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-          "detail": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+          "detail": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
-        },
-        {
-          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-          "detail": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $51,171.1 (+5.07%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +5.07% değişimle $51,171.1 ($48,163.0–$51,740.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $50,475.3 (+3.24%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +3.24% değişimle $50,475.3 ($48,163.0–$51,740.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-          "detail": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+          "title": "Here’s what happened in crypto today",
+          "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-          "detail": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+          "detail": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
+        },
+        {
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "detail": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-          "detail": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+          "detail": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
-        },
-        {
-          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-          "detail": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $51,171.1 (+5.07%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $51,171.1（24 小时 +5.07%，区间 $48,163.0–$51,740.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $50,475.3 (+3.24%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $50,475.3（24 小时 +3.24%，区间 $48,163.0–$51,740.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-          "detail": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option.",
+          "title": "Here’s what happened in crypto today",
+          "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-          "detail": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.",
+          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+          "detail": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
+        },
+        {
+          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+          "detail": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
           "impact": "NEUTRAL",
           "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-          "detail": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative",
+          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+          "detail": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals"
-        },
-        {
-          "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-          "detail": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well.",
-          "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-31T14:10:18Z",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
+    {
+      "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
+      "url": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-31T14:01:02Z",
+      "snippet": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch."
+    },
+    {
+      "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
+      "url": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-31T10:25:50Z",
+      "snippet": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week."
+    },
+    {
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2026-12-31T08:38:29Z",
+      "snippet": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
+    },
     {
       "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
       "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -154,34 +182,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-30T17:46:32Z",
       "snippet": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
-    },
-    {
-      "title": "21Shares Is Closing Its Dogecoin, Ethereum and Solana ETFs",
-      "url": "https://decrypt.co/385812/21shares-closing-dogecoin-ethereum-solana-etfs",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-30T17:01:02Z",
-      "snippet": "The Swiss issuer will liquidate its Dogecoin (TDOG), Ethereum Staking (TETH) and Solana Staking (TSOL) funds by early February, less than a year after launching them to muted demand."
-    },
-    {
-      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
-      "url": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-30T16:21:32Z",
-      "snippet": "A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US."
-    },
-    {
-      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
-      "url": "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-30T13:03:00Z",
-      "snippet": "The Bitcoin network has seen a near 100% uptime since it launched, and its advocates say not even a zombie apocalypse could bring it down"
-    },
-    {
-      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
-      "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-30T11:44:23Z",
-      "snippet": "Coinbase director Conor Grogan analyzed Bitcoin’s earliest mining activity and identified another 20,800 BTC potentially belonging to Satoshi Nakamoto."
     }
   ]
 }
