@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updatedAt": "2027-01-01T05:30:04Z",
+    "updatedAt": "2027-01-01T15:30:04Z",
     "date": "2027-01-01",
     "aiGenerated": false,
     "model": "rss-curated",
@@ -12,32 +12,32 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 49136.4,
-    "change24hPct": -4.06,
-    "high24h": 51457.0,
-    "low24h": 48743.5
+    "price": 48906.4,
+    "change24hPct": -3.21,
+    "high24h": 50526.2,
+    "low24h": 48522.0
   },
-  "sentiment": "STRESS",
-  "sentimentScore": 28,
+  "sentiment": "CAUTIOUS",
+  "sentimentScore": 42,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $49,136.4 (-4.06%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,136.4 (-4.06% over 24h) within a $48,743.5–$51,457.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $48,906.4 (-3.21%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $48,906.4 (-3.21% over 24h) within a $48,522.0–$50,526.2 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
         {
-          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+          "detail": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
+          "sourceUrl": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback"
         },
         {
-          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-          "detail": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+          "detail": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -47,32 +47,32 @@
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-          "detail": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
+          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,136.4 (-4.06%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -4.06% değişimle $49,136.4 ($48,743.5–$51,457.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $48,906.4 (-3.21%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -3.21% değişimle $48,906.4 ($48,522.0–$50,526.2 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
         {
-          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+          "detail": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
+          "sourceUrl": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback"
         },
         {
-          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-          "detail": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+          "detail": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -82,32 +82,32 @@
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-          "detail": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
+          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $49,136.4 (-4.06%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,136.4（24 小时 -4.06%，区间 $48,743.5–$51,457.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $48,906.4 (-3.21%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $48,906.4（24 小时 -3.21%，区间 $48,522.0–$50,526.2）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
         {
-          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
-          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+          "detail": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
+          "sourceUrl": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback"
         },
         {
-          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
-          "detail": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+          "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+          "detail": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%.",
           "impact": "NEUTRAL",
-          "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+          "sourceName": "Cointelegraph",
+          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
           "title": "Here’s what happened in crypto today",
@@ -117,16 +117,37 @@
           "sourceUrl": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         },
         {
-          "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
-          "detail": "Experts say a crypto market structure bill could still pass in a Democrat-controlled Congress, but it'll have to start from scratch.",
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
-          "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
+          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Crypto Crystal Ball 2027: Can Crypto Make a Comeback?",
+      "url": "https://decrypt.co/385226/crypto-crystal-ball-2027-can-crypto-make-comeback",
+      "source": "Decrypt",
+      "publishedAt": "2027-01-01T14:01:03Z",
+      "snippet": "After a brutal 2026, experts say a Bitcoin recovery is possible, but it hinges on the Fed, quantum fears, and how you define a comeback."
+    },
+    {
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2027-01-01T13:33:03Z",
+      "snippet": "US spot Bitcoin ETFs attracted $155.9 million in the final trading week of 2026, ending a year in which Bitcoin’s price fell more than 43%."
+    },
+    {
+      "title": "Here’s what happened in crypto today",
+      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
+      "source": "Cointelegraph",
+      "publishedAt": "2027-01-01T13:31:03Z",
+      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
+    },
     {
       "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
       "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
@@ -140,13 +161,6 @@
       "source": "Decrypt",
       "publishedAt": "2026-12-31T16:01:03Z",
       "snippet": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
-    },
-    {
-      "title": "Here’s what happened in crypto today",
-      "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-31T14:10:18Z",
-      "snippet": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation."
     },
     {
       "title": "Crypto Crystal Ball 2027: Will Congress Ever Pass the Clarity Act?",
@@ -168,20 +182,6 @@
       "source": "Cointelegraph",
       "publishedAt": "2026-12-31T08:38:29Z",
       "snippet": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year."
-    },
-    {
-      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
-      "url": "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-31T05:09:07Z",
-      "snippet": "Matt Corallo says new Bitcoin wallets should avoid relying solely on secp256k1, even as the revised Waystone proposal allows it as a standalone option."
-    },
-    {
-      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
-      "url": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "publishedAt": "2026-12-31T02:14:05Z",
-      "snippet": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
     }
   ]
 }
