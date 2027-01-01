@@ -1,7 +1,7 @@
 {
   "meta": {
-    "updatedAt": "2026-12-31T15:30:04Z",
-    "date": "2026-12-31",
+    "updatedAt": "2027-01-01T05:30:04Z",
+    "date": "2027-01-01",
     "aiGenerated": false,
     "model": "rss-curated",
     "sources": [
@@ -12,19 +12,33 @@
     "cadence": "08:30 & 18:30 TRT"
   },
   "btc24h": {
-    "price": 50475.3,
-    "change24hPct": 3.24,
-    "high24h": 51740.0,
-    "low24h": 48163.0
+    "price": 49136.4,
+    "change24hPct": -4.06,
+    "high24h": 51457.0,
+    "low24h": 48743.5
   },
-  "sentiment": "BULLISH",
-  "sentimentScore": 68,
+  "sentiment": "STRESS",
+  "sentimentScore": 28,
   "briefs": {
     "en": {
-      "headline": "Daily Bitcoin & Macro Wire · BTC $50,475.3 (+3.24%)",
-      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $50,475.3 (+3.24% over 24h) within a $48,163.0–$51,740.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
+      "headline": "Daily Bitcoin & Macro Wire · BTC $49,136.4 (-4.06%)",
+      "executiveSummary": "MACRO_PULSE aggregated today’s latest Bitcoin and macro dispatches across Cointelegraph, Decrypt. BTC/USDT currently trades near $49,136.4 (-4.06% over 24h) within a $48,743.5–$51,457.0 range. Review the curated headline stream below for key liquidity, ETF, and macro developments.",
       "macroWatch": "Tracking live spot/futures liquidity dispersion, ETF flow updates, and US macro catalysts.",
       "keyTakeaways": [
+        {
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
+        },
+        {
+          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+          "detail": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+        },
         {
           "title": "Here’s what happened in crypto today",
           "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -38,28 +52,28 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
-        },
-        {
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "detail": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-          "detail": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "tr": {
-      "headline": "Günlük Bitcoin & Makro Akışı · BTC $50,475.3 (+3.24%)",
-      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte +3.24% değişimle $50,475.3 ($48,163.0–$51,740.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
+      "headline": "Günlük Bitcoin & Makro Akışı · BTC $49,136.4 (-4.06%)",
+      "executiveSummary": "MACRO_PULSE, Cointelegraph, Decrypt kaynaklarından son 24 saatin öne çıkan Bitcoin ve makro gelişmelerini canlı olarak derledi. BTC/USDT son 24 saatte -4.06% değişimle $49,136.4 ($48,743.5–$51,457.0 bandı) seviyesinde fiyatlanıyor. Aşağıdaki güncel başlıklardan günün likidite, ETF ve makro gündemini takip edebilirsiniz.",
       "macroWatch": "24 saatlik likidite dengesi, kurumsal ETF akışları ve küresel makro katalizörler izleniyor.",
       "keyTakeaways": [
+        {
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
+        },
+        {
+          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+          "detail": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+        },
         {
           "title": "Here’s what happened in crypto today",
           "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -73,28 +87,28 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
-        },
-        {
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "detail": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-          "detail": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     },
     "zh": {
-      "headline": "每日比特币与宏观快讯 · BTC $50,475.3 (+3.24%)",
-      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $50,475.3（24 小时 +3.24%，区间 $48,163.0–$51,740.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
+      "headline": "每日比特币与宏观快讯 · BTC $49,136.4 (-4.06%)",
+      "executiveSummary": "MACRO_PULSE 已从 Cointelegraph, Decrypt 实时汇总过去 24 小时比特币及全球宏观要闻。BTC/USDT 当前报 $49,136.4（24 小时 -4.06%，区间 $48,743.5–$51,457.0）。请查阅下方精选资讯以跟踪最新流动性、ETF 与宏观动向。",
       "macroWatch": "持续监测流动性分布、机构 ETF 动向及全球宏观事件冲击。",
       "keyTakeaways": [
+        {
+          "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+          "detail": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers"
+        },
+        {
+          "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+          "detail": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next.",
+          "impact": "NEUTRAL",
+          "sourceName": "Decrypt",
+          "sourceUrl": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026"
+        },
         {
           "title": "Here’s what happened in crypto today",
           "detail": "Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.",
@@ -108,25 +122,25 @@
           "impact": "NEUTRAL",
           "sourceName": "Decrypt",
           "sourceUrl": "https://decrypt.co/385228/crypto-crystal-ball-2027-will-congress-ever-pass-clarity-act"
-        },
-        {
-          "title": "Bitcoin active addresses fall 11% in a week to lowest since 2019",
-          "detail": "Bitcoin transaction fees fell to their lowest level since January 2020, even as the number of daily transactions rose 37% over Christmas week.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/markets/bitcoin-active-addresses-fall-2019-levels-return?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
-          "detail": "US spot Bitcoin ETFs are on track for their first year of net outflows since launching in 2024, with investors pulling $7.34 billion so far this year.",
-          "impact": "NEUTRAL",
-          "sourceName": "Cointelegraph",
-          "sourceUrl": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
         }
       ]
     }
   },
   "headlines": [
+    {
+      "title": "Out of Crypto, Into AI: Why Treasury Firms Swapped Tokens for Data Centers",
+      "url": "https://decrypt.co/385830/crypto-ai-why-treasury-firms-swapped-tokens-data-centers",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-31T18:01:03Z",
+      "snippet": "In 2026, crypto treasury companies and Bitcoin miners sold billions of dollars in tokens to chase AI. Here's why they did it, and how the bet is going so far."
+    },
+    {
+      "title": "How AI and Quantum Fears Crashed Bitcoin in 2026",
+      "url": "https://decrypt.co/385788/how-ai-quantum-fears-crashed-bitcoin-2026",
+      "source": "Decrypt",
+      "publishedAt": "2026-12-31T16:01:03Z",
+      "snippet": "In one week in December, a government warning and a vague disclosure from AI labs sent Bitcoin below $50,000. Here's what happened, what's actually at risk, and what comes next."
+    },
     {
       "title": "Here’s what happened in crypto today",
       "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound",
@@ -168,20 +182,6 @@
       "source": "Cointelegraph",
       "publishedAt": "2026-12-31T02:14:05Z",
       "snippet": "Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes."
-    },
-    {
-      "title": "Meta’s AI Chief Apologizes After Leaked Audio Reveals What He Thinks of Human Workers",
-      "url": "https://decrypt.co/385846/meta-ai-chief-apologizes-leaked-audio-reveals",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-30T20:56:52Z",
-      "snippet": "Alexandr Wang called humans “so stupid” and described a future where AI replaces entrepreneurs and tech giants drain the economy. He says he was asked to be deliberately provocative"
-    },
-    {
-      "title": "SpaceX Stock Sinks After Musk’s Engineers Get Caught Secretly Using Claude to Train Grok",
-      "url": "https://decrypt.co/385814/spacex-stock-sinks-musk-engineers-secretly-using-claude-train-grok",
-      "source": "Decrypt",
-      "publishedAt": "2026-12-30T17:46:32Z",
-      "snippet": "SpaceX reportedly cut off employees’ access to Claude in November after Anthropic complained about how engineers were using its AI. Tesla staff lost access for a few days as well."
     }
   ]
 }
